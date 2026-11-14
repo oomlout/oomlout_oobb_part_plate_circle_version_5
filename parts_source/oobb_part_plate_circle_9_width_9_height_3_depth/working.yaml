@@ -1,0 +1,27 @@
+depth: 3
+height: 9
+item_specific: circle
+oobb_details:
+  depth: 3
+  height: 9
+  oobb_name: circle
+  oobb_type: plate
+  run_scad: true
+  run_solidcraft: true
+  width: 9
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: plate
+taxonomy_4: circle
+taxonomy_5: 9_width
+taxonomy_6: 9_height
+taxonomy_7: 3_depth
+taxonomy_8: ''
+taxonomy_9: ''
+width: 9
