@@ -23,7 +23,7 @@ OpenSCAD STL export is disabled in make-all; printable meshes come from SolidCra
 
 Run `python render_plates.py` to refresh the studio renders and documentation. Unchanged meshes reuse their existing renders.
 
-Width and height use the 15 mm OOBB grid. Depth is in millimetres. Width equals height and denotes the circle diameter in grid units; outside diameter is size × 15 − 1 mm. Sizes are 3, 5, 7, 9, 11, 13 and 15, each in 3 mm and 6 mm depths. Both the M6 grid and M3 half-grid holes use the original manufacturing allowances. Each part folder contains its files and complete metadata.
+Width and height use the 15 mm OOBB grid. Depth is in millimetres. Width equals height and denotes the circle diameter in grid units; outside diameter is size × 15 − 1 mm. Sizes are 3, 5, 7, 9, 11, 13 and 15, each in 3 mm and 6 mm depths. Top and bottom outer edges have the same 1.5 mm rounding as the regular plates. Both the M6 grid and M3 half-grid holes use the original manufacturing allowances. Each part folder contains its files and complete metadata.
 
 ## Parts
 

@@ -296,8 +296,18 @@ thing:
       - 0
       - 0
       - 0
-      r: 82.0
+      r: 80.5
       shape: cylinder
+      type: positive
+      width: 11
+  - - depth: 3.0
+      height: 11
+      id: 79.0
+      pos:
+      - 0
+      - 0
+      - 1.5
+      shape: oring
       type: positive
       width: 11
   - - - h: 3
@@ -37566,6 +37576,7 @@ thing:
     generate_dxf: true
     generate_png: true
     generate_stl: false
+    h: 3
     height: 11
     modes:
     - 3dpr
@@ -37578,12 +37589,40 @@ thing:
     - 0
     - 0
     - 0
+    r: 80.5
     run_action: true
     run_oomp: true
     run_oomp_populate: true
     run_svg: true
     save_type: none
-    shape: oobb_circle
+    shape: cylinder
+    type: positive
+    wait_for_completion: true
+    width: 11
+  - depth: 3.0
+    filter: ''
+    generate_dxf: true
+    generate_png: true
+    generate_stl: false
+    height: 11
+    id: 79.0
+    modes:
+    - 3dpr
+    navigation: true
+    oobb_name: circle
+    oomp_mode: project
+    oomp_run: false
+    overwrite: true
+    pos:
+    - 0
+    - 0
+    - 1.5
+    run_action: true
+    run_oomp: true
+    run_oomp_populate: true
+    run_svg: true
+    save_type: none
+    shape: oring
     type: positive
     wait_for_completion: true
     width: 11
@@ -37619,7 +37658,8 @@ thing:
     wait_for_completion: true
     width: 11
   components_string:
-  - oobb_circle_shape_positive_type_3_depth_true_run_oomp_populate_true_run_oomp_true_run_action_true_run_svg_false_generate_stl_none_save_type_true_generate_png_true_wait_for_completion_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_11_height_circle_oobb_name_11_width_true_generate_dxf
+  - cylinder_shape_positive_type_3_depth_true_run_oomp_populate_true_run_oomp_true_run_action_true_run_svg_false_generate_stl_none_save_type_true_generate_png_true_wait_for_completion_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_11_height_circle_oobb_name_11_width_true_generate_dxf_80.5_r_3_h
+  - oring_shape_positive_type_3.0_depth_0_0_1.5_pos_true_run_oomp_populate_true_run_oomp_true_run_action_true_run_svg_false_generate_stl_none_save_type_true_generate_png_true_wait_for_completion_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_11_height_circle_oobb_name_11_width_true_generate_dxf_79.0_id
   - oobb_holes_shape_p_type_3_depth_true_run_oomp_populate_true_run_oomp_true_run_action_true_run_svg_false_generate_stl_none_save_type_true_generate_png_true_wait_for_completion_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_11_height_circle_oobb_name_11_width_true_generate_dxf_true_both_holes_all_holes_true_circle_11_diameter_1.5_diameter_clearance
   depth: 3
   description: default circle 11x11x0

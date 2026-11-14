@@ -46,15 +46,21 @@ then writes contact sheets and an audit to ignored `build/presentation/qa/`.
 ## Build review — 14 November 2026
 
 All 14 circle plates have nominal and print-adjusted sheets: 28 sheets and
-56 views. The complete contact sheet and full-size size 3, size 5 and size 13
-examples were visually reviewed; no missing or clipped geometry was observed.
+56 views. All plates now have 1.5 mm rounded top and bottom outer edges.
+The complete contact sheet, both size 3 thicknesses and the corrected size 7
+example were visually reviewed; no missing or clipped geometry was observed.
 All 56 presentation source/image hashes and 156 local README links pass.
 Every part matches the original regular plate's 27-file output set.
 
 The geometry audit passes for all 28 STL meshes: single watertight solids,
-correct dimensions, circular boundaries, complete through-hole topology and
+correct dimensions, rounded edge profiles, complete through-hole topology and
 matching OpenSCAD/native definitions. All 196 published CAD artifact hashes
 match. The largest analytic-circle versus tessellated-mesh volume difference
-is 0.582%. All 35 unit tests pass. These checks validate the digital outputs;
+is 0.575%. All 38 unit tests pass. Higher-resolution OpenSCAD pilot exports
+agree with the native meshes on bounds and topology, with less than 0.03%
+volume difference. All 28 published definitions match the current circle
+recipe. Size 7 omits the eight outer M6 positions that would intersect the
+rounded rim with printing allowances; its M3 grid is unchanged.
+These checks validate the digital outputs;
 physical printing and fit have not been tested.
 

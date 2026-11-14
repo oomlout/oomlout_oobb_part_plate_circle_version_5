@@ -5,10 +5,11 @@
   "definitions": [
     {
       "name": "oobb_hole_m3",
-      "method": "finite_circle_extrusions",
+      "method": "native_hole_with_position_sketch",
       "instance_count": 121,
       "native_cut_count": 92,
-      "batch_count": 3,
+      "covered_by": "oobb_hole_m6",
+      "diameter_expression": "2 * oobb_hole_m3_radius",
       "parameters": {
         "radius": "oobb_hole_m3_radius",
         "height": "plate_thickness"
@@ -623,10 +624,11 @@
     },
     {
       "name": "oobb_hole_m6",
-      "method": "finite_circle_extrusions",
-      "instance_count": 37,
-      "native_cut_count": 37,
-      "batch_count": 2,
+      "method": "native_hole_with_position_sketch",
+      "instance_count": 29,
+      "native_cut_count": 29,
+      "covered_by": null,
+      "diameter_expression": "2 * max(oobb_hole_m3_radius, oobb_hole_m6_radius)",
       "parameters": {
         "radius": "oobb_hole_m6_radius",
         "height": "plate_thickness"
@@ -634,17 +636,7 @@
       "positions": [
         [
           -45.0,
-          -15.0,
-          0
-        ],
-        [
-          -45.0,
           0.0,
-          0
-        ],
-        [
-          -45.0,
-          15.0,
           0
         ],
         [
@@ -674,11 +666,6 @@
         ],
         [
           -15.0,
-          -45.0,
-          0
-        ],
-        [
-          -15.0,
           -30.0,
           0
         ],
@@ -700,11 +687,6 @@
         [
           -15.0,
           30.0,
-          0
-        ],
-        [
-          -15.0,
-          45.0,
           0
         ],
         [
@@ -744,11 +726,6 @@
         ],
         [
           15.0,
-          -45.0,
-          0
-        ],
-        [
-          15.0,
           -30.0,
           0
         ],
@@ -770,11 +747,6 @@
         [
           15.0,
           30.0,
-          0
-        ],
-        [
-          15.0,
-          45.0,
           0
         ],
         [
@@ -804,32 +776,35 @@
         ],
         [
           45.0,
-          -15.0,
-          0
-        ],
-        [
-          45.0,
           0.0,
-          0
-        ],
-        [
-          45.0,
-          15.0,
           0
         ]
       ]
+    },
+    {
+      "name": "circle_rim_rounding",
+      "method": "native_outer_edge_fillet",
+      "radius_mm": 1.5,
+      "edges": "top_and_bottom",
+      "body": "request_000_cylinder_00_body"
     }
   ],
   "highlight_bodies": [],
   "source_groups": {},
-  "sketch_count": 6,
-  "native_hole_features": 0,
+  "sketch_count": 3,
+  "native_hole_features": 2,
   "depth_policies": [
     {
       "policy": "explicit_array_depth",
       "depth_mm": 6,
       "z_start_mm": 0,
-      "leaf_count": 1422
+      "leaf_count": 261
+    },
+    {
+      "policy": "explicit_array_depth",
+      "depth_mm": 6,
+      "z_start_mm": 0,
+      "leaf_count": 1089
     }
   ]
 }

@@ -120,6 +120,13 @@
           0
         ]
       ]
+    },
+    {
+      "name": "circle_rim_rounding",
+      "method": "native_outer_edge_fillet",
+      "radius_mm": 1.5,
+      "edges": "top_and_bottom",
+      "body": "request_000_cylinder_00_body"
     }
   ],
   "highlight_bodies": [],

@@ -7,13 +7,13 @@
       "depth": 6,
       "height": 13,
       "width": 13,
+      "r": 95.5,
+      "h": 6,
       "pos": [
         0,
         0,
         0
       ],
-      "r": 97.0,
-      "h": 6,
       "intent": {
         "depth": 6,
         "height": 13,
@@ -21,11 +21,99 @@
         "width": 13,
         "mode": "3dpr",
         "type": "positive",
-        "shape": "oobb_circle",
+        "shape": "cylinder",
+        "r": 95.5,
+        "h": 6,
         "pos": [
           0,
           0,
           0
+        ]
+      }
+    },
+    {
+      "type": "positive",
+      "shape": "cylinder",
+      "depth": 6,
+      "height": 13,
+      "width": 13,
+      "r": 97.0,
+      "h": 3.0,
+      "pos": [
+        0,
+        0,
+        1.5
+      ],
+      "intent": {
+        "depth": 6,
+        "height": 13,
+        "oobb_name": "circle",
+        "width": 13,
+        "mode": "3dpr",
+        "type": "positive",
+        "shape": "cylinder",
+        "r": 97.0,
+        "h": 3.0,
+        "pos": [
+          0,
+          0,
+          1.5
+        ]
+      }
+    },
+    {
+      "type": "positive",
+      "shape": "oring",
+      "depth": 3.0,
+      "height": 13,
+      "width": 13,
+      "id": 94.0,
+      "pos": [
+        0,
+        0,
+        1.5
+      ],
+      "intent": {
+        "depth": 3.0,
+        "height": 13,
+        "oobb_name": "circle",
+        "width": 13,
+        "mode": "3dpr",
+        "type": "positive",
+        "shape": "oring",
+        "id": 94.0,
+        "pos": [
+          0,
+          0,
+          1.5
+        ]
+      }
+    },
+    {
+      "type": "positive",
+      "shape": "oring",
+      "depth": 3.0,
+      "height": 13,
+      "width": 13,
+      "id": 94.0,
+      "pos": [
+        0,
+        0,
+        4.5
+      ],
+      "intent": {
+        "depth": 3.0,
+        "height": 13,
+        "oobb_name": "circle",
+        "width": 13,
+        "mode": "3dpr",
+        "type": "positive",
+        "shape": "oring",
+        "id": 94.0,
+        "pos": [
+          0,
+          0,
+          4.5
         ]
       }
     },
@@ -168806,11 +168894,59 @@
       "width": 13,
       "mode": "3dpr",
       "type": "positive",
-      "shape": "oobb_circle",
+      "shape": "cylinder",
+      "r": 95.5,
+      "h": 6,
       "pos": [
         0,
         0,
         0
+      ]
+    },
+    {
+      "depth": 6,
+      "height": 13,
+      "oobb_name": "circle",
+      "width": 13,
+      "mode": "3dpr",
+      "type": "positive",
+      "shape": "cylinder",
+      "r": 97.0,
+      "h": 3.0,
+      "pos": [
+        0,
+        0,
+        1.5
+      ]
+    },
+    {
+      "depth": 3.0,
+      "height": 13,
+      "oobb_name": "circle",
+      "width": 13,
+      "mode": "3dpr",
+      "type": "positive",
+      "shape": "oring",
+      "id": 94.0,
+      "pos": [
+        0,
+        0,
+        1.5
+      ]
+    },
+    {
+      "depth": 3.0,
+      "height": 13,
+      "oobb_name": "circle",
+      "width": 13,
+      "mode": "3dpr",
+      "type": "positive",
+      "shape": "oring",
+      "id": 94.0,
+      "pos": [
+        0,
+        0,
+        4.5
       ]
     },
     {
@@ -168834,7 +168970,10 @@
     }
   ],
   "components_string": [
-    "{'depth': 6, 'height': 13, 'oobb_name': 'circle', 'width': 13, 'mode': '3dpr', 'type': 'positive', 'shape': 'oobb_circle', 'pos': [0, 0, 0]}",
+    "{'depth': 6, 'height': 13, 'oobb_name': 'circle', 'width': 13, 'mode': '3dpr', 'type': 'positive', 'shape': 'cylinder', 'r': 95.5, 'h': 6, 'pos': [0, 0, 0]}",
+    "{'depth': 6, 'height': 13, 'oobb_name': 'circle', 'width': 13, 'mode': '3dpr', 'type': 'positive', 'shape': 'cylinder', 'r': 97.0, 'h': 3.0, 'pos': [0, 0, 1.5]}",
+    "{'depth': 3.0, 'height': 13, 'oobb_name': 'circle', 'width': 13, 'mode': '3dpr', 'type': 'positive', 'shape': 'oring', 'id': 94.0, 'pos': [0, 0, 1.5]}",
+    "{'depth': 3.0, 'height': 13, 'oobb_name': 'circle', 'width': 13, 'mode': '3dpr', 'type': 'positive', 'shape': 'oring', 'id': 94.0, 'pos': [0, 0, 4.5]}",
     "{'depth': 6, 'height': 13, 'oobb_name': 'circle', 'width': 13, 'mode': '3dpr', 'type': 'p', 'shape': 'oobb_holes', 'both_holes': True, 'holes': 'all', 'circle': True, 'diameter': 13, 'diameter_clearance': 1.5, 'pos': [0, 0, 0]}"
   ],
   "bip_39_2_word_array": [
@@ -169349,7 +169488,9 @@
         "width": 13,
         "mode": "3dpr",
         "type": "positive",
-        "shape": "oobb_circle",
+        "shape": "cylinder",
+        "r": 95.5,
+        "h": 6,
         "pos": [
           0,
           0,
@@ -169367,13 +169508,98 @@
       "resolutions": []
     },
     {
+      "depth_policy": null,
+      "logical_id": "request_001",
+      "request": {
+        "depth": 6,
+        "height": 13,
+        "oobb_name": "circle",
+        "width": 13,
+        "mode": "3dpr",
+        "type": "positive",
+        "shape": "cylinder",
+        "r": 97.0,
+        "h": 3.0,
+        "pos": [
+          0,
+          0,
+          1.5
+        ]
+      },
+      "component_range": [
+        1,
+        2
+      ],
+      "semantic_range": [
+        1,
+        2
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_002",
+      "request": {
+        "depth": 3.0,
+        "height": 13,
+        "oobb_name": "circle",
+        "width": 13,
+        "mode": "3dpr",
+        "type": "positive",
+        "shape": "oring",
+        "id": 94.0,
+        "pos": [
+          0,
+          0,
+          1.5
+        ]
+      },
+      "component_range": [
+        2,
+        3
+      ],
+      "semantic_range": [
+        2,
+        3
+      ],
+      "resolutions": []
+    },
+    {
+      "depth_policy": null,
+      "logical_id": "request_003",
+      "request": {
+        "depth": 3.0,
+        "height": 13,
+        "oobb_name": "circle",
+        "width": 13,
+        "mode": "3dpr",
+        "type": "positive",
+        "shape": "oring",
+        "id": 94.0,
+        "pos": [
+          0,
+          0,
+          4.5
+        ]
+      },
+      "component_range": [
+        3,
+        4
+      ],
+      "semantic_range": [
+        3,
+        4
+      ],
+      "resolutions": []
+    },
+    {
       "depth_policy": {
         "policy": "explicit_array_depth",
         "depth_mm": 6,
         "z_start_mm": 0,
         "leaf_count": 5274
       },
-      "logical_id": "request_001",
+      "logical_id": "request_004",
       "request": {
         "depth": 6,
         "height": 13,
@@ -169394,12 +169620,12 @@
         ]
       },
       "component_range": [
-        1,
-        5275
+        4,
+        5278
       ],
       "semantic_range": [
-        1,
-        2
+        4,
+        5
       ],
       "resolutions": [
         {
@@ -390916,16 +391142,14 @@
     }
   ],
   "legacy_fallback": {
-    "osp": 15,
-    "osp_minus": 1
+    "osp": 15
   },
   "variable_catalog": {
     "sha256": "a03a2e5b64e836bf8681e8dd9afa5f98135db0163d9d854514d8d59efc65cd90",
     "key_count": 7044,
     "lookup_source": "yaml",
     "lookups": {
-      "osp": 15,
-      "osp_minus": 1
+      "osp": 15
     }
   },
   "catalog": {
@@ -390940,7 +391164,7 @@
   },
   "builder": {
     "path": "C:\\gh\\oomlout_oobb_part_plate_circle_version_5\\working_solidcraft.py",
-    "sha256": "96c5a188c9d4330be1f300c68fb8587179fafbb3a6bda62eb321ac3602dd08be",
+    "sha256": "874b443dca38c6c5353ac36da04463bea078d1bc1b1a728b5b5aba5e3e2d4785",
     "function": "get_plate",
     "api": "solidcraft"
   },

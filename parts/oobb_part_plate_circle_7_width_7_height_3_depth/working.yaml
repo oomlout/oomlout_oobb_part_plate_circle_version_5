@@ -30,7 +30,7 @@ bip_39_full_space: novel lock swallow million goose chuckle budget secret guard 
 bip_39_full_underscore: novel_lock_swallow_million_goose_chuckle_budget_secret_guard_sudden_scrap_obey
 depth: 3
 directory: parts/oobb_part_plate_circle_7_width_7_height_3_depth
-filter: ''
+filter: oobb_part_plate_circle_7_width_7_height_
 generate_png: true
 generate_stl: false
 height: 7

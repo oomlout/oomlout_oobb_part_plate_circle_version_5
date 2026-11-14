@@ -53,7 +53,7 @@ def part_page(part, source, page, navigation):
     part_id = part.get("id", source.name)
     title = part.get("name_proper", part.get("name", part_id))
     lines = [f"# {text(title)}", "", NOTICE, "", "## Summary", "",
-             "A single-piece circular OOBB plate for modular prototyping and mounting. "
+             "A single-piece circular OOBB plate with 1.5 mm rounded top and bottom outer edges for modular prototyping and mounting. "
              "The plate has a regular hole grid clipped inside its circular rim and is supplied as editable CAD, printable meshes and a laser-cut outline.",
              "", ORIGIN, ""]
     for name in ("3dpr_presentation.png", "3dpr_solidcraft.png", "3dpr.png", "true_solidcraft.png", "initial_generated.png"):
@@ -74,6 +74,9 @@ def part_page(part, source, page, navigation):
             lines.append(f"| {label} | {text(value)} |")
     if part.get("item_specific") == "circle":
         lines.append(f"| Outside diameter (mm) | {part['width'] * 15 - 1} |")
+        lines.append("| Top/bottom outer edge radius (mm) | 1.5 |")
+        if part["width"] == 7:
+            lines.append("| Rim clearance | Eight outer M6 positions omitted to clear the rounded rim with printing allowances; M3 grid unchanged |")
     taxonomy = [str(part[f"taxonomy_{i}"]) for i in range(1, 16) if part.get(f"taxonomy_{i}")]
     lines += [f"| Taxonomy | {text(' / '.join(taxonomy))} |"]
     metadata = yaml.safe_dump(part, sort_keys=False, allow_unicode=True).rstrip()
@@ -180,6 +183,7 @@ def generate_navigation(folder="parts", sort=None):
     root_lines += ["", "Width and height use the 15 mm OOBB grid. Depth is in millimetres. "
                    "Width equals height and denotes the circle diameter in grid units; outside diameter is size × 15 − 1 mm. "
                    "Sizes are 3, 5, 7, 9, 11, 13 and 15, each in 3 mm and 6 mm depths. "
+                   "Top and bottom outer edges have the same 1.5 mm rounding as the regular plates. "
                    "Both the M6 grid and M3 half-grid holes use the original manufacturing allowances. "
                    "Each part folder contains its files and complete metadata.", "", "## Parts", "",
                    "Choose one plate for the required size. Native nominal and print-adjusted models are alternatives. "

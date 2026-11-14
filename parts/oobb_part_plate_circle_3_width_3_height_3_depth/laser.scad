@@ -2,7 +2,14 @@ $fn = 50;
 
 difference() {
 	union() {
-		cylinder(h = 3, r = 22.0);
+		cylinder(h = 3, r = 20.5);
+		translate(v = [0, 0, 1.5]) {
+			rotate_extrude(angle = 360) {
+				translate(v = [20.5, 0, 0]) {
+					circle(r = 1.5);
+				}
+			}
+		}
 	}
 	union() {
 		translate(v = [-15.0, 0.0, 0]) {

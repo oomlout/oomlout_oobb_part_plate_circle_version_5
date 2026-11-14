@@ -30,7 +30,7 @@ bip_39_full_space: crane jewel category ritual still shell coconut burst castle 
 bip_39_full_underscore: crane_jewel_category_ritual_still_shell_coconut_burst_castle_dish_aisle_scrub
 depth: 6
 directory: parts/oobb_part_plate_circle_7_width_7_height_6_depth
-filter: ''
+filter: oobb_part_plate_circle_7_width_7_height_
 generate_png: true
 generate_stl: false
 height: 7

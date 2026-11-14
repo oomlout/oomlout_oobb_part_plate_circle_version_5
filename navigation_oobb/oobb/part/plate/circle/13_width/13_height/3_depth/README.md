@@ -4,7 +4,7 @@ AI-generated images and instructions. Errors possible.
 
 ## Summary
 
-A single-piece circular OOBB plate for modular prototyping and mounting. The plate has a regular hole grid clipped inside its circular rim and is supplied as editable CAD, printable meshes and a laser-cut outline.
+A single-piece circular OOBB plate with 1.5 mm rounded top and bottom outer edges for modular prototyping and mounting. The plate has a regular hole grid clipped inside its circular rim and is supplied as editable CAD, printable meshes and a laser-cut outline.
 
 This is an entirely AI-generated coding project. The generated outputs are included and usually work, but the main purpose of publishing it is to give others a starting point for modifying the project with their own AI tools.
 
@@ -25,6 +25,7 @@ This is an entirely AI-generated coding project. The generated outputs are inclu
 | Height (OOBB units) | 13 |
 | Depth (mm) | 3 |
 | Outside diameter (mm) | 194 |
+| Top/bottom outer edge radius (mm) | 1.5 |
 | Taxonomy | oobb / part / plate / circle / 13_width / 13_height / 3_depth |
 
 <details>

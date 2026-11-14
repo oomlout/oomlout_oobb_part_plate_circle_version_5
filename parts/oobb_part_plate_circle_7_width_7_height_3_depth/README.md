@@ -5,7 +5,7 @@ AI-generated images and instructions. Errors possible.
 
 ## Summary
 
-A single-piece circular OOBB plate for modular prototyping and mounting. The plate has a regular hole grid clipped inside its circular rim and is supplied as editable CAD, printable meshes and a laser-cut outline.
+A single-piece circular OOBB plate with 1.5 mm rounded top and bottom outer edges for modular prototyping and mounting. The plate has a regular hole grid clipped inside its circular rim and is supplied as editable CAD, printable meshes and a laser-cut outline.
 
 This is an entirely AI-generated coding project. The generated outputs are included and usually work, but the main purpose of publishing it is to give others a starting point for modifying the project with their own AI tools.
 
@@ -26,6 +26,8 @@ This is an entirely AI-generated coding project. The generated outputs are inclu
 | Height (OOBB units) | 7 |
 | Depth (mm) | 3 |
 | Outside diameter (mm) | 104 |
+| Top/bottom outer edge radius (mm) | 1.5 |
+| Rim clearance | Eight outer M6 positions omitted to clear the rounded rim with printing allowances; M3 grid unchanged |
 | Taxonomy | oobb / part / plate / circle / 7_width / 7_height / 3_depth |
 
 <details>
@@ -64,7 +66,7 @@ bip_39_full_space: novel lock swallow million goose chuckle budget secret guard 
 bip_39_full_underscore: novel_lock_swallow_million_goose_chuckle_budget_secret_guard_sudden_scrap_obey
 depth: 3
 directory: parts/oobb_part_plate_circle_7_width_7_height_3_depth
-filter: ''
+filter: oobb_part_plate_circle_7_width_7_height_
 generate_png: true
 generate_stl: false
 height: 7

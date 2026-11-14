@@ -7,13 +7,13 @@
       "depth": 3,
       "height": 9,
       "width": 9,
+      "r": 65.5,
+      "h": 3,
       "pos": [
         0,
         0,
         0
       ],
-      "r": 67.0,
-      "h": 3,
       "intent": {
         "depth": 3,
         "height": 9,
@@ -21,11 +21,41 @@
         "width": 9,
         "mode": "true",
         "type": "positive",
-        "shape": "oobb_circle",
+        "shape": "cylinder",
+        "r": 65.5,
+        "h": 3,
         "pos": [
           0,
           0,
           0
+        ]
+      }
+    },
+    {
+      "type": "positive",
+      "shape": "oring",
+      "depth": 3.0,
+      "height": 9,
+      "width": 9,
+      "id": 64.0,
+      "pos": [
+        0,
+        0,
+        1.5
+      ],
+      "intent": {
+        "depth": 3.0,
+        "height": 9,
+        "oobb_name": "circle",
+        "width": 9,
+        "mode": "true",
+        "type": "positive",
+        "shape": "oring",
+        "id": 64.0,
+        "pos": [
+          0,
+          0,
+          1.5
         ]
       }
     },
@@ -77798,11 +77828,28 @@
       "width": 9,
       "mode": "true",
       "type": "positive",
-      "shape": "oobb_circle",
+      "shape": "cylinder",
+      "r": 65.5,
+      "h": 3,
       "pos": [
         0,
         0,
         0
+      ]
+    },
+    {
+      "depth": 3.0,
+      "height": 9,
+      "oobb_name": "circle",
+      "width": 9,
+      "mode": "true",
+      "type": "positive",
+      "shape": "oring",
+      "id": 64.0,
+      "pos": [
+        0,
+        0,
+        1.5
       ]
     },
     {
@@ -77826,7 +77873,8 @@
     }
   ],
   "components_string": [
-    "{'depth': 3, 'height': 9, 'oobb_name': 'circle', 'width': 9, 'mode': 'true', 'type': 'positive', 'shape': 'oobb_circle', 'pos': [0, 0, 0]}",
+    "{'depth': 3, 'height': 9, 'oobb_name': 'circle', 'width': 9, 'mode': 'true', 'type': 'positive', 'shape': 'cylinder', 'r': 65.5, 'h': 3, 'pos': [0, 0, 0]}",
+    "{'depth': 3.0, 'height': 9, 'oobb_name': 'circle', 'width': 9, 'mode': 'true', 'type': 'positive', 'shape': 'oring', 'id': 64.0, 'pos': [0, 0, 1.5]}",
     "{'depth': 3, 'height': 9, 'oobb_name': 'circle', 'width': 9, 'mode': 'true', 'type': 'p', 'shape': 'oobb_holes', 'both_holes': True, 'holes': 'all', 'circle': True, 'diameter': 9, 'diameter_clearance': 1.5, 'pos': [0, 0, 0]}"
   ],
   "bip_39_2_word_array": [
@@ -78341,7 +78389,9 @@
         "width": 9,
         "mode": "true",
         "type": "positive",
-        "shape": "oobb_circle",
+        "shape": "cylinder",
+        "r": 65.5,
+        "h": 3,
         "pos": [
           0,
           0,
@@ -78359,13 +78409,41 @@
       "resolutions": []
     },
     {
+      "depth_policy": null,
+      "logical_id": "request_001",
+      "request": {
+        "depth": 3.0,
+        "height": 9,
+        "oobb_name": "circle",
+        "width": 9,
+        "mode": "true",
+        "type": "positive",
+        "shape": "oring",
+        "id": 64.0,
+        "pos": [
+          0,
+          0,
+          1.5
+        ]
+      },
+      "component_range": [
+        1,
+        2
+      ],
+      "semantic_range": [
+        1,
+        2
+      ],
+      "resolutions": []
+    },
+    {
       "depth_policy": {
         "policy": "explicit_array_depth",
         "depth_mm": 3,
         "z_start_mm": 0,
         "leaf_count": 2430
       },
-      "logical_id": "request_001",
+      "logical_id": "request_002",
       "request": {
         "depth": 3,
         "height": 9,
@@ -78386,12 +78464,12 @@
         ]
       },
       "component_range": [
-        1,
-        2431
+        2,
+        2432
       ],
       "semantic_range": [
-        1,
-        2
+        2,
+        3
       ],
       "resolutions": [
         {
@@ -180460,16 +180538,14 @@
     }
   ],
   "legacy_fallback": {
-    "osp": 15,
-    "osp_minus": 1
+    "osp": 15
   },
   "variable_catalog": {
     "sha256": "a03a2e5b64e836bf8681e8dd9afa5f98135db0163d9d854514d8d59efc65cd90",
     "key_count": 7044,
     "lookup_source": "yaml",
     "lookups": {
-      "osp": 15,
-      "osp_minus": 1
+      "osp": 15
     }
   },
   "catalog": {
@@ -180484,7 +180560,7 @@
   },
   "builder": {
     "path": "C:\\gh\\oomlout_oobb_part_plate_circle_version_5\\working_solidcraft.py",
-    "sha256": "96c5a188c9d4330be1f300c68fb8587179fafbb3a6bda62eb321ac3602dd08be",
+    "sha256": "874b443dca38c6c5353ac36da04463bea078d1bc1b1a728b5b5aba5e3e2d4785",
     "function": "get_plate",
     "api": "solidcraft"
   },

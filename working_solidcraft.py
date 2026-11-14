@@ -29,14 +29,39 @@ def get_plate(thing, **kwargs):
     if width != height:
         raise ValueError("Circle plates require equal width and height")
 
+    # Match the regular plates: 1.5 mm rounds on both outside edges.
+    edge_radius = 1.5
+    radius = (width * 15 - 1) / 2
+    if depth < 2 * edge_radius or radius <= 2 * edge_radius:
+        raise ValueError("Circle plate is too small for 1.5 mm rounded edges")
+
     p3 = copy.deepcopy(kwargs)
     p3["type"] = "positive"
-    p3["shape"] = "oobb_circle"
-    p3["width"] = width
-    p3["height"] = height
-    p3["depth"] = depth
+    p3["shape"] = "cylinder"
+    p3["r"] = radius - edge_radius
+    p3["h"] = depth
     p3["pos"] = copy.deepcopy(pos)
     oobb.append_full(thing, **p3)
+
+    if depth > 2 * edge_radius:
+        p3 = copy.deepcopy(kwargs)
+        p3["type"] = "positive"
+        p3["shape"] = "cylinder"
+        p3["r"] = radius
+        p3["h"] = depth - 2 * edge_radius
+        p3["pos"] = [pos[0], pos[1], pos[2] + edge_radius]
+        oobb.append_full(thing, **p3)
+
+    # The legacy oring `id` is an inner radius, despite its name.
+    # At 3 mm depth the two rounds meet, so emit their shared torus once.
+    for z in sorted({edge_radius, depth - edge_radius}):
+        p3 = copy.deepcopy(kwargs)
+        p3["type"] = "positive"
+        p3["shape"] = "oring"
+        p3["id"] = radius - 2 * edge_radius
+        p3["depth"] = 2 * edge_radius
+        p3["pos"] = [pos[0], pos[1], pos[2] + z]
+        oobb.append_full(thing, **p3)
 
     p3 = copy.deepcopy(kwargs)
     p3["type"] = "p"
@@ -51,6 +76,18 @@ def get_plate(thing, **kwargs):
     # then translate the completed circle and holes together below.
     p3["pos"] = [0, 0, pos[2]]
     start = len(thing.get("components", []))
+    if width == 7:
+        # The eight M6 holes at (+/-45, +/-15) and (+/-15, +/-45)
+        # intersect the rounded rim with the print allowance. Keep the M3
+        # half-grid unchanged and use the same safe M6 layout in both modes.
+        p3["both_holes"] = False
+        p3["diameter_clearance"] = 2.25
+        oobb.append_full(thing, **p3)
+        p3 = copy.deepcopy(p3)
+        p3["size"] = "oobe"
+        p3["radius_name"] = "m3"
+        p3["width"] = p3["height"] = p3["diameter"] = width * 2 - 1
+        p3["diameter_clearance"] = 1.5
     oobb.append_full(thing, **p3)
     def translate(items):
         for component in items:
@@ -123,7 +160,12 @@ def publish(summary):
 
 
 def worker(part_filter, modes, *, export_stl=False, export_extras=False, verify_solidcraft=False):
-    return launch_support().worker(part_filter, modes, project_dir=PROJECT, export_stl=export_stl, export_extras=export_extras, verify_solidcraft=verify_solidcraft)
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("_circle_native_rounding", PROJECT / "components/rounded_circle/working.py")
+    rounding = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(rounding)
+    with rounding.native_rounding():
+        return launch_support().worker(part_filter, modes, project_dir=PROJECT, export_stl=export_stl, export_extras=export_extras, verify_solidcraft=verify_solidcraft)
 
 
 if __name__ == "__main__":

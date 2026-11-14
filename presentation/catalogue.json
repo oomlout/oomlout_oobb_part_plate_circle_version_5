@@ -5,477 +5,477 @@
       "id": "oobb_part_plate_circle_11_width_11_height_3_depth",
       "variant": "3dpr",
       "source": "parts/oobb_part_plate_circle_11_width_11_height_3_depth/3dpr_solidcraft.stl",
-      "source_sha256": "a28a38410c482f2088f9a8ba6a4a89e565d553c91506ad1cc5334da8ce428e42",
+      "source_sha256": "78cd7934f4c00997c51789517c64e1ac43232c8775f742009e4b4c3f18182fc6",
       "image": "parts/oobb_part_plate_circle_11_width_11_height_3_depth/3dpr_presentation.png",
       "dimensions_mm": [
         164.0,
         164.0,
         3.0
       ],
-      "key": "4d94602ec1cac63d559ad6de",
+      "key": "c0b995201ad7b90d23a60b63",
       "sheet_version": 3,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
-      "image_sha256": "6ad5953f0b2a46eb5fa5ecbaee66e96ae2a02395dde6739d9f82eb63f2e83404"
+      "image_sha256": "1f9c73f40fd8c0675a8c679a32725b04d71d82b097bba32183911724c9517a15"
     },
     {
       "id": "oobb_part_plate_circle_11_width_11_height_3_depth",
       "variant": "true",
       "source": "parts/oobb_part_plate_circle_11_width_11_height_3_depth/true_solidcraft.stl",
-      "source_sha256": "af79d54775933e33289904a12dbba91098822790a6fc9e22f1147b6bed8e11e4",
+      "source_sha256": "2060b3d4dd9d53dd1723aaa894b63dd2c245ab12ff03d49ac07443b8c87c9f02",
       "image": "parts/oobb_part_plate_circle_11_width_11_height_3_depth/true_presentation.png",
       "dimensions_mm": [
         164.0,
         164.0,
         3.0
       ],
-      "key": "8119b36388609de8f8d23a33",
+      "key": "10c0c0f2a035e5853b287d16",
       "sheet_version": 3,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
-      "image_sha256": "c4ddba71a178bfa649cb49519359962e54009fedaeac431b5bc1ace6cedf6633"
+      "image_sha256": "94a256700ec98651c0c9be7611cc6a68d4164ec7662bb99559a6eb9a285c77e0"
     },
     {
       "id": "oobb_part_plate_circle_11_width_11_height_6_depth",
       "variant": "3dpr",
       "source": "parts/oobb_part_plate_circle_11_width_11_height_6_depth/3dpr_solidcraft.stl",
-      "source_sha256": "0c55eca8ade37167e4a4c2713884868f62565630cb55b16487a58d37cca5bc7e",
+      "source_sha256": "4ee5ff40f84ca9e83ea280fd6e018feb26fc4c0f8fd7291118086d57c769c63a",
       "image": "parts/oobb_part_plate_circle_11_width_11_height_6_depth/3dpr_presentation.png",
       "dimensions_mm": [
         164.0,
         164.0,
         6.0
       ],
-      "key": "d9eb95bb2cc844d7b74f9685",
+      "key": "fa0ce66c714221087bb99369",
       "sheet_version": 3,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
-      "image_sha256": "080611d7507550221b9aa3008c0eee99c9dc686a77532e6de7949bcc4d0fd032"
+      "image_sha256": "3641e859f35c7de5eb9ad5e0d85f9070225da801f7b24dbbb78caa1bbf18a966"
     },
     {
       "id": "oobb_part_plate_circle_11_width_11_height_6_depth",
       "variant": "true",
       "source": "parts/oobb_part_plate_circle_11_width_11_height_6_depth/true_solidcraft.stl",
-      "source_sha256": "5eb1d07a0a4a7c4a15aa2a72ec00897e94ff06568b2d965a0f6571bec8a24ac6",
+      "source_sha256": "d043344428fd868546ab5b3d67066f45c1891b23c19596b3cba785b1ee98a466",
       "image": "parts/oobb_part_plate_circle_11_width_11_height_6_depth/true_presentation.png",
       "dimensions_mm": [
         164.0,
         164.0,
         6.0
       ],
-      "key": "a14f604a79061b52721a6abd",
+      "key": "9979d668bcc9cca1b40626ca",
       "sheet_version": 3,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
-      "image_sha256": "c9d9c1ac766141fa56cc190a6bf3e720776364e3bc1c83d5698838a2c9e4725e"
+      "image_sha256": "dbb13305a4213579c06d2e29eb5b6acf7470daa55d0fe73e2d6fa88a7cdb2116"
     },
     {
       "id": "oobb_part_plate_circle_13_width_13_height_3_depth",
       "variant": "3dpr",
       "source": "parts/oobb_part_plate_circle_13_width_13_height_3_depth/3dpr_solidcraft.stl",
-      "source_sha256": "fca432de7e2448ada0eeb4ee209665f72999674ed664432c549cab90e90cdd07",
+      "source_sha256": "10f9e1f78a2f42ada9b7d2cf7c9f7fcdfabc1581b23037e9657916d72df1e57d",
       "image": "parts/oobb_part_plate_circle_13_width_13_height_3_depth/3dpr_presentation.png",
       "dimensions_mm": [
         194.0,
         194.0,
         3.0
       ],
-      "key": "e17162de68515bbd11c71144",
+      "key": "11a70832369fc7c6052f9e44",
       "sheet_version": 3,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
-      "image_sha256": "64ee7296a37f8b5364070d1bf38eacc3e440685761c7c53c823e0ba7c23abd08"
+      "image_sha256": "703feaf419fe0e22fa115176f61faa801757374ad4f5d8d79be5bed448f669b6"
     },
     {
       "id": "oobb_part_plate_circle_13_width_13_height_3_depth",
       "variant": "true",
       "source": "parts/oobb_part_plate_circle_13_width_13_height_3_depth/true_solidcraft.stl",
-      "source_sha256": "ae080d458fe6ee1b157af5825f675c770c97e55185b530bdd9011c6570fac335",
+      "source_sha256": "1d4eb5d8f51e0b4cfa5528ce2d8eed4b9b257cb3f4731e35b2c323fc62b3b277",
       "image": "parts/oobb_part_plate_circle_13_width_13_height_3_depth/true_presentation.png",
       "dimensions_mm": [
         194.0,
         194.0,
         3.0
       ],
-      "key": "0db30bbdd72f8297fed7d2db",
+      "key": "d35253cb44a460e40fe2318d",
       "sheet_version": 3,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
-      "image_sha256": "c64739665748ec1cb462ccf8ea6eeaa348f211f48bce66f7fcb08b9c20839891"
+      "image_sha256": "7fa950b227731f92fdf23a2c7f88302e2052b7f8e80363205159e174688df73e"
     },
     {
       "id": "oobb_part_plate_circle_13_width_13_height_6_depth",
       "variant": "3dpr",
       "source": "parts/oobb_part_plate_circle_13_width_13_height_6_depth/3dpr_solidcraft.stl",
-      "source_sha256": "8cdfa3d7fe1530ad75c7fe94312ca0980e6b163c8b4ded01124c2ede8b691b49",
+      "source_sha256": "f1ace2a8318b14c838878e40e581d7c6ed1930a3018af0a3f81005efec4c0219",
       "image": "parts/oobb_part_plate_circle_13_width_13_height_6_depth/3dpr_presentation.png",
       "dimensions_mm": [
         194.0,
         194.0,
         6.0
       ],
-      "key": "fd6918a8ea4989f54e9aedfb",
+      "key": "5afdf7955fc335cb756ec396",
       "sheet_version": 3,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
-      "image_sha256": "f4db8e4b98eb0f6f57bba879b3487da43d4585cd887458c0951bf0bf60a8e459"
+      "image_sha256": "e9b061df4f7e49e34891f74d4db68cb2461223b5001a35101417df566b719fa8"
     },
     {
       "id": "oobb_part_plate_circle_13_width_13_height_6_depth",
       "variant": "true",
       "source": "parts/oobb_part_plate_circle_13_width_13_height_6_depth/true_solidcraft.stl",
-      "source_sha256": "1766b57025c814ae3d08dcbe983bbbfcd0e5760c1a2e8a9b20f89a8ef91987fa",
+      "source_sha256": "b929e658ef8794f7da3efe3c85f00ace8a13160ad7afbca8b7ad94223dabccb0",
       "image": "parts/oobb_part_plate_circle_13_width_13_height_6_depth/true_presentation.png",
       "dimensions_mm": [
         194.0,
         194.0,
         6.0
       ],
-      "key": "feff719ad732cc9103e13095",
+      "key": "45926a487f561d261dbf3c91",
       "sheet_version": 3,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
-      "image_sha256": "b1c38cb286acdf1be807718c5a0f405e87ca165694cbf9d0a37b25d9ef0b268e"
+      "image_sha256": "4416529818343d5e11b0c55c29c43c41ce5f05b7ab8770ac73919a3ac745ac1a"
     },
     {
       "id": "oobb_part_plate_circle_15_width_15_height_3_depth",
       "variant": "3dpr",
       "source": "parts/oobb_part_plate_circle_15_width_15_height_3_depth/3dpr_solidcraft.stl",
-      "source_sha256": "9f3706f90ae5b46786a841f4898816bf40fb533fb27dcf920ce75f7fe51b2f8c",
+      "source_sha256": "c8eadeffb8309607e4c8a30567b2a0be43468ecab16ff878b6f935c124fce08a",
       "image": "parts/oobb_part_plate_circle_15_width_15_height_3_depth/3dpr_presentation.png",
       "dimensions_mm": [
         224.0,
         224.0,
         3.0
       ],
-      "key": "28f69b3e554a4a5e7c468435",
+      "key": "48384488dda78aaf7de6ae6b",
       "sheet_version": 3,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
-      "image_sha256": "42dc3e0b6590caaff4e482a67d0139aeb17c2b275de852b848d26c3231e64757"
+      "image_sha256": "c6cc2dd59ea75ee40117fdbba9b37d264a4df5e51b362df0fc712fc1c49277dc"
     },
     {
       "id": "oobb_part_plate_circle_15_width_15_height_3_depth",
       "variant": "true",
       "source": "parts/oobb_part_plate_circle_15_width_15_height_3_depth/true_solidcraft.stl",
-      "source_sha256": "4c32621287ed7c8d0106bf6a032a52e02d8cab217fa16e077a862106f12d3338",
+      "source_sha256": "bd606557accc6405d4802a81c90216991d67d62f0925f98607704aa7bb4b5e2c",
       "image": "parts/oobb_part_plate_circle_15_width_15_height_3_depth/true_presentation.png",
       "dimensions_mm": [
         224.0,
         224.0,
         3.0
       ],
-      "key": "554dba8d83e8aab1e795fc8d",
+      "key": "27420f091261322460e21684",
       "sheet_version": 3,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
-      "image_sha256": "1c9a9d2ac85a67428d1ed7860b3fbd7853b2ecb52665458bd857bd5f0722cd2d"
+      "image_sha256": "9167932f5c26e9ae043156ff6169e054cf7ee2c9368f22266e63941abd3fd149"
     },
     {
       "id": "oobb_part_plate_circle_15_width_15_height_6_depth",
       "variant": "3dpr",
       "source": "parts/oobb_part_plate_circle_15_width_15_height_6_depth/3dpr_solidcraft.stl",
-      "source_sha256": "16a0cb45e9b55a0f2c021fb7291b405b115eca7a5c0266f7d6be3f03515140f2",
+      "source_sha256": "f11a70374e925c2b5804593bfa68741fcaf7ee86101c2c2da921174edd1c6da3",
       "image": "parts/oobb_part_plate_circle_15_width_15_height_6_depth/3dpr_presentation.png",
       "dimensions_mm": [
         224.0,
         224.0,
         6.0
       ],
-      "key": "3d6ee94015e5a625692f9304",
+      "key": "9d3a9f3c354b80aeed5b0565",
       "sheet_version": 3,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
-      "image_sha256": "c8e1fb38fef3dccf478f3d1871619725cd9148cca11be9cd4a782d0fc06afb50"
+      "image_sha256": "b43a734377ae1fabd907ce8229c157e42985b7fab3625b9600e7658fb5168460"
     },
     {
       "id": "oobb_part_plate_circle_15_width_15_height_6_depth",
       "variant": "true",
       "source": "parts/oobb_part_plate_circle_15_width_15_height_6_depth/true_solidcraft.stl",
-      "source_sha256": "ad0d6eafc5f8052ed8f87727a2efbfab68a09bdfb9c245fff3a84f0023be6b74",
+      "source_sha256": "21ddd43e8f420e6d1cffde870ae9807b2f52ae8724d6749147f7eada5b1b0a2d",
       "image": "parts/oobb_part_plate_circle_15_width_15_height_6_depth/true_presentation.png",
       "dimensions_mm": [
         224.0,
         224.0,
         6.0
       ],
-      "key": "1ad1bf00755e299e84a2d833",
+      "key": "679b37a80e538e6d6e0c8c2d",
       "sheet_version": 3,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
-      "image_sha256": "9f6df51958e676d432f012f9e77cccbb29cc22d77f12ee4a919ece9e5b0a7dc5"
+      "image_sha256": "928937d30b0892dd1457836dd66c70b4ed88bab4ff9f4cd756c177b0c1a08fc1"
     },
     {
       "id": "oobb_part_plate_circle_3_width_3_height_3_depth",
       "variant": "3dpr",
       "source": "parts/oobb_part_plate_circle_3_width_3_height_3_depth/3dpr_solidcraft.stl",
-      "source_sha256": "d19ee706269e62e06bdfa064b73175f9f6a008bbb61e7bc4bbc21148f2cf8daf",
+      "source_sha256": "1e04a72f56183a278f5a3346834d67b8d9665a0f79e0926c72270205bb7ee256",
       "image": "parts/oobb_part_plate_circle_3_width_3_height_3_depth/3dpr_presentation.png",
       "dimensions_mm": [
         44.0,
         44.0,
         3.0
       ],
-      "key": "cc1bcd9dd921c7f2135d0f89",
+      "key": "b82b6980e201e3f7685d6f2d",
       "sheet_version": 3,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
-      "image_sha256": "45599c27ef751e4c65d80be7ecb175b3c0487a9a01723f3cb84710ade7cbf5e9"
+      "image_sha256": "f73e17352e21a17e14dfe697c09364fe80a7bc9215a47b55538cf16c872e38c0"
     },
     {
       "id": "oobb_part_plate_circle_3_width_3_height_3_depth",
       "variant": "true",
       "source": "parts/oobb_part_plate_circle_3_width_3_height_3_depth/true_solidcraft.stl",
-      "source_sha256": "d1796e3143407d5d86f87b24b951520799b93c7e2b42db39785e9413e730b6a0",
+      "source_sha256": "320805eb6b8649763f298719be809096e07d4f10cae6dceea18e7bde8f1c8ca3",
       "image": "parts/oobb_part_plate_circle_3_width_3_height_3_depth/true_presentation.png",
       "dimensions_mm": [
         44.0,
         44.0,
         3.0
       ],
-      "key": "08a4022eebdb7ccfe1e2305e",
+      "key": "126f28e7d5ba69c0aa0acd23",
       "sheet_version": 3,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
-      "image_sha256": "6ee2598cda949a1b02690004d0ec65822660902b6cee9663e976d13c79f201e3"
+      "image_sha256": "9fad8299d31b01bc6fb6e868d92fe10373f3be923d2914f4638d67a96314d830"
     },
     {
       "id": "oobb_part_plate_circle_3_width_3_height_6_depth",
       "variant": "3dpr",
       "source": "parts/oobb_part_plate_circle_3_width_3_height_6_depth/3dpr_solidcraft.stl",
-      "source_sha256": "ff8a3f653d2e1f73275e6872023104f205b1467be8bffd4f0bdf24f286ea74bd",
+      "source_sha256": "99bdc0d744512ba401e842d0e820da9187b5c6047dee2fc1926bebf24035e3fe",
       "image": "parts/oobb_part_plate_circle_3_width_3_height_6_depth/3dpr_presentation.png",
       "dimensions_mm": [
         44.0,
         44.0,
         6.0
       ],
-      "key": "c5af241a90feb9eec7a4cd05",
+      "key": "2dc85cc09e4573654808ac25",
       "sheet_version": 3,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
-      "image_sha256": "4d8926ae5f4a7938de2e1ea5c8f377bb9b47ff3f28960af9c3084a05897f5d9a"
+      "image_sha256": "4b8515f4cfc43d6a25538eb5f015d29968f3a2b9b66ca16e9e4d64ecde017c95"
     },
     {
       "id": "oobb_part_plate_circle_3_width_3_height_6_depth",
       "variant": "true",
       "source": "parts/oobb_part_plate_circle_3_width_3_height_6_depth/true_solidcraft.stl",
-      "source_sha256": "f48d858430bd234772afd5706c2f98287ae02482f2f621b380eb26749fc42f48",
+      "source_sha256": "1e3360852be7ad4e1e74d772246846b9d1f3314598f475f5ae6921c1226cd9b9",
       "image": "parts/oobb_part_plate_circle_3_width_3_height_6_depth/true_presentation.png",
       "dimensions_mm": [
         44.0,
         44.0,
         6.0
       ],
-      "key": "31d8d59d46eb1350e7beda3d",
+      "key": "dced169d013c9a4ec22adde1",
       "sheet_version": 3,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
-      "image_sha256": "2f4ba2d8b40133989fc16c043e04c274bfbfbcd6a0eec265466e8ebf59a6f638"
+      "image_sha256": "f5f455dd14efaed75599e726a080330926fc3a7e9f9d6c572ff20dca00d3642e"
     },
     {
       "id": "oobb_part_plate_circle_5_width_5_height_3_depth",
       "variant": "3dpr",
       "source": "parts/oobb_part_plate_circle_5_width_5_height_3_depth/3dpr_solidcraft.stl",
-      "source_sha256": "10dd0965b27ebcde316677083939d1b9de585c2d4119110e165de96d4371da67",
+      "source_sha256": "d1730c27f7317f6bc97e830b81e8e3a8d629e2bd6a6d19ab1e06d88e6923e7b3",
       "image": "parts/oobb_part_plate_circle_5_width_5_height_3_depth/3dpr_presentation.png",
       "dimensions_mm": [
         74.0,
         74.0,
         3.0
       ],
-      "key": "4c8037d94c1f60767ad10da6",
+      "key": "80c7bd1d1df4f5954aea049b",
       "sheet_version": 3,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
-      "image_sha256": "abd98002db91cdc31826d99e1b3305a9df03e7e3273f8d94725605c3981d1693"
+      "image_sha256": "060ba063cb6412e69ee5075e30ff6b88ceed707e820443db7076ad47e355e42b"
     },
     {
       "id": "oobb_part_plate_circle_5_width_5_height_3_depth",
       "variant": "true",
       "source": "parts/oobb_part_plate_circle_5_width_5_height_3_depth/true_solidcraft.stl",
-      "source_sha256": "ec41feeb6b39b836af471ca14bfc8e3b192102c38ff50a66119bc88cf51719b5",
+      "source_sha256": "8dce8952c5fa040e8c3f0147f3226fd386a81aa584dc715691752c27e14afe44",
       "image": "parts/oobb_part_plate_circle_5_width_5_height_3_depth/true_presentation.png",
       "dimensions_mm": [
         74.0,
         74.0,
         3.0
       ],
-      "key": "b12442a9b88efb431892e960",
+      "key": "bc9070550f59fbdc6568efc6",
       "sheet_version": 3,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
-      "image_sha256": "cc50ac1a16923df909809c4694f1b4191665959d7a1d205862ff49f76742bdf7"
+      "image_sha256": "cbe8830f3117bcd608fc6537cbc2af69299854208ee66bce4869fee376a189c2"
     },
     {
       "id": "oobb_part_plate_circle_5_width_5_height_6_depth",
       "variant": "3dpr",
       "source": "parts/oobb_part_plate_circle_5_width_5_height_6_depth/3dpr_solidcraft.stl",
-      "source_sha256": "a09ac58432882d0bd5d94781af5d4e87feddf967fb0750d64f97246e3ca08e41",
+      "source_sha256": "9973533f94f2cc1dc440988bf99bc6c181a3bf562f462ef295e5cbd20cdb1014",
       "image": "parts/oobb_part_plate_circle_5_width_5_height_6_depth/3dpr_presentation.png",
       "dimensions_mm": [
         74.0,
         74.0,
         6.0
       ],
-      "key": "4335a741e3d53899b63ea091",
+      "key": "1c077b13a3b0ff1909fc12b8",
       "sheet_version": 3,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
-      "image_sha256": "a4eb0b8d832d09d0562290f8e418bb01101c638a5b89b51430907faa276d9e1c"
+      "image_sha256": "59482e7a716ad5e8a7144db330326c54e317a1c0d271e25a68a05ffb5d25c626"
     },
     {
       "id": "oobb_part_plate_circle_5_width_5_height_6_depth",
       "variant": "true",
       "source": "parts/oobb_part_plate_circle_5_width_5_height_6_depth/true_solidcraft.stl",
-      "source_sha256": "b731809b84303cbf26aee5e23ff5b56cc5e4c37f4e32363894a3c0bb4ee1ddab",
+      "source_sha256": "bb047423e153b30f4ca23b164996b86a7d76fcc26abe7c47ea6ced56da632389",
       "image": "parts/oobb_part_plate_circle_5_width_5_height_6_depth/true_presentation.png",
       "dimensions_mm": [
         74.0,
         74.0,
         6.0
       ],
-      "key": "deaf01257d62f118be96ab87",
+      "key": "4d28e1d8a7a6130c972f65f1",
       "sheet_version": 3,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
-      "image_sha256": "8c3ff356c8760006de5c06ac7bdc4e0da82b3ddc48e1832149c18464d87cfc52"
+      "image_sha256": "54be46e4ac11be790899626436bfd09e9d5dd0d4fe95c52aaa0dcd31e13f0f21"
     },
     {
       "id": "oobb_part_plate_circle_7_width_7_height_3_depth",
       "variant": "3dpr",
       "source": "parts/oobb_part_plate_circle_7_width_7_height_3_depth/3dpr_solidcraft.stl",
-      "source_sha256": "5de4310d18e0894098944fd12005b6defbda9c2dc3f8be0b502e38c08d26457d",
+      "source_sha256": "17f9475e2f3c70b5554700ec5b6d39137b96ea1fec1d9e615190aec5f1a9b715",
       "image": "parts/oobb_part_plate_circle_7_width_7_height_3_depth/3dpr_presentation.png",
       "dimensions_mm": [
         104.0,
         104.0,
         3.0
       ],
-      "key": "f334c89d06f46105487e8ad5",
+      "key": "9291b65fc7e6f361430592bb",
       "sheet_version": 3,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
-      "image_sha256": "73ed1a90339cc8d95e1083988584ddc7b2cdc6ca1b0485323f9ac9e0440b8d7a"
+      "image_sha256": "3c474e51d597d853d221c838c32c83187e9f46beef36f56dec92aaa21907218e"
     },
     {
       "id": "oobb_part_plate_circle_7_width_7_height_3_depth",
       "variant": "true",
       "source": "parts/oobb_part_plate_circle_7_width_7_height_3_depth/true_solidcraft.stl",
-      "source_sha256": "9ddf081c23d4c32ecf1a3b95c6849c5d90489d5ac8428453a365296e64bc42f3",
+      "source_sha256": "046446f47273d6d9faeb4d1ab557186c7503f79a45009010f676cd1a2f91d267",
       "image": "parts/oobb_part_plate_circle_7_width_7_height_3_depth/true_presentation.png",
       "dimensions_mm": [
         104.0,
         104.0,
         3.0
       ],
-      "key": "3f362bf7f7965c957d548c29",
+      "key": "51b4d9732e516a15b5697089",
       "sheet_version": 3,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
-      "image_sha256": "468897ef4f8adfb56f578e991256bf4e747dcf6b7080ca820830394d0c4c99f2"
+      "image_sha256": "221779136bdd4bf147ec792b189c2aef2d09373b669c920efdb556cddceff497"
     },
     {
       "id": "oobb_part_plate_circle_7_width_7_height_6_depth",
       "variant": "3dpr",
       "source": "parts/oobb_part_plate_circle_7_width_7_height_6_depth/3dpr_solidcraft.stl",
-      "source_sha256": "b29cd6ba1feb7b1525557a8807f83fe99f51cb11e0044d335d47b7150a71e266",
+      "source_sha256": "4d654a6a5b4babaaee6bc113aec65ed69a36b354fc3cb859cb2090754c68c669",
       "image": "parts/oobb_part_plate_circle_7_width_7_height_6_depth/3dpr_presentation.png",
       "dimensions_mm": [
         104.0,
         104.0,
         6.0
       ],
-      "key": "d364cdc97e005c9cdab174c9",
+      "key": "2debfb653e3884730b8592c9",
       "sheet_version": 3,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
-      "image_sha256": "3d08aa232efd84c941c27f3a4e24d6e3090145c3efd311e83956b7db15b54c1c"
+      "image_sha256": "487e32e7a09797d3f4e1402587a197c9d044360f68bcf5d434abebecb429e315"
     },
     {
       "id": "oobb_part_plate_circle_7_width_7_height_6_depth",
       "variant": "true",
       "source": "parts/oobb_part_plate_circle_7_width_7_height_6_depth/true_solidcraft.stl",
-      "source_sha256": "4a620e1609d31657f931f40a8d400ef0c792b781d00a842b07ca9d81f19fe3ca",
+      "source_sha256": "35f5044aead34076cb094f9793b576e5dca332673984408b6a7c2872e6527ceb",
       "image": "parts/oobb_part_plate_circle_7_width_7_height_6_depth/true_presentation.png",
       "dimensions_mm": [
         104.0,
         104.0,
         6.0
       ],
-      "key": "6b660507cca6eab02b86a6c0",
+      "key": "3a12de35b850f23bf8eebb3c",
       "sheet_version": 3,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
-      "image_sha256": "f081c50a56ae02a639cad975ee153fc81d226213fe771991d2a2a6b2fcb5cf9e"
+      "image_sha256": "0e8a0c6531a581bc445650636ef9dac77554540efaae35d4f73d6d7937f50e81"
     },
     {
       "id": "oobb_part_plate_circle_9_width_9_height_3_depth",
       "variant": "3dpr",
       "source": "parts/oobb_part_plate_circle_9_width_9_height_3_depth/3dpr_solidcraft.stl",
-      "source_sha256": "e68ddb32baf0e6057a607f3f95839937e6b8ef497bf343362280ebf4565abe21",
+      "source_sha256": "fd278b7e3c35c3222f581242c9bc3fd4f553072f54092dc52d4ccb31f8fc4e5c",
       "image": "parts/oobb_part_plate_circle_9_width_9_height_3_depth/3dpr_presentation.png",
       "dimensions_mm": [
         134.0,
         134.0,
         3.0
       ],
-      "key": "3d95e02144c2d5a846c7482c",
+      "key": "6a894b64409e1d243ca376e3",
       "sheet_version": 3,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
-      "image_sha256": "3f533dd9607002dda93fa54cf78d53e2021c0d79effe3a81a58b59e0dd5b0b05"
+      "image_sha256": "37ae38838d802155915ef277db0dc3f249e05e370ae014299547bca70172b281"
     },
     {
       "id": "oobb_part_plate_circle_9_width_9_height_3_depth",
       "variant": "true",
       "source": "parts/oobb_part_plate_circle_9_width_9_height_3_depth/true_solidcraft.stl",
-      "source_sha256": "093edd63e055612f6bb78a2bcf2295f1f17d08010d0a3fd73967817bbe7b8e07",
+      "source_sha256": "a34160dbd7e660eb2d4c31ed905b6d2912380682d6d651d64511bf8ad3eb8678",
       "image": "parts/oobb_part_plate_circle_9_width_9_height_3_depth/true_presentation.png",
       "dimensions_mm": [
         134.0,
         134.0,
         3.0
       ],
-      "key": "a21b04b33c113558d4f91fe1",
+      "key": "361734c39eaedf19d35f520c",
       "sheet_version": 3,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
-      "image_sha256": "de722bea628b0131c64584e8904b98b35040310844660e64904476ff5da4ee96"
+      "image_sha256": "4435bfbbd0116cd48d0a290942f4dd34a8e6e7c9d0658ff5ef95fc26952f5724"
     },
     {
       "id": "oobb_part_plate_circle_9_width_9_height_6_depth",
       "variant": "3dpr",
       "source": "parts/oobb_part_plate_circle_9_width_9_height_6_depth/3dpr_solidcraft.stl",
-      "source_sha256": "fde6042e22916bdc903268755dd50d04af414b1221a2d6fae82f2844ec4d073b",
+      "source_sha256": "70ec587f8f669304b4c42bc340d671d313db7998b1efcabe47bbe7db2c61111c",
       "image": "parts/oobb_part_plate_circle_9_width_9_height_6_depth/3dpr_presentation.png",
       "dimensions_mm": [
         134.0,
         134.0,
         6.0
       ],
-      "key": "57a31ee926a37662815673cd",
+      "key": "392b36116874eb29154b4996",
       "sheet_version": 3,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
-      "image_sha256": "6a3d5bdf5632d965d91af41b2cda3579908349cfce22d0195358c3c931b00cdf"
+      "image_sha256": "357f5a696e55eb3a018849e607358fdeba68c81258d583e42e51dc562e7a4ac6"
     },
     {
       "id": "oobb_part_plate_circle_9_width_9_height_6_depth",
       "variant": "true",
       "source": "parts/oobb_part_plate_circle_9_width_9_height_6_depth/true_solidcraft.stl",
-      "source_sha256": "ae9d8995b6153c8a5c7cfc69fe3e0bb17344f938effed5f6bc0cbfd532e0d63a",
+      "source_sha256": "8491f694361928d1b6916ac90c42730622872967d137adadc920457b2eca99c2",
       "image": "parts/oobb_part_plate_circle_9_width_9_height_6_depth/true_presentation.png",
       "dimensions_mm": [
         134.0,
         134.0,
         6.0
       ],
-      "key": "a101dac658ec9b95115f7d53",
+      "key": "6efeeb23d682a7c8c60015af",
       "sheet_version": 3,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
-      "image_sha256": "13ee40c399554cb2ee8abfc4cd3dd45b016ebc7b17fc009e83558a1d8770f849"
+      "image_sha256": "e1450e9c8956e1a8a323c3ce3dedf45d5d80d269ffa47dbeb039c13c8e2bdf71"
     }
   ]
 }
