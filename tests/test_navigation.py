@@ -33,10 +33,10 @@ class NavigationTests(unittest.TestCase):
         (obsolete / "large.stl").write_bytes(b"old duplicate")
         navigation.generate_navigation(self.parts)
         leaf = self.root / "navigation_oobb/oobb/plate/5_width"
-        self.assertEqual({p.name for p in leaf.iterdir()}, {"README.md", "oomp_id.txt"})
+        self.assertEqual({p.name for p in leaf.iterdir()}, {"README.md", "oomp_id.txt", "3dpr_solidcraft.stl"})
         self.assertEqual((leaf / "oomp_id.txt").read_text(), self.part_id + "\n")
         self.assertFalse(obsolete.exists())
-        self.assertEqual((self.part / "3dpr_solidcraft.stl").read_bytes(), b"test mesh")
+        self.assertEqual((leaf / "3dpr_solidcraft.stl").read_bytes(), (self.part / "3dpr_solidcraft.stl").read_bytes())
         self.assertIn("All details are retained", (leaf / "README.md").read_text())
         category = leaf.parent / "README.md"
         self.assertIn(f"({navigation.link(self.part, category)}/)", category.read_text())
@@ -47,7 +47,7 @@ class NavigationTests(unittest.TestCase):
                 self.assertFalse(target.endswith("README.md"), (page, target))
         for page in (self.root / "README.md", self.part / "README.md"):
             headings = re.findall(r'^## (.+)$', page.read_text(), flags=re.M)
-            self.assertEqual(headings, ["Summary", "Details", "Parts", "Assembly"])
+            self.assertEqual(headings, ["Details", "Parts", "Assembly"] if page == self.root / "README.md" else ["Summary", "Details", "Parts", "Assembly"])
 
     def test_regeneration_is_stable_and_preserves_manual_readme_text(self):
         (self.part / "README.md").write_text("Personal assembly notes.\n")
@@ -73,6 +73,7 @@ class NavigationTests(unittest.TestCase):
         second.mkdir()
         (second / "working.yaml").write_text(yaml.safe_dump({**self.data,
             "id": "another_part", "taxonomy_3": "7_width"}))
+        (second / "3dpr_solidcraft.stl").write_bytes(b"second mesh")
         navigation.generate_navigation(self.parts)
         content = (self.root / "README.md").read_text()
         self.assertIn("(navigation_oobb/oobb/plate/)", content)

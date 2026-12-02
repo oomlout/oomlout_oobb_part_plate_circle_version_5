@@ -133,6 +133,10 @@ def generate_navigation(folder="parts", sort=None):
         directories.update(relative.parents)
         pages[relative / "README.md"] = part_page(part, source, navigation / relative / "README.md", navigation)
         pages[relative / "oomp_id.txt"] = part.get("id", source.name) + "\n"
+        mesh = source / "3dpr_solidcraft.stl"
+        if not mesh.is_file():
+            raise FileNotFoundError(f"Missing production STL: {mesh}")
+        pages[relative / mesh.name] = mesh.read_bytes()
         canonical = source / "README.md"
         canonical_pages[canonical] = generated_markdown(canonical, part_page(part, source, canonical, navigation))
     for relative in sorted(directories, key=str):
@@ -165,19 +169,19 @@ def generate_navigation(folder="parts", sort=None):
         if not preview.is_file():
             preview = source / "3dpr_solidcraft.png"
         if preview.is_file():
-            hero = [f"![AI-generated CAD preview of an OOBB plate]({link(preview, project / 'README.md')})", "",
+            hero = [f"[![AI-generated CAD preview of an OOBB plate]({link(preview, project / 'README.md')})]({link(source, project / 'README.md')}/)", "",
                     f"Representative plate: [{text(source.name)}]({link(source, project / 'README.md')}/).", ""]
             break
-    root_lines = ["# OOBB circle plates", "", NOTICE, "", "## Summary", "",
+    root_lines = ["# OOBB circle plates", "",
                   "Parametric circular OOBB plates for modular prototyping and mounting. "
                   "This repository includes editable SolidCraft and OpenSCAD sources, print-adjusted STL files and laser-cut outlines.",
-                  "", ORIGIN, "", *hero, "## Details", "",
+                  "", "This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.", "", NOTICE, "", *hero, "## Details", "",
                   f"The current generated catalogue contains **{len(leaves)} {'part' if len(leaves) == 1 else 'parts'}**. "
                   f"[Browse OOBB navigation by size]({discovery_url}).", "",
                   "Run `python action_make_all.py` to rebuild the configured selection. "
                   "Run `python working_navigation.py` to refresh only documentation and navigation.", "",
                   "OpenSCAD STL export is disabled in make-all; printable meshes come from SolidCraft. "
-                  "Navigation contains Markdown and OOMP ID text files linking to the canonical files in `parts`.", "",
+                  "Navigation leaves contain a byte-verified production STL beside the README and OOMP ID.", "",
                   "Run `python render_plates.py` to refresh the studio renders and documentation. "
                   "Unchanged meshes reuse their existing renders."]
     root_lines += ["", "Width and height use the 15 mm OOBB grid. Depth is in millimetres. "
@@ -201,7 +205,10 @@ def generate_navigation(folder="parts", sort=None):
         for relative, content in pages.items():
             target = replacement / relative
             target.parent.mkdir(parents=True, exist_ok=True)
-            target.write_text(content, encoding="utf-8")
+            if isinstance(content, bytes):
+                target.write_bytes(content)
+            else:
+                target.write_text(content, encoding="utf-8")
         assert navigation.parent == project and stage.parent == project
         for target, content in canonical_pages.items():
             target.write_text(content, encoding="utf-8")
@@ -210,6 +217,8 @@ def generate_navigation(folder="parts", sort=None):
             target = navigation / relative
             target.parent.mkdir(parents=True, exist_ok=True)
             os.replace(replacement / relative, target)
+            if isinstance(pages[relative], bytes) and target.read_bytes() != pages[relative]:
+                raise ValueError(f"Navigation mesh differs from production: {target}")
         for target in navigation.rglob("*"):
             if target.is_file() and target.relative_to(navigation) not in pages:
                 assert target.resolve().is_relative_to(navigation)

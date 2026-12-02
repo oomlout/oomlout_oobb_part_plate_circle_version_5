@@ -277,6 +277,20 @@ width: 5
 
 One printed plate. The nominal and print-adjusted models are alternatives. No mounting hardware is specified for this standalone part.
 
+<!-- oobb-print-projects:start -->
+### Print plates
+
+Bambu Lab P1S · 0.4 mm nozzle · PLA
+
+**[working.3mf](working.3mf)**
+
+| Plate | Design | Pieces | Print notes |
+| --- | --- | --- | --- |
+| 1 | Oobb Part Plate Circle 5 Width 5 Height 3 Depth | 1 | Print one copy in the supplied production orientation. |
+
+[Plate details (YAML)](plates.yaml)
+<!-- oobb-print-projects:end -->
+
 ## Assembly
 
 This is a single-piece part; no assembly is required. Download the print-adjusted SolidCraft STL for slicing, or the DXF for a laser-cut outline.

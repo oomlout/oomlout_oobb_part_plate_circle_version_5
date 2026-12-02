@@ -1,15 +1,13 @@
 <!-- oobb-presentation:start -->
 # OOBB circle plates
 
-AI-generated images and instructions. Errors possible.
-
-## Summary
-
 Parametric circular OOBB plates for modular prototyping and mounting. This repository includes editable SolidCraft and OpenSCAD sources, print-adjusted STL files and laser-cut outlines.
 
-This is an entirely AI-generated coding project. The generated outputs are included and usually work, but the main purpose of publishing it is to give others a starting point for modifying the project with their own AI tools.
+This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
-![AI-generated CAD preview of an OOBB plate](parts/oobb_part_plate_circle_5_width_5_height_3_depth/3dpr_presentation.png)
+AI-generated images and instructions. Errors possible.
+
+[![AI-generated CAD preview of an OOBB plate](parts/oobb_part_plate_circle_5_width_5_height_3_depth/3dpr_presentation.png)](parts/oobb_part_plate_circle_5_width_5_height_3_depth/)
 
 Representative plate: [oobb_part_plate_circle_5_width_5_height_3_depth](parts/oobb_part_plate_circle_5_width_5_height_3_depth/).
 
@@ -19,7 +17,7 @@ The current generated catalogue contains **14 parts**. [Browse OOBB navigation b
 
 Run `python action_make_all.py` to rebuild the configured selection. Run `python working_navigation.py` to refresh only documentation and navigation.
 
-OpenSCAD STL export is disabled in make-all; printable meshes come from SolidCraft. Navigation contains Markdown and OOMP ID text files linking to the canonical files in `parts`.
+OpenSCAD STL export is disabled in make-all; printable meshes come from SolidCraft. Navigation leaves contain a byte-verified production STL beside the README and OOMP ID.
 
 Run `python render_plates.py` to refresh the studio renders and documentation. Unchanged meshes reuse their existing renders.
 
@@ -28,6 +26,12 @@ Width and height use the 15 mm OOBB grid. Depth is in millimetres. Width equals 
 ## Parts
 
 Choose one plate for the required size. Native nominal and print-adjusted models are alternatives. Application-specific mounting hardware is not included in this catalogue.
+
+<!-- oobb-print-projects:start -->
+## 3D Print
+
+The combined 3MFs and plate summary are in [`output/main/`](output/main/). Each design has its own printer files in `parts/<id>/`.
+<!-- oobb-print-projects:end -->
 
 ## Assembly
 

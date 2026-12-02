@@ -1,0 +1,334 @@
+project: OOBB circular plates
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 14
+files:
+- file: working.3mf
+  sha256: ea285768f4f806eb4ebb867d2524d9dd1f98593f145468e55d78c72d8f0b1646
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_plate_circle_11_width_11_height_3_depth
+    name: Oobb Part Plate Circle 11 Width 11 Height 3 Depth
+    source_stls:
+    - parts/oobb_part_plate_circle_11_width_11_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 78cd7934f4c00997c51789517c64e1ac43232c8775f742009e4b4c3f18182fc6
+    objects:
+    - name: Oobb Part Plate Circle 11 Width 11 Height 3 Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in the supplied production orientation.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_part_plate_circle_11_width_11_height_6_depth
+    name: Oobb Part Plate Circle 11 Width 11 Height 6 Depth
+    source_stls:
+    - parts/oobb_part_plate_circle_11_width_11_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 4ee5ff40f84ca9e83ea280fd6e018feb26fc4c0f8fd7291118086d57c769c63a
+    objects:
+    - name: Oobb Part Plate Circle 11 Width 11 Height 6 Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in the supplied production orientation.
+  - plate: 3
+    catalogue_plate: 3
+    part_id: oobb_part_plate_circle_13_width_13_height_3_depth
+    name: Oobb Part Plate Circle 13 Width 13 Height 3 Depth
+    source_stls:
+    - parts/oobb_part_plate_circle_13_width_13_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 10f9e1f78a2f42ada9b7d2cf7c9f7fcdfabc1581b23037e9657916d72df1e57d
+    objects:
+    - name: Oobb Part Plate Circle 13 Width 13 Height 3 Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in the supplied production orientation.
+  - plate: 4
+    catalogue_plate: 4
+    part_id: oobb_part_plate_circle_13_width_13_height_6_depth
+    name: Oobb Part Plate Circle 13 Width 13 Height 6 Depth
+    source_stls:
+    - parts/oobb_part_plate_circle_13_width_13_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - f1ace2a8318b14c838878e40e581d7c6ed1930a3018af0a3f81005efec4c0219
+    objects:
+    - name: Oobb Part Plate Circle 13 Width 13 Height 6 Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in the supplied production orientation.
+  - plate: 5
+    catalogue_plate: 5
+    part_id: oobb_part_plate_circle_15_width_15_height_3_depth
+    name: Oobb Part Plate Circle 15 Width 15 Height 3 Depth
+    source_stls:
+    - parts/oobb_part_plate_circle_15_width_15_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - c8eadeffb8309607e4c8a30567b2a0be43468ecab16ff878b6f935c124fce08a
+    objects:
+    - name: Oobb Part Plate Circle 15 Width 15 Height 3 Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in the supplied production orientation.
+  - plate: 6
+    catalogue_plate: 6
+    part_id: oobb_part_plate_circle_15_width_15_height_6_depth
+    name: Oobb Part Plate Circle 15 Width 15 Height 6 Depth
+    source_stls:
+    - parts/oobb_part_plate_circle_15_width_15_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - f11a70374e925c2b5804593bfa68741fcaf7ee86101c2c2da921174edd1c6da3
+    objects:
+    - name: Oobb Part Plate Circle 15 Width 15 Height 6 Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in the supplied production orientation.
+  - plate: 7
+    catalogue_plate: 7
+    part_id: oobb_part_plate_circle_3_width_3_height_3_depth
+    name: Oobb Part Plate Circle 3 Width 3 Height 3 Depth
+    source_stls:
+    - parts/oobb_part_plate_circle_3_width_3_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 1e04a72f56183a278f5a3346834d67b8d9665a0f79e0926c72270205bb7ee256
+    objects:
+    - name: Oobb Part Plate Circle 3 Width 3 Height 3 Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in the supplied production orientation.
+  - plate: 8
+    catalogue_plate: 8
+    part_id: oobb_part_plate_circle_3_width_3_height_6_depth
+    name: Oobb Part Plate Circle 3 Width 3 Height 6 Depth
+    source_stls:
+    - parts/oobb_part_plate_circle_3_width_3_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 99bdc0d744512ba401e842d0e820da9187b5c6047dee2fc1926bebf24035e3fe
+    objects:
+    - name: Oobb Part Plate Circle 3 Width 3 Height 6 Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in the supplied production orientation.
+  - plate: 9
+    catalogue_plate: 9
+    part_id: oobb_part_plate_circle_5_width_5_height_3_depth
+    name: Oobb Part Plate Circle 5 Width 5 Height 3 Depth
+    source_stls:
+    - parts/oobb_part_plate_circle_5_width_5_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - d1730c27f7317f6bc97e830b81e8e3a8d629e2bd6a6d19ab1e06d88e6923e7b3
+    objects:
+    - name: Oobb Part Plate Circle 5 Width 5 Height 3 Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in the supplied production orientation.
+- file: working_2.3mf
+  sha256: 5d553efe1173628d641abe7694a3f554b03cf5b861fc86a461819bf10bec1dda
+  plates:
+  - plate: 1
+    catalogue_plate: 10
+    part_id: oobb_part_plate_circle_5_width_5_height_6_depth
+    name: Oobb Part Plate Circle 5 Width 5 Height 6 Depth
+    source_stls:
+    - parts/oobb_part_plate_circle_5_width_5_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 9973533f94f2cc1dc440988bf99bc6c181a3bf562f462ef295e5cbd20cdb1014
+    objects:
+    - name: Oobb Part Plate Circle 5 Width 5 Height 6 Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in the supplied production orientation.
+  - plate: 2
+    catalogue_plate: 11
+    part_id: oobb_part_plate_circle_7_width_7_height_3_depth
+    name: Oobb Part Plate Circle 7 Width 7 Height 3 Depth
+    source_stls:
+    - parts/oobb_part_plate_circle_7_width_7_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 17f9475e2f3c70b5554700ec5b6d39137b96ea1fec1d9e615190aec5f1a9b715
+    objects:
+    - name: Oobb Part Plate Circle 7 Width 7 Height 3 Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in the supplied production orientation.
+  - plate: 3
+    catalogue_plate: 12
+    part_id: oobb_part_plate_circle_7_width_7_height_6_depth
+    name: Oobb Part Plate Circle 7 Width 7 Height 6 Depth
+    source_stls:
+    - parts/oobb_part_plate_circle_7_width_7_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 4d654a6a5b4babaaee6bc113aec65ed69a36b354fc3cb859cb2090754c68c669
+    objects:
+    - name: Oobb Part Plate Circle 7 Width 7 Height 6 Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in the supplied production orientation.
+  - plate: 4
+    catalogue_plate: 13
+    part_id: oobb_part_plate_circle_9_width_9_height_3_depth
+    name: Oobb Part Plate Circle 9 Width 9 Height 3 Depth
+    source_stls:
+    - parts/oobb_part_plate_circle_9_width_9_height_3_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - fd278b7e3c35c3222f581242c9bc3fd4f553072f54092dc52d4ccb31f8fc4e5c
+    objects:
+    - name: Oobb Part Plate Circle 9 Width 9 Height 3 Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in the supplied production orientation.
+  - plate: 5
+    catalogue_plate: 14
+    part_id: oobb_part_plate_circle_9_width_9_height_6_depth
+    name: Oobb Part Plate Circle 9 Width 9 Height 6 Depth
+    source_stls:
+    - parts/oobb_part_plate_circle_9_width_9_height_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 70ec587f8f669304b4c42bc340d671d313db7998b1efcabe47bbe7db2c61111c
+    objects:
+    - name: Oobb Part Plate Circle 9 Width 9 Height 6 Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in the supplied production orientation.
+makerworld:
+  design_type: Original
+  model_name: OOBB circular plates
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+  material: PLA
+  print_profiles:
+  - file: working.3mf
+    name: OOBB circular plates · 1–9
+    description: Catalogue plates 1–9. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_2.3mf
+    name: OOBB circular plates · 10–14
+    description: Catalogue plates 10–14. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+format: oobb-print-projects-v1
+scope: catalogue
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+description: Round OOBB mounting plates.
+slice_validation:
+- file: working.3mf
+  sha256: ea285768f4f806eb4ebb867d2524d9dd1f98593f145468e55d78c72d8f0b1646
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 11932610
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 23696456
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 15672526
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 31155878
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 18758894
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 37653175
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 365190
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 685994
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1646519
+    warnings: ''
+- file: working_2.3mf
+  sha256: 5d553efe1173628d641abe7694a3f554b03cf5b861fc86a461819bf10bec1dda
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3264767
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4442680
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 8912361
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7907544
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 15700075
+    warnings: ''

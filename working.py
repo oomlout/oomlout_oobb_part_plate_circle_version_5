@@ -76,6 +76,10 @@ def run(**kwargs):
         import working_navigation
         working_navigation.generate_navigation()
 
+    if native and native_context["export_stl"]:
+        import working_3mf
+        working_3mf.main(filter=kwargs.get("filter", ""), slice_profiles=kwargs.get("slice_profiles", False))
+
 
 
 

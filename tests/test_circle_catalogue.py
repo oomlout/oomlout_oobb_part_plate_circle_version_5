@@ -32,3 +32,17 @@ class CircleCatalogueTests(unittest.TestCase):
         import working_scad
         with self.assertRaisesRegex(ValueError, "equal width and height"):
             working_scad.get_plate({}, width=3, height=5)
+
+    def test_bed_exclusion_uses_actual_circle_footprint(self):
+        import numpy as np
+        import trimesh
+        from working_3mf import arrange
+        bed = np.array([256.0, 256.0])
+        excluded = [(np.array([0.0, 0.0]), np.array([18.0, 28.0]))]
+        circle = trimesh.creation.cylinder(radius=112, height=3, sections=128)
+        circle.apply_translation([0, 0, 1.5])
+        self.assertEqual(len(arrange([('circle', circle)], bed, excluded, 256)), 1)
+        square = trimesh.creation.box(extents=[224, 224, 3])
+        square.apply_translation([0, 0, 1.5])
+        with self.assertRaises(ValueError):
+            arrange([('square', square)], bed, excluded, 256)
