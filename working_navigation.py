@@ -227,6 +227,12 @@ def generate_navigation(folder="parts", sort=None):
             if not any(target.iterdir()):
                 assert target.resolve().is_relative_to(navigation)
                 target.rmdir()
+    main_index = project / "output/main/plates.yaml"
+    if main_index.is_file():
+        import sys
+        sys.path.insert(0, str(project / "components/print_profiles"))
+        from print_project_readmes import update_print_links
+        update_print_links(project, [*project.glob("parts/*/plates.yaml"), main_index])
     result = {"parts": len(leaves), "navigation_files": len(pages),
               "navigation_bytes": sum(p.stat().st_size for p in navigation.rglob("*") if p.is_file())}
     print(f"Generated OOBB navigation: {result}")
