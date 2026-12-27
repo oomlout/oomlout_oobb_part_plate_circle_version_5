@@ -1,0 +1,18 @@
+{
+  "home": "README.md",
+  "mode": "design",
+  "render": [
+    "blender",
+    "-b",
+    "--factory-startup",
+    "--disable-autoexec",
+    "--python-exit-code",
+    "1",
+    "-t",
+    "8",
+    "-P",
+    "showcase/studio.py"
+  ],
+  "extra": [],
+  "exclude": []
+}

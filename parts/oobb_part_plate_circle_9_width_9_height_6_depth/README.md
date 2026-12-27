@@ -1,6 +1,12 @@
 <!-- oobb-presentation:start -->
 # OOBB circle plate, 134 mm diameter, 6 mm thick
 
+<!-- workshop:start -->
+[Print project](working.3mf) · [Native STL](3dpr_solidcraft.stl)
+
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 AI-generated images and instructions. Errors possible.
 
 ## Summary
