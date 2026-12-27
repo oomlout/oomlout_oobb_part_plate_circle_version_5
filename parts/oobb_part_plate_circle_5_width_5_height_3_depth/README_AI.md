@@ -43,7 +43,7 @@ for name in files:
 
 To rebuild from the editable definition, run `python action_make_all.py --filter oobb_part_plate_circle_5_width_5_height_3_depth` from the repository root. This updates published files and can also refresh shared indexes.
 
-**Check the result** — Measure the disc diameter and centre bore. Compare perimeter holes with the selected hole map and retain the native production mesh. Check the mating hole pattern and fit with the intended hardware.
+**Check the result** — Measure the disc diameter and centre bore. Compare perimeter holes with the selected hole map and retain the native production mesh. Check clearance around the outside through a full turn, including bolt heads and the index. Check the mating hole pattern and fit with the intended hardware.
 
 [Layout SCAD](3dpr.scad) · [Native print mesh](3dpr_solidcraft.stl) · [Printer project](working.3mf) · [Plate assignments](plates.yaml) · [First of 1 indexed pieces](part_1/)
 <!-- workshop:end -->

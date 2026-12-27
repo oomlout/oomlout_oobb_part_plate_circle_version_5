@@ -2,6 +2,10 @@
 # OOBB circle plate, 74 mm diameter, 3 mm thick
 
 <!-- workshop:start -->
+[Print project](working.3mf) · [Native STL](3dpr_solidcraft.stl)
+
+**Before you print** — Check clearance around the outside through a full turn, including bolt heads and the index.
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 
