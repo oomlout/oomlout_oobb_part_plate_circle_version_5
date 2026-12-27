@@ -1,6 +1,20 @@
 <!-- oobb-presentation:start -->
 # OOBB circle plates
 
+<!-- workshop:start -->
+Build a round platform on a hub. Select the diameter and depth by the usable mounting area around the centre hole.
+
+[Example design](parts/oobb_part_plate_circle_5_width_5_height_3_depth/) · [Print project](parts/oobb_part_plate_circle_5_width_5_height_3_depth/working.3mf) · [Native STL](parts/oobb_part_plate_circle_5_width_5_height_3_depth/3dpr_solidcraft.stl) · [Browse sizes](navigation_oobb/)
+
+[![a rotary indexing table](showcase/in-use.jpg)](showcase/workshop.blend)
+
+*A 5 × 5 circle plate sits on an illustrative rotary base. Three OOMP M6 hex bolts locate the hub and a small yellow index shows the reading position.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
+
+**Before you print** — Check clearance around the outside through a full turn, including bolt heads and the index.
+
+[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.
+<!-- workshop:end -->
+
 [Choose a size](#choose-a-size) / [Size chart (CSV)](sizes.csv) / [Build guide](SOLIDCRAFT_MIGRATION.md) / [Regeneration notes](README_AI.md)
 
 Parametric circular OOBB plates for modular prototyping and mounting. This repository includes editable SolidCraft and OpenSCAD sources, print-adjusted STL files and laser-cut outlines.
