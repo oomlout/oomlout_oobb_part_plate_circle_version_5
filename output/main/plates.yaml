@@ -228,107 +228,121 @@ description: Round OOBB mounting plates.
 slice_validation:
 - file: working.3mf
   sha256: ea285768f4f806eb4ebb867d2524d9dd1f98593f145468e55d78c72d8f0b1646
-  slicer: Bambu Studio 02.09.02.62
+  slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 11932610
+    gcode_bytes: 11933156
     warnings: ''
+    pause_after_mm: []
   - plate: 2
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 23696456
+    gcode_bytes: 23696454
     warnings: ''
+    pause_after_mm: []
   - plate: 3
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 15672526
+    gcode_bytes: 15672733
     warnings: ''
+    pause_after_mm: []
   - plate: 4
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 31155878
+    gcode_bytes: 31157298
     warnings: ''
+    pause_after_mm: []
   - plate: 5
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 18758894
+    gcode_bytes: 18757476
     warnings: ''
+    pause_after_mm: []
   - plate: 6
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 37653175
+    gcode_bytes: 37653817
     warnings: ''
+    pause_after_mm: []
   - plate: 7
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 365190
+    gcode_bytes: 365220
     warnings: ''
+    pause_after_mm: []
   - plate: 8
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 685994
+    gcode_bytes: 686132
     warnings: ''
+    pause_after_mm: []
   - plate: 9
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 1646519
+    gcode_bytes: 1646678
     warnings: ''
+    pause_after_mm: []
 - file: working_2.3mf
   sha256: 5d553efe1173628d641abe7694a3f554b03cf5b861fc86a461819bf10bec1dda
-  slicer: Bambu Studio 02.09.02.62
+  slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 3264767
+    gcode_bytes: 3264601
     warnings: ''
+    pause_after_mm: []
   - plate: 2
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 4442680
+    gcode_bytes: 4443623
     warnings: ''
+    pause_after_mm: []
   - plate: 3
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 8912361
+    gcode_bytes: 8911980
     warnings: ''
+    pause_after_mm: []
   - plate: 4
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 7907544
+    gcode_bytes: 7906804
     warnings: ''
+    pause_after_mm: []
   - plate: 5
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 15700075
+    gcode_bytes: 15699920
     warnings: ''
+    pause_after_mm: []

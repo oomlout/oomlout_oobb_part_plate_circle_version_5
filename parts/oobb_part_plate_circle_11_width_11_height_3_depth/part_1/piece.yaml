@@ -1,0 +1,16 @@
+parent: oobb_part_plate_circle_11_width_11_height_3_depth
+index: 1
+role: plate
+name: OOBB circle plate, 164 mm diameter, 3 mm thick
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/3cgbpq_1
+  bip: https://oom.lt/bip/fiction_ahead_lawn_hawk_1
+  md5: https://oom.lt/md5/55c0a5_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_circle_11_width_11_height_3_depth_1
+stl_sha256: 78cd7934f4c00997c51789517c64e1ac43232c8775f742009e4b4c3f18182fc6
+scad_sha256: b520272b754adc9223b526689be8f15b6279ee2f823d01a350e5b86cd6e70d5c
+filament: 1
+quantity: 1
+png_sha256: 1c46bef12d0bb9c3bcf3b71c97c5925e7d4814226cc1723171d4c38f9adfb9e3

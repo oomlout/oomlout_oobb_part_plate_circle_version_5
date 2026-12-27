@@ -1,0 +1,16 @@
+parent: oobb_part_plate_circle_13_width_13_height_3_depth
+index: 1
+role: plate
+name: OOBB circle plate, 194 mm diameter, 3 mm thick
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/553mpp_1
+  bip: https://oom.lt/bip/long_crush_enforce_imitate_1
+  md5: https://oom.lt/md5/83c6a1_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_circle_13_width_13_height_3_depth_1
+stl_sha256: 10f9e1f78a2f42ada9b7d2cf7c9f7fcdfabc1581b23037e9657916d72df1e57d
+scad_sha256: 0b593b798aede08f773d6fb58d9bae98e402ff4935f4f085d19e4ab6f84b25ce
+filament: 1
+quantity: 1
+png_sha256: d85883e874ce795cfb59ea96fe0510135c36954ab1cd3336a9e6b51fee889b48

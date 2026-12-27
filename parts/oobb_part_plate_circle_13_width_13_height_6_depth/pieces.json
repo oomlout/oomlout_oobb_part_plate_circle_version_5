@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_circle_13_width_13_height_6_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB circle plate, 194 mm diameter, 6 mm thick",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1m188h_1",
+      "bip": "https://oom.lt/bip/citizen_magic_balcony_make_1",
+      "md5": "https://oom.lt/md5/2950b8_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_circle_13_width_13_height_6_depth_1"
+    },
+    "stl_sha256": "f1ace2a8318b14c838878e40e581d7c6ed1930a3018af0a3f81005efec4c0219",
+    "scad_sha256": "730ca58d71128e9479899b60b75a819cb6e05ea662d53b0ba3ade4f973084a0b",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "c5e37c4ae774936edc8c18b1543bf6ce44a3c7198b97d04486fc3d44545e2cdd"
+  }
+]

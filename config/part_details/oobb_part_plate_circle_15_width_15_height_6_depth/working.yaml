@@ -1,0 +1,34 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: plate
+taxonomy_4: circle
+taxonomy_5: 15_width
+taxonomy_6: 15_height
+taxonomy_7: 6_depth
+width: 15
+height: 15
+depth: 6
+item_specific: circle
+oobb_type: plate
+run_scad: true
+run_solidcraft: true
+units:
+  width: OOBB
+  height: OOBB
+  depth: mm
+printed_pieces:
+- index: 1
+  role: plate
+  quantity: 1
+  plate: 1
+  slot: 1
+  source: 3dpr
+fabrication:
+  form: circle
+  cut_stock: false
+  assembly: false
+  grid_mm: 15
+  edge_allowance_mm: 1
+  rim_radius_mm: 1.5
+  evidence: Published production files at 1cf0ad64
+  open_checks: Check the mating hole pattern and fit with the intended hardware.

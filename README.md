@@ -1,6 +1,8 @@
 <!-- oobb-presentation:start -->
 # OOBB circle plates
 
+[Choose a size](#choose-a-size) / [Size chart (CSV)](sizes.csv) / [Build guide](SOLIDCRAFT_MIGRATION.md) / [Regeneration notes](README_AI.md)
+
 Parametric circular OOBB plates for modular prototyping and mounting. This repository includes editable SolidCraft and OpenSCAD sources, print-adjusted STL files and laser-cut outlines.
 
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
@@ -13,27 +15,37 @@ Representative plate: [oobb_part_plate_circle_5_width_5_height_3_depth](parts/oo
 
 ## Details
 
-The current generated catalogue contains **14 parts**. [Browse OOBB navigation by size](navigation_oobb/oobb/part/plate/circle/).
+The catalogue has **14 designs**. [Browse by size](navigation_oobb/oobb/part/plate/circle/).
 
-Run `python action_make_all.py` to rebuild the configured selection. Run `python working_navigation.py` to refresh only documentation and navigation.
-
-OpenSCAD STL export is disabled in make-all; printable meshes come from SolidCraft. Navigation leaves contain a byte-verified production STL beside the README and OOMP ID.
-
-Run `python render_plates.py` to refresh the studio renders and documentation. Unchanged meshes reuse their existing renders.
-
-Width and height use the 15 mm OOBB grid. Depth is in millimetres. Width equals height and denotes the circle diameter in grid units; outside diameter is size × 15 − 1 mm. Sizes are 3, 5, 7, 9, 11, 13 and 15, each in 3 mm and 6 mm depths. Top and bottom outer edges have the same 1.5 mm rounding as the regular plates. Both the M6 grid and M3 half-grid holes use the original manufacturing allowances. Each part folder contains its files and complete metadata.
+The nominal diameter is 15 mm times the grid size minus 1 mm. The 1.5 mm edge rounds meet on a 3 mm plate. On a 6 mm plate they leave a 3 mm straight wall between them.
 
 ## Parts
 
-Choose one plate for the required size. Native nominal and print-adjusted models are alternatives. Application-specific mounting hardware is not included in this catalogue.
+### Choose a size
+
+Select the depth to open a plate. Diameter and depth are in millimetres. The outside diameter is measured across the widest part of the rounded edge. Both thicknesses have the same hole centres.
+
+| Diameter | M6 | M3 | Depth |
+| --- | --- | --- | --- |
+| 44 | 5 | 8 | [3](parts/oobb_part_plate_circle_3_width_3_height_3_depth/) / [6](parts/oobb_part_plate_circle_3_width_3_height_6_depth/) |
+| 74 | 13 | 36 | [3](parts/oobb_part_plate_circle_5_width_5_height_3_depth/) / [6](parts/oobb_part_plate_circle_5_width_5_height_6_depth/) |
+| 104 | 29 | 92 | [3](parts/oobb_part_plate_circle_7_width_7_height_3_depth/) / [6](parts/oobb_part_plate_circle_7_width_7_height_6_depth/) |
+| 134 | 57 | 164 | [3](parts/oobb_part_plate_circle_9_width_9_height_3_depth/) / [6](parts/oobb_part_plate_circle_9_width_9_height_6_depth/) |
+| 164 | 89 | 244 | [3](parts/oobb_part_plate_circle_11_width_11_height_3_depth/) / [6](parts/oobb_part_plate_circle_11_width_11_height_6_depth/) |
+| 194 | 121 | 352 | [3](parts/oobb_part_plate_circle_13_width_13_height_3_depth/) / [6](parts/oobb_part_plate_circle_13_width_13_height_6_depth/) |
+| 224 | 161 | 472 | [3](parts/oobb_part_plate_circle_15_width_15_height_3_depth/) / [6](parts/oobb_part_plate_circle_15_width_15_height_6_depth/) |
+
+The [size chart](sizes.csv) includes direct links to printer projects, CAD, laser outlines and centre coordinates. M6 holes are on the 15 mm grid. Smaller M3 holes fill the remaining half-grid positions inside the rim.
+
+**104 mm plates** omit eight outer M6 holes to clear the rounded edge. See the [marked positions](parts/oobb_part_plate_circle_7_width_7_height_3_depth/holes.svg) before choosing a mounting pattern.
 
 <!-- oobb-print-projects:start -->
 ## 3D Print
 
-The combined 3MFs and plate summary are in [`output/main/`](output/main/). Each design has its own printer files in `parts/<id>/`.
+The combined 3MFs and plate summary are in [`output/main/`](output/main/). See the [print plate guide](output/main/README.md) for plate names and settings. Each design has its own printer files in `parts/<id>/`.
 <!-- oobb-print-projects:end -->
 
 ## Assembly
 
-Each plate is a single piece. Download its print-adjusted STL and prepare it in your slicer, or use the flat DXF for laser cutting.
+Each plate prints as one piece. Use the production STL or the matching printer project. The flat laser alternative has straight edges. Supply hardware to suit the mating part.
 <!-- oobb-presentation:end -->

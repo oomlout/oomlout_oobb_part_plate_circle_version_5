@@ -41,11 +41,13 @@ def main():
     for metadata in parts:
         assert "(3dpr_presentation.png)" in (metadata.parent / "README.md").read_text()
     nav_files = [p for p in (ROOT / "navigation_oobb").rglob("*") if p.is_file()]
-    assert all(p.name in ("README.md", "oomp_id.txt") for p in nav_files)
+    assert all(p.name in ("README.md", "oomp_id.txt", "3dpr_solidcraft.stl") for p in nav_files)
     for identifier in (ROOT / "navigation_oobb").rglob("oomp_id.txt"):
-        assert {p.name for p in identifier.parent.iterdir()} == {"README.md", "oomp_id.txt"}
+        assert {p.name for p in identifier.parent.iterdir()} == {"README.md", "oomp_id.txt", "3dpr_solidcraft.stl"}
+        mesh = ROOT/"parts"/identifier.read_text().strip()/"3dpr_solidcraft.stl"
+        assert sha(identifier.with_name(mesh.name)) == sha(mesh)
     qa = ROOT / "build/presentation/qa"
-    qa.mkdir(exist_ok=True)
+    qa.mkdir(parents=True, exist_ok=True)
     # Both variants, ordered in pairs; only derived review thumbnails live here.
     for start in range(0, len(records), 48):
         canvas = Image.new("RGB", (1536, 1488), "white")

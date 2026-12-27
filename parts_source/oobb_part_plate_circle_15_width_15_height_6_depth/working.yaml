@@ -1,4 +1,13 @@
 depth: 6
+fabrication:
+  assembly: false
+  cut_stock: false
+  edge_allowance_mm: 1
+  evidence: Published production files at 1cf0ad64
+  form: circle
+  grid_mm: 15
+  open_checks: Check the mating hole pattern and fit with the intended hardware.
+  rim_radius_mm: 1.5
 height: 15
 item_specific: circle
 oobb_details:
@@ -6,9 +15,20 @@ oobb_details:
   height: 15
   oobb_name: circle
   oobb_type: plate
+  printed_pieces:
+  - index: 1
+    name: OOBB circle plate, 224 mm diameter, 6 mm thick
+    plate: 1
+    quantity: 1
+    role: plate
+    slot: 1
+    source: 3dpr
   run_scad: true
   run_solidcraft: true
   width: 15
+oobb_type: plate
+run_scad: true
+run_solidcraft: true
 taxonomy_1: oobb
 taxonomy_10: ''
 taxonomy_11: ''
@@ -24,4 +44,8 @@ taxonomy_6: 15_height
 taxonomy_7: 6_depth
 taxonomy_8: ''
 taxonomy_9: ''
+units:
+  depth: mm
+  height: OOBB
+  width: OOBB
 width: 15

@@ -1,0 +1,16 @@
+parent: oobb_part_plate_circle_11_width_11_height_6_depth
+index: 1
+role: plate
+name: OOBB circle plate, 164 mm diameter, 6 mm thick
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/2gem0z_1
+  bip: https://oom.lt/bip/discover_lemon_airport_include_1
+  md5: https://oom.lt/md5/3eeff8_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_circle_11_width_11_height_6_depth_1
+stl_sha256: 4ee5ff40f84ca9e83ea280fd6e018feb26fc4c0f8fd7291118086d57c769c63a
+scad_sha256: bca2f4fa8da8d3ee1dd318d7df9930e364f92f32d29d49aa5cf3db68c3066752
+filament: 1
+quantity: 1
+png_sha256: ae235c66a116de89d27528b4aecc5fa10b64092df147f5d1ecbe66ef2cc8f931

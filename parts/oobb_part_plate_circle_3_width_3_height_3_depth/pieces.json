@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_circle_3_width_3_height_3_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB circle plate, 44 mm diameter, 3 mm thick",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/6fgodl_1",
+      "bip": "https://oom.lt/bip/pill_door_glare_issue_1",
+      "md5": "https://oom.lt/md5/a4c82d_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_circle_3_width_3_height_3_depth_1"
+    },
+    "stl_sha256": "1e04a72f56183a278f5a3346834d67b8d9665a0f79e0926c72270205bb7ee256",
+    "scad_sha256": "4770081f3931790c6ee9d4cd223d8118e5a0c7b619a1dc9c1d0c5352b7b7a6e7",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "22444e745ab6f71a7cfe0c7cc3c7aca8e2eff3eaf4f70271d88dc72f2151c394"
+  }
+]

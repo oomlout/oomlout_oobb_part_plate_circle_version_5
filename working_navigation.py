@@ -58,7 +58,7 @@ def part_page(part, source, page, navigation):
              "", ORIGIN, ""]
     for name in ("3dpr_presentation.png", "3dpr_solidcraft.png", "3dpr.png", "true_solidcraft.png", "initial_generated.png"):
         if (source / name).is_file():
-            lines += [f"![AI-generated CAD preview of {text(title)}]({link(source / name, page)})", ""]
+            lines += [f"[![AI-generated CAD preview of {text(title)}]({link(source / name, page)})]({link(source, page)}/)", ""]
             break
     lines += ["## Details", "", f"**Full OOMP ID:** `{part_id}`", "",
               f"[Part folder]({link(source, page)}/) · "
@@ -87,10 +87,18 @@ def part_page(part, source, page, navigation):
               "No mounting hardware is specified for this standalone part.", "",
               "## Assembly", "", "This is a single-piece part; no assembly is required. "
               "Download the print-adjusted SolidCraft STL for slicing, or the DXF for a laser-cut outline.", ""]
+    if part.get("fabrication"):
+        from working_readmes import part_links, title as circle_title
+        lines[0] = "# " + circle_title(part)
+        lines[lines.index("## Parts")+2:lines.index("## Assembly")] = part_links(source, part, page, link)
+        lines[lines.index("## Assembly")+2] = (
+            "Print one plate flat using the print-adjusted STL or printer project. For a cut plate use the flat DXF. "
+            "A flat cut gives a straight edge. The printed profile has 1.5 mm rounds on both faces. "
+            "Select mounting hardware to suit the mating part and check the physical fit.")
     return "\n".join(lines)
 
 
-def generate_navigation(folder="parts", sort=None):
+def generate_navigation(folder="parts", sort=None, *, selected=''):
     source_root = Path(folder).absolute()
     if not source_root.is_dir() or is_link(source_root):
         raise ValueError(f"Expected an ordinary parts directory: {source_root}")
@@ -124,6 +132,17 @@ def generate_navigation(folder="parts", sort=None):
         leaves[relative] = (source, part)
     if any(a != b and a in b.parents for a in leaves for b in leaves):
         raise ValueError("A part navigation path cannot also be a category")
+
+    modular = (project/"config/part_details").is_dir()
+    if modular:
+        from working_readmes import notes, picker
+        from working_printed_pieces import main as publish_pieces
+        expected = {p.parent.name for p in (project/"config/part_details").glob("*/working.yaml")}
+        present = {source.name for source, _ in leaves.values()}
+        if present - expected or any(selected in key for key in expected - present):
+            raise ValueError("Materialize the selected circle records before publishing.")
+        publish_pieces(root=project, filter=selected)
+        notes(list(leaves.values()), project)
 
     pages = {}
     canonical_pages = {}
@@ -194,6 +213,17 @@ def generate_navigation(folder="parts", sort=None):
                    "Application-specific mounting hardware is not included in this catalogue.", "", "## Assembly", "",
                    "Each plate is a single piece. Download its print-adjusted STL and prepare it in your slicer, "
                    "or use the flat DXF for laser cutting.", ""]
+    if modular:
+        root_lines[2:2] = ["[Choose a size](#choose-a-size) / [Size chart (CSV)](sizes.csv) / "
+                           "[Build guide](SOLIDCRAFT_MIGRATION.md) / [Regeneration notes](README_AI.md)", ""]
+        root_lines[root_lines.index("## Details")+2:root_lines.index("## Parts")] = [
+            f"The catalogue has **{len(leaves)} designs**. [Browse by size]({discovery_url}).", "",
+            "The nominal diameter is 15 mm times the grid size minus 1 mm. The 1.5 mm edge rounds meet on a "
+            "3 mm plate. On a 6 mm plate they leave a 3 mm straight wall between them.", ""]
+        root_lines[root_lines.index("## Parts")+2:root_lines.index("## Assembly")] = picker(list(leaves.values()), project, link)
+        root_lines[root_lines.index("## Assembly")+2] = (
+            "Each plate prints as one piece. Use the production STL or the matching printer project. "
+            "The flat laser alternative has straight edges. Supply hardware to suit the mating part.")
     canonical_pages[project / "README.md"] = generated_markdown(project / "README.md", "\n".join(root_lines))
 
     # Stage all pages, then synchronize in place: Windows can keep the root
@@ -228,11 +258,11 @@ def generate_navigation(folder="parts", sort=None):
                 assert target.resolve().is_relative_to(navigation)
                 target.rmdir()
     main_index = project / "output/main/plates.yaml"
-    if main_index.is_file():
+    if main_index.is_file() or modular:
         import sys
         sys.path.insert(0, str(project / "components/print_profiles"))
         from print_project_readmes import update_print_links
-        update_print_links(project, [*project.glob("parts/*/plates.yaml"), main_index])
+        update_print_links(project, [*project.glob("parts/*/plates.yaml"), *([main_index] if main_index.is_file() else [])])
     result = {"parts": len(leaves), "navigation_files": len(pages),
               "navigation_bytes": sum(p.stat().st_size for p in navigation.rglob("*") if p.is_file())}
     print(f"Generated OOBB navigation: {result}")

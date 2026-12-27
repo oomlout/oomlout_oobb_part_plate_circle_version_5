@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_circle_3_width_3_height_6_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/93c13q_1",
+      "bip": "https://oom.lt/bip/trouble_early_weasel_lamp_1",
+      "md5": "https://oom.lt/md5/e908a7_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_circle_3_width_3_height_6_depth_1"
+    },
+    "stl_sha256": "99bdc0d744512ba401e842d0e820da9187b5c6047dee2fc1926bebf24035e3fe",
+    "scad_sha256": "b8e8751fb5a166239bd916ae90712789d86d69c10b0e4b0735715983451aed40",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "b2996334c79045849c7a6444dc6850b9149e7b422a2c0e68f4262ba9d2fa6112"
+  }
+]

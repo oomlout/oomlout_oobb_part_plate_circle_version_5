@@ -25,7 +25,11 @@ def create_generic(**kwargs):
         os.makedirs(directory_source)
     directories = os.listdir(directory_source)
     part_filter = kwargs.get("filter", "")
-    for directory  in directories:
+    if os.path.isdir("config/part_details"):
+        from working_populate import definitions
+        from oomp_populate_helper import build_oomp_id
+        directories = [build_oomp_id(spec) for spec in definitions(filter=part_filter)]
+    for directory in directories:
         # Retain the source catalog without materializing unselected parts.
         if part_filter and part_filter not in directory:
             continue
@@ -222,7 +226,10 @@ def create_generic(**kwargs):
 
 
 
-    oomp.add_parts(parts, **kwargs)
+    oomp.add_parts(parts, wait_for_completion=True)
+    for part in parts:
+        if part.get("oobb_details", {}).get("printed_pieces"):
+            update_labels(part["directory"])
 
     #dd file copy
     for part in parts:
@@ -240,12 +247,27 @@ def create_generic(**kwargs):
                     except Exception as e:
                         print(f"      error copying file: {e}") 
 
-    import time
-    time.sleep(2)
 
+def update_labels(directory):
+    from pathlib import Path
+    import yaml
+    from oomp_labels import printed_codes, alpha_codes
+    from jinja2 import Template
+    folder = Path(directory)
+    path = folder / "working.yaml"
+    part = yaml.safe_load(path.read_bytes())
+    alpha, phrase = printed_codes(part)
+    url = f"https://github.com/oomlout/oomlout_oobb_part_plate_circle_version_5/tree/main/parts/{folder.name}"
+    part.update(md5_6_alpha=alpha, md5_6_alpha_upper=alpha.upper(),
+                md5_6_alpha_legacy=alpha_codes(part["md5"])[0],
+                bip_39_4_word_underscore=phrase, bip_39_4_word_space=phrase.replace("_", " "),
+                link_github=url, link_main=url, link_redirect=url)
+    part["project_name"] = "oomlout_oobb_part_plate_circle_version_5"
+    path.write_text(yaml.safe_dump(part, allow_unicode=True, indent=4), encoding="utf-8")
+    template = Path("source_file/template_jinja/template_jinja_label_oomlout_76_2_mm_50_8_mm/working.svg.j2")
+    label = Template(template.read_text(encoding="utf-8")).render(p=part)
+    (folder/"label_oomp.svg").write_text(label, encoding="utf-8")
 
 
 if __name__ == "__main__":
-    # run the function
-    load_parts()    
-    
+    main()

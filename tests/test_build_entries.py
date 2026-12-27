@@ -27,7 +27,7 @@ def run_entry(filename, **kwargs):
     modules = {name: record(name) for name in BACKENDS}
     modules["render_plates"] = record("render_plates")
     modules["working_3mf"] = record("working_3mf")
-    modules["working_navigation"] = SimpleNamespace(generate_navigation=lambda: None)
+    modules["working_navigation"] = SimpleNamespace(generate_navigation=lambda **options: None)
     modules["working"] = load("working.py")
     with patch.dict(sys.modules, modules):
         load(filename).main(**kwargs)

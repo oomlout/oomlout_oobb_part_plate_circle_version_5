@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 804" width="740" height="804" role="img" aria-labelledby="title description">
+<title id="title">104 mm circle plate / 3 mm depth</title>
+<desc id="description">Print-adjusted bores seen from above. Positive X points right and positive Y points up. Teal is M6 and orange is M3.</desc>
+<rect width="740" height="804" fill="#f8f7f2"/>
+<g font-family="Arial, sans-serif" fill="#183a40">
+<text x="28" y="40" font-size="25" font-weight="bold">OOBB   /   104 mm circle</text>
+<text x="712" y="39" text-anchor="end" font-size="19">3 mm thick</text>
+<circle cx="370" cy="396" r="300" fill="#e3efec" stroke="#183a40" stroke-width="2"/>
+<circle cx="370" cy="396" r="291.34615" fill="none" stroke="#96b9b7" stroke-width="1.4"/>
+<path d="M50 396 H690 M370 76 V716" stroke="#769e9d" stroke-dasharray="6 6" stroke-width="1.5"/>
+<text x="698" y="402" font-size="19">+X</text>
+<text x="370" y="67" text-anchor="middle" font-size="19">+Y</text>
+<circle data-size="M3" cx="326.73077" cy="136.38462" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-7.5, 45) mm</title></circle>
+<circle data-size="M6" cx="370.00000" cy="136.38462" r="18.75000" fill="white" stroke="#00696e" stroke-width="1.8"><title>M6 at (0, 45) mm</title></circle>
+<circle data-size="M3" cx="413.26923" cy="136.38462" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (7.5, 45) mm</title></circle>
+<circle data-size="M3" cx="240.19231" cy="179.65385" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-22.5, 37.5) mm</title></circle>
+<circle data-size="M3" cx="283.46154" cy="179.65385" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-15, 37.5) mm</title></circle>
+<circle data-size="M3" cx="326.73077" cy="179.65385" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-7.5, 37.5) mm</title></circle>
+<circle data-size="M3" cx="370.00000" cy="179.65385" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (0, 37.5) mm</title></circle>
+<circle data-size="M3" cx="413.26923" cy="179.65385" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (7.5, 37.5) mm</title></circle>
+<circle data-size="M3" cx="456.53846" cy="179.65385" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (15, 37.5) mm</title></circle>
+<circle data-size="M3" cx="499.80769" cy="179.65385" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (22.5, 37.5) mm</title></circle>
+<circle data-size="M6" cx="196.92308" cy="222.92308" r="18.75000" fill="white" stroke="#00696e" stroke-width="1.8"><title>M6 at (-30, 30) mm</title></circle>
+<circle data-size="M3" cx="240.19231" cy="222.92308" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-22.5, 30) mm</title></circle>
+<circle data-size="M6" cx="283.46154" cy="222.92308" r="18.75000" fill="white" stroke="#00696e" stroke-width="1.8"><title>M6 at (-15, 30) mm</title></circle>
+<circle data-size="M3" cx="326.73077" cy="222.92308" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-7.5, 30) mm</title></circle>
+<circle data-size="M6" cx="370.00000" cy="222.92308" r="18.75000" fill="white" stroke="#00696e" stroke-width="1.8"><title>M6 at (0, 30) mm</title></circle>
+<circle data-size="M3" cx="413.26923" cy="222.92308" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (7.5, 30) mm</title></circle>
+<circle data-size="M6" cx="456.53846" cy="222.92308" r="18.75000" fill="white" stroke="#00696e" stroke-width="1.8"><title>M6 at (15, 30) mm</title></circle>
+<circle data-size="M3" cx="499.80769" cy="222.92308" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (22.5, 30) mm</title></circle>
+<circle data-size="M6" cx="543.07692" cy="222.92308" r="18.75000" fill="white" stroke="#00696e" stroke-width="1.8"><title>M6 at (30, 30) mm</title></circle>
+<circle data-size="M3" cx="153.65385" cy="266.19231" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-37.5, 22.5) mm</title></circle>
+<circle data-size="M3" cx="196.92308" cy="266.19231" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-30, 22.5) mm</title></circle>
+<circle data-size="M3" cx="240.19231" cy="266.19231" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-22.5, 22.5) mm</title></circle>
+<circle data-size="M3" cx="283.46154" cy="266.19231" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-15, 22.5) mm</title></circle>
+<circle data-size="M3" cx="326.73077" cy="266.19231" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-7.5, 22.5) mm</title></circle>
+<circle data-size="M3" cx="370.00000" cy="266.19231" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (0, 22.5) mm</title></circle>
+<circle data-size="M3" cx="413.26923" cy="266.19231" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (7.5, 22.5) mm</title></circle>
+<circle data-size="M3" cx="456.53846" cy="266.19231" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (15, 22.5) mm</title></circle>
+<circle data-size="M3" cx="499.80769" cy="266.19231" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (22.5, 22.5) mm</title></circle>
+<circle data-size="M3" cx="543.07692" cy="266.19231" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (30, 22.5) mm</title></circle>
+<circle data-size="M3" cx="586.34615" cy="266.19231" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (37.5, 22.5) mm</title></circle>
+<circle data-size="M3" cx="153.65385" cy="309.46154" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-37.5, 15) mm</title></circle>
+<circle data-size="M6" cx="196.92308" cy="309.46154" r="18.75000" fill="white" stroke="#00696e" stroke-width="1.8"><title>M6 at (-30, 15) mm</title></circle>
+<circle data-size="M3" cx="240.19231" cy="309.46154" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-22.5, 15) mm</title></circle>
+<circle data-size="M6" cx="283.46154" cy="309.46154" r="18.75000" fill="white" stroke="#00696e" stroke-width="1.8"><title>M6 at (-15, 15) mm</title></circle>
+<circle data-size="M3" cx="326.73077" cy="309.46154" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-7.5, 15) mm</title></circle>
+<circle data-size="M6" cx="370.00000" cy="309.46154" r="18.75000" fill="white" stroke="#00696e" stroke-width="1.8"><title>M6 at (0, 15) mm</title></circle>
+<circle data-size="M3" cx="413.26923" cy="309.46154" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (7.5, 15) mm</title></circle>
+<circle data-size="M6" cx="456.53846" cy="309.46154" r="18.75000" fill="white" stroke="#00696e" stroke-width="1.8"><title>M6 at (15, 15) mm</title></circle>
+<circle data-size="M3" cx="499.80769" cy="309.46154" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (22.5, 15) mm</title></circle>
+<circle data-size="M6" cx="543.07692" cy="309.46154" r="18.75000" fill="white" stroke="#00696e" stroke-width="1.8"><title>M6 at (30, 15) mm</title></circle>
+<circle data-size="M3" cx="586.34615" cy="309.46154" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (37.5, 15) mm</title></circle>
+<circle data-size="M3" cx="110.38462" cy="352.73077" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-45, 7.5) mm</title></circle>
+<circle data-size="M3" cx="153.65385" cy="352.73077" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-37.5, 7.5) mm</title></circle>
+<circle data-size="M3" cx="196.92308" cy="352.73077" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-30, 7.5) mm</title></circle>
+<circle data-size="M3" cx="240.19231" cy="352.73077" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-22.5, 7.5) mm</title></circle>
+<circle data-size="M3" cx="283.46154" cy="352.73077" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-15, 7.5) mm</title></circle>
+<circle data-size="M3" cx="326.73077" cy="352.73077" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-7.5, 7.5) mm</title></circle>
+<circle data-size="M3" cx="370.00000" cy="352.73077" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (0, 7.5) mm</title></circle>
+<circle data-size="M3" cx="413.26923" cy="352.73077" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (7.5, 7.5) mm</title></circle>
+<circle data-size="M3" cx="456.53846" cy="352.73077" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (15, 7.5) mm</title></circle>
+<circle data-size="M3" cx="499.80769" cy="352.73077" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (22.5, 7.5) mm</title></circle>
+<circle data-size="M3" cx="543.07692" cy="352.73077" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (30, 7.5) mm</title></circle>
+<circle data-size="M3" cx="586.34615" cy="352.73077" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (37.5, 7.5) mm</title></circle>
+<circle data-size="M3" cx="629.61538" cy="352.73077" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (45, 7.5) mm</title></circle>
+<circle data-size="M6" cx="110.38462" cy="396.00000" r="18.75000" fill="white" stroke="#00696e" stroke-width="1.8"><title>M6 at (-45, 0) mm</title></circle>
+<circle data-size="M3" cx="153.65385" cy="396.00000" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-37.5, 0) mm</title></circle>
+<circle data-size="M6" cx="196.92308" cy="396.00000" r="18.75000" fill="white" stroke="#00696e" stroke-width="1.8"><title>M6 at (-30, 0) mm</title></circle>
+<circle data-size="M3" cx="240.19231" cy="396.00000" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-22.5, 0) mm</title></circle>
+<circle data-size="M6" cx="283.46154" cy="396.00000" r="18.75000" fill="white" stroke="#00696e" stroke-width="1.8"><title>M6 at (-15, 0) mm</title></circle>
+<circle data-size="M3" cx="326.73077" cy="396.00000" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-7.5, 0) mm</title></circle>
+<circle data-size="M6" cx="370.00000" cy="396.00000" r="18.75000" fill="white" stroke="#00696e" stroke-width="1.8"><title>M6 at (0, 0) mm</title></circle>
+<circle data-size="M3" cx="413.26923" cy="396.00000" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (7.5, 0) mm</title></circle>
+<circle data-size="M6" cx="456.53846" cy="396.00000" r="18.75000" fill="white" stroke="#00696e" stroke-width="1.8"><title>M6 at (15, 0) mm</title></circle>
+<circle data-size="M3" cx="499.80769" cy="396.00000" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (22.5, 0) mm</title></circle>
+<circle data-size="M6" cx="543.07692" cy="396.00000" r="18.75000" fill="white" stroke="#00696e" stroke-width="1.8"><title>M6 at (30, 0) mm</title></circle>
+<circle data-size="M3" cx="586.34615" cy="396.00000" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (37.5, 0) mm</title></circle>
+<circle data-size="M6" cx="629.61538" cy="396.00000" r="18.75000" fill="white" stroke="#00696e" stroke-width="1.8"><title>M6 at (45, 0) mm</title></circle>
+<circle data-size="M3" cx="110.38462" cy="439.26923" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-45, -7.5) mm</title></circle>
+<circle data-size="M3" cx="153.65385" cy="439.26923" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-37.5, -7.5) mm</title></circle>
+<circle data-size="M3" cx="196.92308" cy="439.26923" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-30, -7.5) mm</title></circle>
+<circle data-size="M3" cx="240.19231" cy="439.26923" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-22.5, -7.5) mm</title></circle>
+<circle data-size="M3" cx="283.46154" cy="439.26923" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-15, -7.5) mm</title></circle>
+<circle data-size="M3" cx="326.73077" cy="439.26923" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-7.5, -7.5) mm</title></circle>
+<circle data-size="M3" cx="370.00000" cy="439.26923" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (0, -7.5) mm</title></circle>
+<circle data-size="M3" cx="413.26923" cy="439.26923" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (7.5, -7.5) mm</title></circle>
+<circle data-size="M3" cx="456.53846" cy="439.26923" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (15, -7.5) mm</title></circle>
+<circle data-size="M3" cx="499.80769" cy="439.26923" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (22.5, -7.5) mm</title></circle>
+<circle data-size="M3" cx="543.07692" cy="439.26923" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (30, -7.5) mm</title></circle>
+<circle data-size="M3" cx="586.34615" cy="439.26923" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (37.5, -7.5) mm</title></circle>
+<circle data-size="M3" cx="629.61538" cy="439.26923" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (45, -7.5) mm</title></circle>
+<circle data-size="M3" cx="153.65385" cy="482.53846" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-37.5, -15) mm</title></circle>
+<circle data-size="M6" cx="196.92308" cy="482.53846" r="18.75000" fill="white" stroke="#00696e" stroke-width="1.8"><title>M6 at (-30, -15) mm</title></circle>
+<circle data-size="M3" cx="240.19231" cy="482.53846" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-22.5, -15) mm</title></circle>
+<circle data-size="M6" cx="283.46154" cy="482.53846" r="18.75000" fill="white" stroke="#00696e" stroke-width="1.8"><title>M6 at (-15, -15) mm</title></circle>
+<circle data-size="M3" cx="326.73077" cy="482.53846" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-7.5, -15) mm</title></circle>
+<circle data-size="M6" cx="370.00000" cy="482.53846" r="18.75000" fill="white" stroke="#00696e" stroke-width="1.8"><title>M6 at (0, -15) mm</title></circle>
+<circle data-size="M3" cx="413.26923" cy="482.53846" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (7.5, -15) mm</title></circle>
+<circle data-size="M6" cx="456.53846" cy="482.53846" r="18.75000" fill="white" stroke="#00696e" stroke-width="1.8"><title>M6 at (15, -15) mm</title></circle>
+<circle data-size="M3" cx="499.80769" cy="482.53846" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (22.5, -15) mm</title></circle>
+<circle data-size="M6" cx="543.07692" cy="482.53846" r="18.75000" fill="white" stroke="#00696e" stroke-width="1.8"><title>M6 at (30, -15) mm</title></circle>
+<circle data-size="M3" cx="586.34615" cy="482.53846" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (37.5, -15) mm</title></circle>
+<circle data-size="M3" cx="153.65385" cy="525.80769" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-37.5, -22.5) mm</title></circle>
+<circle data-size="M3" cx="196.92308" cy="525.80769" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-30, -22.5) mm</title></circle>
+<circle data-size="M3" cx="240.19231" cy="525.80769" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-22.5, -22.5) mm</title></circle>
+<circle data-size="M3" cx="283.46154" cy="525.80769" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-15, -22.5) mm</title></circle>
+<circle data-size="M3" cx="326.73077" cy="525.80769" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-7.5, -22.5) mm</title></circle>
+<circle data-size="M3" cx="370.00000" cy="525.80769" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (0, -22.5) mm</title></circle>
+<circle data-size="M3" cx="413.26923" cy="525.80769" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (7.5, -22.5) mm</title></circle>
+<circle data-size="M3" cx="456.53846" cy="525.80769" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (15, -22.5) mm</title></circle>
+<circle data-size="M3" cx="499.80769" cy="525.80769" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (22.5, -22.5) mm</title></circle>
+<circle data-size="M3" cx="543.07692" cy="525.80769" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (30, -22.5) mm</title></circle>
+<circle data-size="M3" cx="586.34615" cy="525.80769" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (37.5, -22.5) mm</title></circle>
+<circle data-size="M6" cx="196.92308" cy="569.07692" r="18.75000" fill="white" stroke="#00696e" stroke-width="1.8"><title>M6 at (-30, -30) mm</title></circle>
+<circle data-size="M3" cx="240.19231" cy="569.07692" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-22.5, -30) mm</title></circle>
+<circle data-size="M6" cx="283.46154" cy="569.07692" r="18.75000" fill="white" stroke="#00696e" stroke-width="1.8"><title>M6 at (-15, -30) mm</title></circle>
+<circle data-size="M3" cx="326.73077" cy="569.07692" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-7.5, -30) mm</title></circle>
+<circle data-size="M6" cx="370.00000" cy="569.07692" r="18.75000" fill="white" stroke="#00696e" stroke-width="1.8"><title>M6 at (0, -30) mm</title></circle>
+<circle data-size="M3" cx="413.26923" cy="569.07692" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (7.5, -30) mm</title></circle>
+<circle data-size="M6" cx="456.53846" cy="569.07692" r="18.75000" fill="white" stroke="#00696e" stroke-width="1.8"><title>M6 at (15, -30) mm</title></circle>
+<circle data-size="M3" cx="499.80769" cy="569.07692" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (22.5, -30) mm</title></circle>
+<circle data-size="M6" cx="543.07692" cy="569.07692" r="18.75000" fill="white" stroke="#00696e" stroke-width="1.8"><title>M6 at (30, -30) mm</title></circle>
+<circle data-size="M3" cx="240.19231" cy="612.34615" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-22.5, -37.5) mm</title></circle>
+<circle data-size="M3" cx="283.46154" cy="612.34615" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-15, -37.5) mm</title></circle>
+<circle data-size="M3" cx="326.73077" cy="612.34615" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-7.5, -37.5) mm</title></circle>
+<circle data-size="M3" cx="370.00000" cy="612.34615" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (0, -37.5) mm</title></circle>
+<circle data-size="M3" cx="413.26923" cy="612.34615" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (7.5, -37.5) mm</title></circle>
+<circle data-size="M3" cx="456.53846" cy="612.34615" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (15, -37.5) mm</title></circle>
+<circle data-size="M3" cx="499.80769" cy="612.34615" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (22.5, -37.5) mm</title></circle>
+<circle data-size="M3" cx="326.73077" cy="655.61538" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (-7.5, -45) mm</title></circle>
+<circle data-size="M6" cx="370.00000" cy="655.61538" r="18.75000" fill="white" stroke="#00696e" stroke-width="1.8"><title>M6 at (0, -45) mm</title></circle>
+<circle data-size="M3" cx="413.26923" cy="655.61538" r="10.38462" fill="white" stroke="#aa5017" stroke-width="1.8"><title>M3 at (7.5, -45) mm</title></circle>
+<path transform="translate(110.38462 482.53846)" d="M-5 -5L5 5M-5 5L5 -5" stroke="#9b3641" stroke-width="3"/>
+<path transform="translate(110.38462 309.46154)" d="M-5 -5L5 5M-5 5L5 -5" stroke="#9b3641" stroke-width="3"/>
+<path transform="translate(629.61538 482.53846)" d="M-5 -5L5 5M-5 5L5 -5" stroke="#9b3641" stroke-width="3"/>
+<path transform="translate(629.61538 309.46154)" d="M-5 -5L5 5M-5 5L5 -5" stroke="#9b3641" stroke-width="3"/>
+<path transform="translate(283.46154 655.61538)" d="M-5 -5L5 5M-5 5L5 -5" stroke="#9b3641" stroke-width="3"/>
+<path transform="translate(283.46154 136.38462)" d="M-5 -5L5 5M-5 5L5 -5" stroke="#9b3641" stroke-width="3"/>
+<path transform="translate(456.53846 655.61538)" d="M-5 -5L5 5M-5 5L5 -5" stroke="#9b3641" stroke-width="3"/>
+<path transform="translate(456.53846 136.38462)" d="M-5 -5L5 5M-5 5L5 -5" stroke="#9b3641" stroke-width="3"/>
+<path d="M28 726 H712" stroke="#b6c9c6"/>
+<text x="28" y="757" font-size="21" font-weight="bold" fill="#00696e">29 M6 / 6.5 mm</text>
+<text x="370" y="757" text-anchor="middle" font-size="21" font-weight="bold" fill="#aa5017">92 M3 / 3.6 mm</text>
+<text x="712" y="757" text-anchor="end" font-size="19">Print layout</text>
+<text x="28" y="787" font-size="18" fill="#9b3641">Crosses mark eight omitted M6 positions near the rounded rim.</text>
+</g>
+</svg>

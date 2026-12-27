@@ -1,0 +1,16 @@
+parent: oobb_part_plate_circle_5_width_5_height_6_depth
+index: 1
+role: plate
+name: OOBB circle plate, 74 mm diameter, 6 mm thick
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/1my08n_1
+  bip: https://oom.lt/bip/clarify_relief_buddy_rich_1
+  md5: https://oom.lt/md5/29f6a8_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_circle_5_width_5_height_6_depth_1
+stl_sha256: 9973533f94f2cc1dc440988bf99bc6c181a3bf562f462ef295e5cbd20cdb1014
+scad_sha256: 88f36c791ad5c1bbdef7b7367cd8ab391c2e7aacb4254d3f4fcd458693d89b75
+filament: 1
+quantity: 1
+png_sha256: c14e9bb942074453550a5fa7fe2944348fe8de68bb83d7b2527d8c51039b6c63

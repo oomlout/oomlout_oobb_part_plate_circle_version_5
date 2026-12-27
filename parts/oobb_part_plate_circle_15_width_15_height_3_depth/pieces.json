@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_circle_15_width_15_height_3_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB circle plate, 224 mm diameter, 3 mm thick",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/5w1e6c_1",
+      "bip": "https://oom.lt/bip/notice_parrot_lobster_unaware_1",
+      "md5": "https://oom.lt/md5/96f40e_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_circle_15_width_15_height_3_depth_1"
+    },
+    "stl_sha256": "c8eadeffb8309607e4c8a30567b2a0be43468ecab16ff878b6f935c124fce08a",
+    "scad_sha256": "98a6e2d61953eaa3c2745a91dc9505c7f07cc2c08c1e2068dc3cc151d82cc6c9",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "1831d132df55ebb3077e30e2a93028f6bd098692ea65b9c3361eefb744bb5d9d"
+  }
+]

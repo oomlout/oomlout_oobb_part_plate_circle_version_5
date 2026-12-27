@@ -2,3 +2,14 @@
 * text=auto
 *.3mf binary
 *.stl binary
+
+# Keep the exact bytes used by native and presentation manifests.
+/parts/** -text whitespace=cr-at-eol
+/parts/**/*.stl binary
+/parts/**/*.solidcraft binary
+/parts/**/*.png binary
+/navigation_oobb/** text eol=lf
+/navigation_oobb/**/*.stl binary
+/presentation/scripts/render_catalogue.py -text whitespace=cr-at-eol
+/sizes.csv text eol=lf
+/bip_39_wordlist.txt text eol=lf

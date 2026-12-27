@@ -1,5 +1,3 @@
-import copy
-
 from oomp_populate_helper import build_oomp_id, write_extras
 
 
@@ -29,26 +27,11 @@ def apply_taxonomy(option):
 
 
 def main(**kwargs):
-    # The circle catalogue is intentionally limited to these 14 variants.
-    options = [
-        {"item_specific": "circle", "width": diameter, "height": diameter, "depth": depth}
-        for depth in (3, 6)
-        for diameter in (3, 5, 7, 9, 11, 13, 15)
-    ]
-
-    for option in options:
-        apply_taxonomy(option)
-
-    part_filter = kwargs.get("filter", "")
-    if part_filter:
-        options = [option for option in options if part_filter in build_oomp_id(option)]
-
-    extras = [copy.deepcopy(option) for option in options]
-
+    from working_populate import definitions
     import working_oomp_populate_extra_detail
-
-    working_oomp_populate_extra_detail.main(extras=extras)
-    write_extras(extras)
+    options = definitions(**kwargs)
+    working_oomp_populate_extra_detail.main(extras=options)
+    write_extras(options)
 
 
 if __name__ == "__main__":

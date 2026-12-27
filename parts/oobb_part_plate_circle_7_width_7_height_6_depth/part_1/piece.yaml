@@ -1,0 +1,16 @@
+parent: oobb_part_plate_circle_7_width_7_height_6_depth
+index: 1
+role: plate
+name: OOBB circle plate, 104 mm diameter, 6 mm thick
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/1ynzww_1
+  bip: https://oom.lt/bip/crane_jewel_category_ritual_1
+  md5: https://oom.lt/md5/324efc_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_circle_7_width_7_height_6_depth_1
+stl_sha256: 4d654a6a5b4babaaee6bc113aec65ed69a36b354fc3cb859cb2090754c68c669
+scad_sha256: 998f723c73773e5d6a6e1803530025c065ce52459f11ae1d4064c56be123dbfa
+filament: 1
+quantity: 1
+png_sha256: 0be525638316d204d139e28817bdd3358c30ad1b8d8c806140a6823226ded400

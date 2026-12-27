@@ -1,5 +1,5 @@
 <!-- oobb-presentation:start -->
-# Oobb Part Plate Circle 13 Width 13 Height 6 Depth
+# OOBB circle plate, 194 mm diameter, 6 mm thick
 
 AI-generated images and instructions. Errors possible.
 
@@ -9,7 +9,7 @@ A single-piece circular OOBB plate with 1.5 mm rounded top and bottom outer edge
 
 This is an entirely AI-generated coding project. The generated outputs are included and usually work, but the main purpose of publishing it is to give others a starting point for modifying the project with their own AI tools.
 
-![AI-generated CAD preview of Oobb Part Plate Circle 13 Width 13 Height 6 Depth](3dpr_presentation.png)
+[![AI-generated CAD preview of Oobb Part Plate Circle 13 Width 13 Height 6 Depth](3dpr_presentation.png)](./)
 
 ## Details
 
@@ -46,6 +46,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: citizenmagicbalcony
 bip_39_3_word_space: citizen magic balcony
 bip_39_3_word_underscore: citizen_magic_balcony
+bip_39_4_word_array:
+- citizen
+- magic
+- balcony
+- make
+bip_39_4_word_no_space: citizenmagicbalconymake
+bip_39_4_word_space: citizen magic balcony make
+bip_39_4_word_underscore: citizen_magic_balcony_make
 bip_39_full_array:
 - citizen
 - magic
@@ -65,26 +73,33 @@ bip_39_full_space: citizen magic balcony make hip mix hockey fly fossil country 
 bip_39_full_underscore: citizen_magic_balcony_make_hip_mix_hockey_fly_fossil_country_cousin_stock
 depth: 6
 directory: parts/oobb_part_plate_circle_13_width_13_height_6_depth
-filter: ''
-generate_png: true
-generate_stl: false
+fabrication:
+  assembly: false
+  cut_stock: false
+  edge_allowance_mm: 1
+  evidence: Published production files at 1cf0ad64
+  form: circle
+  grid_mm: 15
+  open_checks: Check the mating hole pattern and fit with the intended hardware.
+  rim_radius_mm: 1.5
 height: 13
 id: oobb_part_plate_circle_13_width_13_height_6_depth
 id_no_class: oobb_part_plate_circle_13_width_13_height_6_depth
 id_no_size: oobb_part_plate_circle_13_width_13_height_6_depth
 id_no_type: oobb_part_plate_circle_13_width_13_height_6_depth
 item_specific: circle
-link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_circle_13_width_13_height_6_depth
-link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_circle_13_width_13_height_6_depth
-link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_circle_13_width_13_height_6_depth
+link_github: https://github.com/oomlout/oomlout_oobb_part_plate_circle_version_5/tree/main/parts/oobb_part_plate_circle_13_width_13_height_6_depth
+link_main: https://github.com/oomlout/oomlout_oobb_part_plate_circle_version_5/tree/main/parts/oobb_part_plate_circle_13_width_13_height_6_depth
+link_redirect: https://github.com/oomlout/oomlout_oobb_part_plate_circle_version_5/tree/main/parts/oobb_part_plate_circle_13_width_13_height_6_depth
 md5: 2950b8474346bf1c1b1acf5be620c5eb
 md5_10: 2950b84743
 md5_10_upper: 2950B84743
 md5_5: 2950b
 md5_5_upper: 2950B
 md5_6: 2950b8
-md5_6_alpha: 1m188
-md5_6_alpha_upper: 1M188
+md5_6_alpha: 1m188h
+md5_6_alpha_legacy: 1m188
+md5_6_alpha_upper: 1M188H
 md5_6_upper: 2950B8
 name: Oobb Part Plate Circle 13 Width 13 Height 6 Depth
 name_no_class: Oobb Part Plate Circle 13 Width 13 Height 6 Depth
@@ -98,10 +113,20 @@ oobb_details:
   height: 13
   oobb_name: circle
   oobb_type: plate
+  printed_pieces:
+  - index: 1
+    name: OOBB circle plate, 194 mm diameter, 6 mm thick
+    plate: 1
+    quantity: 1
+    role: plate
+    slot: 1
+    source: 3dpr
   run_scad: true
   run_solidcraft: true
   width: 13
+oobb_type: plate
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -109,6 +134,15 @@ oomlout_ai_roboclick_1:
     dict_data:
       depth: 6
       directory: parts\oobb_part_plate_circle_13_width_13_height_6_depth
+      fabrication:
+        assembly: false
+        cut_stock: false
+        edge_allowance_mm: 1
+        evidence: Published production files at 1cf0ad64
+        form: circle
+        grid_mm: 15
+        open_checks: Check the mating hole pattern and fit with the intended hardware.
+        rim_radius_mm: 1.5
       height: 13
       item_specific: circle
       name: oobb_part_plate_circle_13_width_13_height_6_depth
@@ -120,9 +154,20 @@ oomlout_ai_roboclick_1:
         height: 13
         oobb_name: circle
         oobb_type: plate
+        printed_pieces:
+        - index: 1
+          name: OOBB circle plate, 194 mm diameter, 6 mm thick
+          plate: 1
+          quantity: 1
+          role: plate
+          slot: 1
+          source: 3dpr
         run_scad: true
         run_solidcraft: true
         width: 13
+      oobb_type: plate
+      run_scad: true
+      run_solidcraft: true
       taxonomy_1: oobb
       taxonomy_10: ''
       taxonomy_11: ''
@@ -138,6 +183,10 @@ oomlout_ai_roboclick_1:
       taxonomy_7: 6_depth
       taxonomy_8: ''
       taxonomy_9: ''
+      units:
+        depth: mm
+        height: OOBB
+        width: OOBB
       url_chat: ''
       width: 13
     dict_data_files: {}
@@ -148,12 +197,9 @@ oomlout_ai_roboclick_1:
   file_test: label_oomp.pdf
   retries_until_complete: 0
 oomp_key: oomp_oobb_part_plate_circle_13_width_13_height_6_depth
-run_action: true
-run_oomp: true
-run_oomp_populate: true
+project_name: oomlout_oobb_part_plate_circle_version_5
 run_scad: true
-run_svg: true
-save_type: none
+run_solidcraft: true
 taxonomy_1: oobb
 taxonomy_10: ''
 taxonomy_11: ''
@@ -267,6 +313,10 @@ taxonomy_7_upper_length_4: 6_DE
 taxonomy_7_upper_length_5: 6_DEP
 taxonomy_8: ''
 taxonomy_9: ''
+units:
+  depth: mm
+  height: OOBB
+  width: OOBB
 url_chat: ''
 width: 13
 ```
@@ -275,23 +325,37 @@ width: 13
 
 ## Parts
 
-One printed plate. The nominal and print-adjusted models are alternatives. No mounting hardware is specified for this standalone part.
+[<img src="part_1/3dpr.png" alt="OOBB circle plate, 194 mm diameter, 6 mm thick" width="180">](part_1/)
+
+[OOBB circle plate, 194 mm diameter, 6 mm thick](part_1/) / Plate 1 / Slot 1 / [Code 1m188h_1](https://oom.lt/a/1m188h_1)
+
+[Print STL](3dpr_solidcraft.stl) / [OpenSCAD](3dpr.scad) / [Print STEP](3dpr.step) / [Print SolidCraft](3dpr.solidcraft)
+
+[Nominal STEP](true.step) / [Nominal SolidCraft](true.solidcraft) / [Nominal view](true_presentation.png) / [Laser DXF](laser_flat.dxf)
+
+[Editable definition](../../config/part_details/oobb_part_plate_circle_13_width_13_height_6_depth/working.yaml) / [Build notes](README_AI.md) / [Label](label_oomp.svg)
+
+### Hole pattern
+
+121 M6 holes on the 15 mm grid and 352 additional M3 holes on the 7.5 mm grid. Print diameters are 6.5 and 3.6 mm. Nominal diameters are 6 and 3 mm. The origin is the centre of the plate.
+
+[<img src="holes.svg" alt="Print hole pattern" width="480">](holes.svg)
+
+[Enlarge diagram](holes.svg) / [Hole centres and diameters (CSV)](holes.csv)
 
 <!-- oobb-print-projects:start -->
 ### Print plates
 
 Bambu Lab P1S · 0.4 mm nozzle · PLA
 
-**[working.3mf](working.3mf)**
+**[working.3mf](working.3mf)** · Plate 1 · Oobb Part Plate Circle 13 Width 13 Height 6 Depth · 1 piece
 
-| Plate | Design | Pieces | Print notes |
-| --- | --- | --- | --- |
-| 1 | Oobb Part Plate Circle 13 Width 13 Height 6 Depth | 1 | Print one copy in the supplied production orientation. |
+Print one copy in the supplied production orientation.
 
 [Plate details (YAML)](plates.yaml)
 <!-- oobb-print-projects:end -->
 
 ## Assembly
 
-This is a single-piece part; no assembly is required. Download the print-adjusted SolidCraft STL for slicing, or the DXF for a laser-cut outline.
+Print one plate flat using the print-adjusted STL or printer project. For a cut plate use the flat DXF. A flat cut gives a straight edge. The printed profile has 1.5 mm rounds on both faces. Select mounting hardware to suit the mating part and check the physical fit.
 <!-- oobb-presentation:end -->

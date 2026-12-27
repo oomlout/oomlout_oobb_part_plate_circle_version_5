@@ -7,7 +7,7 @@ each at 3 mm and 6 mm depth (14 parts).
 
 ## Geometry
 
-`working_oomp_populate.py` defines the exact catalogue. IDs retain width and
+The records in [config/part_details](config/part_details/) define the catalogue. IDs retain width and
 height for compatibility, with both equal to the circle size. For example:
 `oobb_part_plate_circle_3_width_3_height_3_depth`.
 
@@ -40,25 +40,41 @@ editable recipes, with `get_circle` aliases for variant-name dispatch.
 `oobb_details.oobb_type: plate` selects the recipe, and the boolean
 `run_scad` / `run_solidcraft` fields independently enable the backends.
 
+## Selection and exports
+
+Use the [size picker](README.md#choose-a-size) or [download chart](sizes.csv). Each plate needs one print. The production mesh is 3dpr_solidcraft.stl. The part_1 folder contains the same mesh and a standalone OpenSCAD alternative. OpenSCAD uses a 50-sided approximation of the circular rim. On the largest plates the Y bounds differ from the native STL by about 0.22 mm per side. Use the production mesh for the supplied printer settings.
+
+The [editable records](config/part_details/) supply the dimensions, backend switches, taxonomy and printed piece. working_populate validates the selection, working_oomp_populate populates parts_source and working_oomp creates the full ID folders and labels. Each holes.csv lists unique centres relative to the middle hole, with positive X to the right and positive Y up in holes.svg. The maps use the published native definitions. The laser outlines use nominal bore diameters. A flat cut has a straight outside edge.
+
 ## Rebuild
 
-Run commands from this repository root:
+Run from the repository root with Python 3.12. Install the native tools below. A full release build exports both native modes, STEP files, OpenSCAD previews, DXFs, studio sheets, indexed pieces, navigation, diagrams, size chart and editable P1S projects. The --no-actions switch skips legacy desktop automation. The SVG labels are still generated.
 
-```powershell
-python action_make_all.py
+~~~powershell
+python -m pip install -r requirements-catalogue.txt
+python action_make_all.py --no-actions --slice
+~~~
+
+For a checkout with verified CAD, manifests and studio sheets, use the faster refresh. It rebuilds metadata, labels, indexed pieces, printer projects, diagrams and documentation. Run the full build after geometry changes. A filter limits printer publication to matching designs and leaves the combined projects alone.
+
+~~~powershell
+python action_make_all.py --reuse-cad --slice
+python action_make_all.py --reuse-cad --filter oobb_part_plate_circle_7_width_7_height_3_depth --slice
+python action_generate_readmes.py
+~~~
+
+Printer files are in [output/main](output/main/) and beside each production mesh. Each plates.yaml records object assignments, hashes and slice evidence. Bambu Studio is needed for --slice. Set BAMBU_STUDIO_EXE if necessary.
+
+For the original pilot and single-backend tasks use
+
+~~~powershell
 python action_make_plate_3x3x3.py
 python working_solidcraft.py --filter oobb_part_plate_circle_3_width_3_height_3_depth --stl --extras
 python render_plates.py
 python working_navigation.py
-```
+~~~
 
-Make-all populates the source definitions, materializes metadata and labels,
-builds OpenSCAD previews and laser DXFs, exports both native modes with STL,
-STEP and PNG, renders studio sheets, and refreshes documentation/navigation.
-The pilot launcher rebuilds only the size 3, depth 3 circle's CAD.
-Native-only generation without flags writes `.solidcraft` files; `--stl`
-and `--extras` opt into other formats. `--verify` additionally runs the shared
-reference/reopen checks and is disabled by default, as in the original project.
+Native-only generation without flags writes .solidcraft files. The --stl and --extras switches request other formats. Use --verify for the shared reference and reopening checks.
 
 ## Dependencies and outputs
 
@@ -68,7 +84,7 @@ The legacy Python environment supplies OOBB, OOMP, RoboClick, PyYAML and the
 SVG tooling; OpenSCAD must be on PATH. Presentation requires Blender, NumPy
 and Pillow. Native build intermediates live in ignored `build/solidcraft`.
 Successful builds publish hash-recorded manifests alongside the canonical files
-in `parts/<id>/`. Navigation contains only README and OOMP ID text files.
+in `parts/<id>/`. Each navigation leaf contains the README, OOMP ID and byte-identical production STL.
 
 Each part includes nominal/print-adjusted native CAD, STEP and STL, native
 previews, manifests, definitions, structure and mesh measurements, OpenSCAD
@@ -79,9 +95,12 @@ source/preview, laser source/flat DXF, SVG label, metadata and a README.
 
 ```powershell
 python -m unittest discover -s tests
+python working_verify.py --require-slice --scad
 python presentation/scripts/verify_circle_geometry.py
 python presentation/scripts/verify_plates.py
 ```
+
+The independent verifier checks both printer scopes, map coordinates, DXF vertices, links and labels. With --scad it compiles each isolated piece and checks its topology, bounds and volume.
 
 The geometry audit checks the exact size/depth selection, circular outline,
 hole grid positions, retained rim, exported mesh dimensions, watertightness,

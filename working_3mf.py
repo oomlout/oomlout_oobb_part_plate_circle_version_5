@@ -44,6 +44,9 @@ def main(**kwargs):
         source = folder / filename
         relative_source = source.relative_to(ROOT).as_posix()
         mesh = trimesh.load_mesh(source)
+        spec, = record["oobb_details"]["printed_pieces"]
+        if spec["quantity"] != 1 or spec["plate"] != 1:
+            raise ValueError(f"Invalid circle inventory for {identity}")
         label = record.get("name_proper") or identity.replace("_", " ")
         pieces = [(label, mesh)]
         try:
@@ -59,7 +62,7 @@ def main(**kwargs):
             continue
         plates.append(SummaryPlate(
             part_id=identity, name=label, pieces=pieces,
-            source_stls=[relative_source],
+            source_stls=[relative_source], filaments=[spec["slot"]],
             notes="Print one copy in the supplied production orientation.",
         ))
     indexes = publish_print_projects(

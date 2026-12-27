@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_circle_9_width_9_height_6_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "OOBB circle plate, 134 mm diameter, 6 mm thick",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/5anuob_1",
+      "bip": "https://oom.lt/bip/marble_tilt_brave_pave_1",
+      "md5": "https://oom.lt/md5/87bc40_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_circle_9_width_9_height_6_depth_1"
+    },
+    "stl_sha256": "70ec587f8f669304b4c42bc340d671d313db7998b1efcabe47bbe7db2c61111c",
+    "scad_sha256": "11e7da403f96b1d9e731a0a627669f844324b88d6b81e98883e587c7b04bfb1f",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "eee9f51f76e8689d78575806c151f8896b32e7e7cfac30e631e355b7d9dbd8d9"
+  }
+]

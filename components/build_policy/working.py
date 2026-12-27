@@ -45,7 +45,7 @@ def enabled(details, backend):
 
 def geometry_parameters(parameters):
     """Keep orchestration flags out of builders and primitive dictionaries."""
-    return {key: value for key, value in parameters.items() if key not in (*FLAGS.values(), 'oobb_type')}
+    return {key: value for key, value in parameters.items() if key not in (*FLAGS.values(), 'oobb_type', 'printed_pieces')}
 
 
 def builder_name(part):

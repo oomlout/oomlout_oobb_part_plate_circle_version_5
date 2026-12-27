@@ -1,0 +1,16 @@
+parent: oobb_part_plate_circle_7_width_7_height_3_depth
+index: 1
+role: plate
+name: OOBB circle plate, 104 mm diameter, 3 mm thick
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/5w6zzr_1
+  bip: https://oom.lt/bip/novel_lock_swallow_million_1
+  md5: https://oom.lt/md5/97106f_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_circle_7_width_7_height_3_depth_1
+stl_sha256: 17f9475e2f3c70b5554700ec5b6d39137b96ea1fec1d9e615190aec5f1a9b715
+scad_sha256: 280a78b7230d313948515ece5f860912af7a84ef83e57eaf721870fefc727109
+filament: 1
+quantity: 1
+png_sha256: 44de6a8d78cd31984687ebbb593be480ebbcd95e19d4272c0c6867fe0853ab92
