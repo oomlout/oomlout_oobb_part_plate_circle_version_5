@@ -12,7 +12,8 @@ project:
     file: showcase/workshop.blend
     caption: A 5 × 5 circle plate turns above a black base. Two smaller circle plates raise the rotating face to
       the yellow index mark. A single M6 bolt locates the centre.
-  check: Check clearance around the outside through a full turn, including bolt heads and the index.
+  check: The 74 mm top plate sweeps a 37 mm radius. Its outer M6 holes on each centreline are 60 mm apart. Keep
+    the index outside the swept edge.
   links:
     - label: Example design
       path: parts/{id}/
@@ -22,6 +23,12 @@ project:
       path: parts/{id}/3dpr_solidcraft.stl
     - label: Browse sizes
       path: navigation_oobb/
+    - label: Nominal STEP
+      path: parts/{id}/true.step
+    - label: Hole coordinates
+      path: parts/{id}/holes.csv
+    - label: All sizes
+      path: sizes.csv
   credits:
     - label: OOBB system
       url: https://github.com/oomlout/oomlout_oobb_version_5
@@ -31,6 +38,8 @@ project:
 
 part:
   links:
+    - label: Print project
+      path: working.3mf
     - label: Offline assembly guide (HTML)
       path: assembly_instructions.html
       optional: true
@@ -49,27 +58,65 @@ part:
     - label: Cut list (CSV)
       path: cut_list.csv
       optional: true
-    - label: Print project
-      path: working.3mf
-      optional: true
     - label: Native STL
       path: 3dpr_solidcraft.stl
       optional: true
     - label: Print layout
       path: 3dpr.stl
       optional: true
+    - label: Nominal STEP
+      path: true.step
+    - label: Hole coordinates
+      path: holes.csv
+    - label: Laser DXF
+      path: laser_flat.dxf
 
 ai:
   edit: Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.
   verify: Measure the disc diameter and centre bore. Compare perimeter holes with the selected hole map and retain
     the native production mesh.
-  source: To rebuild from the editable definition, run `python action_make_all.py --filter {id}` from the repository
-    root. This updates published files and can also refresh shared indexes.
+  source: |-
+    ### Native CAD and print project
+
+    After editing the full-ID definition, rebuild the native models and slice the print project from the repository root.
+
+    ```powershell
+    python action_make_all.py --filter {id} --no-actions --slice
+    ```
+
+    The laser DXF uses nominal hole diameters. The print mesh includes clearance. Use `true.step` for nominal geometry and `3dpr_solidcraft.stl` for printing.
+
+    Run this check with PyYAML installed to confirm the saved print project matches the recorded mesh and inspect the final export.
+
+    ```python
+    from hashlib import sha256
+    import json
+    from pathlib import Path
+    import yaml
+
+    folder = Path("parts") / "{id}"
+    job = yaml.safe_load((folder / "plates.yaml").read_bytes())["files"][0]
+    plate = job["plates"][0]
+    assert plate["part_id"] == folder.name
+    assert sha256((folder / job["file"]).read_bytes()).hexdigest() == job["sha256"]
+    for file, digest in zip(plate["source_stls"], plate["source_sha256"], strict=True):
+        assert sha256(Path(file).read_bytes()).hexdigest() == digest
+    report = json.loads((folder / "3dpr_solidcraft_measurements.json").read_bytes())
+    mesh = report["stl_export"]["final_mesh"]
+    assert mesh["watertight"] and mesh["positive_volume"]
+    print(mesh["bounds_mm"], mesh["solid_count"])
+    import csv
+    from collections import Counter
+    with (folder / "holes.csv").open(newline="") as source:
+        print(Counter(row["size"] for row in csv.DictReader(source)))
+    ```
   instructions:
-    scad: Run from the repository root with Python 3.12 and OpenSCAD on PATH. The output goes to `build/recreate/`
-      under this ID. This exports the committed geometry. Use the source workflow below after changing parameters.
+    scad: Run this OpenSCAD comparison from the repository root with Python 3.12 and OpenSCAD on PATH. It writes
+      to `build/recreate/`. Print from the verified SolidCraft mesh linked below.
     assembly: This is an assembled view. Use the separate cutting and bracket files for fabrication.
   links:
+    - label: Print project
+      path: working.3mf
     - label: Layout SCAD
       path: 3dpr.scad
       optional: true
@@ -78,9 +125,6 @@ ai:
       optional: true
     - label: Native print mesh
       path: 3dpr_solidcraft.stl
-      optional: true
-    - label: Printer project
-      path: working.3mf
       optional: true
     - label: Plate assignments
       path: plates.yaml
@@ -94,8 +138,88 @@ ai:
     - label: Assembly PDF
       path: assembly/assembly_instructions.pdf
       optional: true
+    - label: Nominal STEP
+      path: true.step
+    - label: Hole coordinates
+      path: holes.csv
+    - label: Laser DXF
+      path: laser_flat.dxf
+    - label: SolidCraft print model
+      path: 3dpr.solidcraft
+    - label: Print measurements
+      path: 3dpr_solidcraft_measurements.json
+    - label: Nominal measurements
+      path: true_solidcraft_measurements.json
 
-# Optional full-ID fields include use, check, verify, source, links and ai_links.
+# Check these fit notes when changing a design or its print profile.
 overrides:
+  oobb_part_plate_circle_11_width_11_height_3_depth:
+    use: The 164 × 3 mm disc has 89 M6 positions and 244 M3 positions. The outermost M6 pair on the horizontal centreline
+      is 150 mm apart.
+    check: Allow a 82 mm sweep radius around the centre. The print uses 6.5 mm and 3.6 mm holes. Use the nominal
+      coordinates for the laser outline.
+  oobb_part_plate_circle_11_width_11_height_6_depth:
+    use: The 164 × 6 mm disc has 89 M6 positions and 244 M3 positions. The outermost M6 pair on the horizontal centreline
+      is 150 mm apart.
+    check: Allow a 82 mm sweep radius around the centre. The print uses 6.5 mm and 3.6 mm holes. Use the nominal
+      coordinates for the laser outline.
+  oobb_part_plate_circle_13_width_13_height_3_depth:
+    use: The 194 × 3 mm disc has 121 M6 positions and 352 M3 positions. The outermost M6 pair on the horizontal
+      centreline is 180 mm apart.
+    check: Allow a 97 mm sweep radius around the centre. The print uses 6.5 mm and 3.6 mm holes. Use the nominal
+      coordinates for the laser outline.
+  oobb_part_plate_circle_13_width_13_height_6_depth:
+    use: The 194 × 6 mm disc has 121 M6 positions and 352 M3 positions. The outermost M6 pair on the horizontal
+      centreline is 180 mm apart.
+    check: Allow a 97 mm sweep radius around the centre. The print uses 6.5 mm and 3.6 mm holes. Use the nominal
+      coordinates for the laser outline.
+  oobb_part_plate_circle_15_width_15_height_3_depth:
+    use: The 224 × 3 mm disc has 161 M6 positions and 472 M3 positions. The outermost M6 pair on the horizontal
+      centreline is 210 mm apart.
+    check: Allow a 112 mm sweep radius around the centre. The print uses 6.5 mm and 3.6 mm holes. Use the nominal
+      coordinates for the laser outline.
+  oobb_part_plate_circle_15_width_15_height_6_depth:
+    use: The 224 × 6 mm disc has 161 M6 positions and 472 M3 positions. The outermost M6 pair on the horizontal
+      centreline is 210 mm apart.
+    check: Allow a 112 mm sweep radius around the centre. The print uses 6.5 mm and 3.6 mm holes. Use the nominal
+      coordinates for the laser outline.
+  oobb_part_plate_circle_3_width_3_height_3_depth:
+    use: The 44 × 3 mm disc has 5 M6 positions and 8 M3 positions. The outermost M6 pair on the horizontal centreline
+      is 30 mm apart.
+    check: Allow a 22 mm sweep radius around the centre. The print uses 6.5 mm and 3.6 mm holes. Use the nominal
+      coordinates for the laser outline.
+  oobb_part_plate_circle_3_width_3_height_6_depth:
+    use: The 44 × 6 mm disc has 5 M6 positions and 8 M3 positions. The outermost M6 pair on the horizontal centreline
+      is 30 mm apart.
+    check: Allow a 22 mm sweep radius around the centre. The print uses 6.5 mm and 3.6 mm holes. Use the nominal
+      coordinates for the laser outline.
   oobb_part_plate_circle_5_width_5_height_3_depth:
-    check: Check clearance around the outside through a full turn, including bolt heads and the index.
+    use: The 74 × 3 mm disc has 13 M6 positions and 36 M3 positions. The outermost M6 pair on the horizontal centreline
+      is 60 mm apart.
+    check: Allow a 37 mm sweep radius around the centre. The print uses 6.5 mm and 3.6 mm holes. Use the nominal
+      coordinates for the laser outline.
+  oobb_part_plate_circle_5_width_5_height_6_depth:
+    use: The 74 × 6 mm disc has 13 M6 positions and 36 M3 positions. The outermost M6 pair on the horizontal centreline
+      is 60 mm apart.
+    check: Allow a 37 mm sweep radius around the centre. The print uses 6.5 mm and 3.6 mm holes. Use the nominal
+      coordinates for the laser outline.
+  oobb_part_plate_circle_7_width_7_height_3_depth:
+    use: The 104 × 3 mm disc has 29 M6 positions and 92 M3 positions. The outermost M6 pair on the horizontal centreline
+      is 90 mm apart.
+    check: Allow a 52 mm sweep radius around the centre. The print uses 6.5 mm and 3.6 mm holes. Use the nominal
+      coordinates for the laser outline.
+  oobb_part_plate_circle_7_width_7_height_6_depth:
+    use: The 104 × 6 mm disc has 29 M6 positions and 92 M3 positions. The outermost M6 pair on the horizontal centreline
+      is 90 mm apart.
+    check: Allow a 52 mm sweep radius around the centre. The print uses 6.5 mm and 3.6 mm holes. Use the nominal
+      coordinates for the laser outline.
+  oobb_part_plate_circle_9_width_9_height_3_depth:
+    use: The 134 × 3 mm disc has 57 M6 positions and 164 M3 positions. The outermost M6 pair on the horizontal centreline
+      is 120 mm apart.
+    check: Allow a 67 mm sweep radius around the centre. The print uses 6.5 mm and 3.6 mm holes. Use the nominal
+      coordinates for the laser outline.
+  oobb_part_plate_circle_9_width_9_height_6_depth:
+    use: The 134 × 6 mm disc has 57 M6 positions and 164 M3 positions. The outermost M6 pair on the horizontal centreline
+      is 120 mm apart.
+    check: Allow a 67 mm sweep radius around the centre. The print uses 6.5 mm and 3.6 mm holes. Use the nominal
+      coordinates for the laser outline.

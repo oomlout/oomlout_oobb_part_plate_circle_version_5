@@ -2,7 +2,11 @@
 # OOBB circle plate, 74 mm diameter, 6 mm thick
 
 <!-- workshop:start -->
-[Print project](working.3mf) · [Native STL](3dpr_solidcraft.stl)
+The 74 × 6 mm disc has 13 M6 positions and 36 M3 positions. The outermost M6 pair on the horizontal centreline is 60 mm apart.
+
+[Print project](working.3mf) · [Native STL](3dpr_solidcraft.stl) · [Nominal STEP](true.step) · [Hole coordinates](holes.csv) · [Laser DXF](laser_flat.dxf)
+
+**Before you print** — Allow a 37 mm sweep radius around the centre. The print uses 6.5 mm and 3.6 mm holes. Use the nominal coordinates for the laser outline.
 
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->

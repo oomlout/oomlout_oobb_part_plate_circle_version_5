@@ -4,13 +4,13 @@
 <!-- workshop:start -->
 Build a round platform on a hub. Select the diameter and depth by the usable mounting area around the centre hole.
 
-[Example design](parts/oobb_part_plate_circle_5_width_5_height_3_depth/) · [Print project](parts/oobb_part_plate_circle_5_width_5_height_3_depth/working.3mf) · [Native STL](parts/oobb_part_plate_circle_5_width_5_height_3_depth/3dpr_solidcraft.stl) · [Browse sizes](navigation_oobb/)
+[Example design](parts/oobb_part_plate_circle_5_width_5_height_3_depth/) · [Print project](parts/oobb_part_plate_circle_5_width_5_height_3_depth/working.3mf) · [Native STL](parts/oobb_part_plate_circle_5_width_5_height_3_depth/3dpr_solidcraft.stl) · [Browse sizes](navigation_oobb/) · [Nominal STEP](parts/oobb_part_plate_circle_5_width_5_height_3_depth/true.step) · [Hole coordinates](parts/oobb_part_plate_circle_5_width_5_height_3_depth/holes.csv) · [All sizes](sizes.csv)
 
 [![a rotary indexing table](showcase/in-use.jpg)](showcase/workshop.blend)
 
 *A 5 × 5 circle plate turns above a black base. Two smaller circle plates raise the rotating face to the yellow index mark. A single M6 bolt locates the centre.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
 
-**Before you print** — Check clearance around the outside through a full turn, including bolt heads and the index.
+**Before you print** — The 74 mm top plate sweeps a 37 mm radius. Its outer M6 holes on each centreline are 60 mm apart. Keep the index outside the swept edge.
 
 [OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [Scene models and hardware](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.
 <!-- workshop:end -->
