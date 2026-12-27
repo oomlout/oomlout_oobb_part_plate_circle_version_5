@@ -235,7 +235,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 11933156
+    gcode_bytes: 11933190
     warnings: ''
     pause_after_mm: []
   - plate: 2
@@ -243,7 +243,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 23696454
+    gcode_bytes: 23697127
     warnings: ''
     pause_after_mm: []
   - plate: 3
@@ -251,7 +251,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 15672733
+    gcode_bytes: 15673252
     warnings: ''
     pause_after_mm: []
   - plate: 4
@@ -259,7 +259,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 31157298
+    gcode_bytes: 31157778
     warnings: ''
     pause_after_mm: []
   - plate: 5
@@ -267,7 +267,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 18757476
+    gcode_bytes: 18757462
     warnings: ''
     pause_after_mm: []
   - plate: 6
@@ -275,7 +275,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 37653817
+    gcode_bytes: 37651010
     warnings: ''
     pause_after_mm: []
   - plate: 7
@@ -283,7 +283,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 365220
+    gcode_bytes: 365271
     warnings: ''
     pause_after_mm: []
   - plate: 8
@@ -291,7 +291,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 686132
+    gcode_bytes: 685987
     warnings: ''
     pause_after_mm: []
   - plate: 9
@@ -299,7 +299,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 1646678
+    gcode_bytes: 1646924
     warnings: ''
     pause_after_mm: []
 - file: working_2.3mf
@@ -311,7 +311,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 3264601
+    gcode_bytes: 3264224
     warnings: ''
     pause_after_mm: []
   - plate: 2
@@ -319,7 +319,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 4443623
+    gcode_bytes: 4442977
     warnings: ''
     pause_after_mm: []
   - plate: 3
@@ -327,7 +327,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 8911980
+    gcode_bytes: 8911486
     warnings: ''
     pause_after_mm: []
   - plate: 4
@@ -335,7 +335,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 7906804
+    gcode_bytes: 7905560
     warnings: ''
     pause_after_mm: []
   - plate: 5
@@ -343,6 +343,6 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 15699920
+    gcode_bytes: 15699853
     warnings: ''
     pause_after_mm: []

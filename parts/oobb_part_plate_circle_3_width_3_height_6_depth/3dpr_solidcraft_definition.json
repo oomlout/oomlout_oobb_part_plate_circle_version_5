@@ -16,9 +16,37 @@
       ],
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "positive",
         "shape": "cylinder",
@@ -46,9 +74,37 @@
       ],
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "positive",
         "shape": "cylinder",
@@ -75,9 +131,37 @@
       ],
       "intent": {
         "depth": 3.0,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "positive",
         "shape": "oring",
@@ -103,9 +187,37 @@
       ],
       "intent": {
         "depth": 3.0,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "positive",
         "shape": "oring",
@@ -131,9 +243,37 @@
       "r": 3.0,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -163,9 +303,37 @@
       "r": 3.25,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -195,9 +363,37 @@
       "r": 3.0,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -227,9 +423,37 @@
       "r": 3.0,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -259,9 +483,37 @@
       "r": 3.25,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -291,9 +543,37 @@
       "r": 3.0,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -323,9 +603,37 @@
       "r": 3.0,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -355,9 +663,37 @@
       "r": 3.25,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -387,9 +723,37 @@
       "r": 3.0,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -419,9 +783,37 @@
       "r": 3.0,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -451,9 +843,37 @@
       "r": 3.25,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -483,9 +903,37 @@
       "r": 3.0,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -515,9 +963,37 @@
       "r": 3.0,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -547,9 +1023,37 @@
       "r": 3.25,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -579,9 +1083,37 @@
       "r": 3.0,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -611,9 +1143,37 @@
       "r": 3.0,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -643,9 +1203,37 @@
       "r": 3.25,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -675,9 +1263,37 @@
       "r": 3.0,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -707,9 +1323,37 @@
       "r": 3.0,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -739,9 +1383,37 @@
       "r": 3.25,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -771,9 +1443,37 @@
       "r": 3.0,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -803,9 +1503,37 @@
       "r": 3.0,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -835,9 +1563,37 @@
       "r": 3.25,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -867,9 +1623,37 @@
       "r": 3.0,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -899,9 +1683,37 @@
       "r": 3.0,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -931,9 +1743,37 @@
       "r": 3.25,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -963,9 +1803,37 @@
       "r": 3.0,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -995,9 +1863,37 @@
       "r": 3.0,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -1027,9 +1923,37 @@
       "r": 3.25,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -1059,9 +1983,37 @@
       "r": 3.0,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -1091,9 +2043,37 @@
       "r": 3.0,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -1123,9 +2103,37 @@
       "r": 3.25,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -1155,9 +2163,37 @@
       "r": 3.0,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -1187,9 +2223,37 @@
       "r": 3.0,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -1219,9 +2283,37 @@
       "r": 3.25,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -1251,9 +2343,37 @@
       "r": 3.0,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -1283,9 +2403,37 @@
       "r": 3.0,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -1315,9 +2463,37 @@
       "r": 3.25,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -1347,9 +2523,37 @@
       "r": 3.0,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -1379,9 +2583,37 @@
       "r": 3.0,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -1411,9 +2643,37 @@
       "r": 3.25,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -1443,9 +2703,37 @@
       "r": 3.0,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -1475,9 +2763,37 @@
       "r": 3.0,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -1507,9 +2823,37 @@
       "r": 3.25,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -1539,9 +2883,37 @@
       "r": 3.0,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -1571,9 +2943,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -1603,9 +3003,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -1635,9 +3063,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -1667,9 +3123,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -1699,9 +3183,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -1731,9 +3243,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -1763,9 +3303,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -1795,9 +3363,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -1827,9 +3423,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -1859,9 +3483,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -1891,9 +3543,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -1923,9 +3603,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -1955,9 +3663,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -1987,9 +3723,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -2019,9 +3783,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -2051,9 +3843,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -2083,9 +3903,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -2115,9 +3963,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -2147,9 +4023,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -2179,9 +4083,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -2211,9 +4143,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -2243,9 +4203,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -2275,9 +4263,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -2307,9 +4323,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -2339,9 +4383,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -2371,9 +4443,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -2403,9 +4503,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -2435,9 +4563,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -2467,9 +4623,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -2499,9 +4683,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -2531,9 +4743,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -2563,9 +4803,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -2595,9 +4863,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -2627,9 +4923,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -2659,9 +4983,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -2691,9 +5043,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -2723,9 +5103,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -2755,9 +5163,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -2787,9 +5223,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -2819,9 +5283,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -2851,9 +5343,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -2883,9 +5403,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -2915,9 +5463,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -2947,9 +5523,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -2979,9 +5583,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -3011,9 +5643,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -3043,9 +5703,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -3075,9 +5763,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -3107,9 +5823,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -3139,9 +5883,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -3171,9 +5943,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -3203,9 +6003,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -3235,9 +6063,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -3267,9 +6123,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -3299,9 +6183,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -3331,9 +6243,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -3363,9 +6303,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -3395,9 +6363,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -3427,9 +6423,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -3459,9 +6483,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -3491,9 +6543,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -3523,9 +6603,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -3555,9 +6663,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -3587,9 +6723,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -3619,9 +6783,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -3651,9 +6843,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -3683,9 +6903,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -3715,9 +6963,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -3747,9 +7023,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -3779,9 +7083,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -3811,9 +7143,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -3843,9 +7203,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -3875,9 +7263,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -3907,9 +7323,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -3939,9 +7383,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -3971,9 +7443,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -4003,9 +7503,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -4035,9 +7563,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -4067,9 +7623,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -4099,9 +7683,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -4131,9 +7743,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -4163,9 +7803,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -4195,9 +7863,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -4227,9 +7923,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -4259,9 +7983,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -4291,9 +8043,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -4323,9 +8103,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -4355,9 +8163,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -4387,9 +8223,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -4419,9 +8283,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -4451,9 +8343,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -4483,9 +8403,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -4515,9 +8463,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -4547,9 +8523,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -4579,9 +8583,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -4611,9 +8643,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -4643,9 +8703,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -4675,9 +8763,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -4707,9 +8823,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -4739,9 +8883,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -4771,9 +8943,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -4803,9 +9003,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -4835,9 +9063,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -4867,9 +9123,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -4899,9 +9183,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -4931,9 +9243,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -4963,9 +9303,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -4995,9 +9363,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -5027,9 +9423,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -5059,9 +9483,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -5091,9 +9543,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -5123,9 +9603,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -5155,9 +9663,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -5187,9 +9723,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -5219,9 +9783,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -5251,9 +9843,37 @@
       "r": 1.8,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -5283,9 +9903,37 @@
       "r": 1.5,
       "intent": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -5305,9 +9953,37 @@
   "components_objects": [
     {
       "depth": 6,
+      "filter": "",
+      "generate_dxf": true,
+      "generate_png": true,
+      "generate_stl": false,
       "height": 3,
+      "modes": [
+        "3dpr"
+      ],
+      "navigation": false,
       "oobb_name": "circle",
+      "oomp_mode": "project",
+      "oomp_run": false,
+      "overwrite": true,
+      "run_action": false,
+      "run_oomp": true,
+      "run_oomp_populate": true,
+      "run_svg": true,
+      "slice_profiles": true,
+      "wait_for_completion": true,
       "width": 3,
+      "printed_pieces": [
+        {
+          "index": 1,
+          "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+          "plate": 1,
+          "quantity": 1,
+          "role": "plate",
+          "slot": 1,
+          "source": "3dpr"
+        }
+      ],
       "mode": "3dpr",
       "type": "positive",
       "shape": "cylinder",
@@ -5321,9 +9997,37 @@
     },
     {
       "depth": 6,
+      "filter": "",
+      "generate_dxf": true,
+      "generate_png": true,
+      "generate_stl": false,
       "height": 3,
+      "modes": [
+        "3dpr"
+      ],
+      "navigation": false,
       "oobb_name": "circle",
+      "oomp_mode": "project",
+      "oomp_run": false,
+      "overwrite": true,
+      "run_action": false,
+      "run_oomp": true,
+      "run_oomp_populate": true,
+      "run_svg": true,
+      "slice_profiles": true,
+      "wait_for_completion": true,
       "width": 3,
+      "printed_pieces": [
+        {
+          "index": 1,
+          "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+          "plate": 1,
+          "quantity": 1,
+          "role": "plate",
+          "slot": 1,
+          "source": "3dpr"
+        }
+      ],
       "mode": "3dpr",
       "type": "positive",
       "shape": "cylinder",
@@ -5337,9 +10041,37 @@
     },
     {
       "depth": 3.0,
+      "filter": "",
+      "generate_dxf": true,
+      "generate_png": true,
+      "generate_stl": false,
       "height": 3,
+      "modes": [
+        "3dpr"
+      ],
+      "navigation": false,
       "oobb_name": "circle",
+      "oomp_mode": "project",
+      "oomp_run": false,
+      "overwrite": true,
+      "run_action": false,
+      "run_oomp": true,
+      "run_oomp_populate": true,
+      "run_svg": true,
+      "slice_profiles": true,
+      "wait_for_completion": true,
       "width": 3,
+      "printed_pieces": [
+        {
+          "index": 1,
+          "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+          "plate": 1,
+          "quantity": 1,
+          "role": "plate",
+          "slot": 1,
+          "source": "3dpr"
+        }
+      ],
       "mode": "3dpr",
       "type": "positive",
       "shape": "oring",
@@ -5352,9 +10084,37 @@
     },
     {
       "depth": 3.0,
+      "filter": "",
+      "generate_dxf": true,
+      "generate_png": true,
+      "generate_stl": false,
       "height": 3,
+      "modes": [
+        "3dpr"
+      ],
+      "navigation": false,
       "oobb_name": "circle",
+      "oomp_mode": "project",
+      "oomp_run": false,
+      "overwrite": true,
+      "run_action": false,
+      "run_oomp": true,
+      "run_oomp_populate": true,
+      "run_svg": true,
+      "slice_profiles": true,
+      "wait_for_completion": true,
       "width": 3,
+      "printed_pieces": [
+        {
+          "index": 1,
+          "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+          "plate": 1,
+          "quantity": 1,
+          "role": "plate",
+          "slot": 1,
+          "source": "3dpr"
+        }
+      ],
       "mode": "3dpr",
       "type": "positive",
       "shape": "oring",
@@ -5367,9 +10127,37 @@
     },
     {
       "depth": 6,
+      "filter": "",
+      "generate_dxf": true,
+      "generate_png": true,
+      "generate_stl": false,
       "height": 3,
+      "modes": [
+        "3dpr"
+      ],
+      "navigation": false,
       "oobb_name": "circle",
+      "oomp_mode": "project",
+      "oomp_run": false,
+      "overwrite": true,
+      "run_action": false,
+      "run_oomp": true,
+      "run_oomp_populate": true,
+      "run_svg": true,
+      "slice_profiles": true,
+      "wait_for_completion": true,
       "width": 3,
+      "printed_pieces": [
+        {
+          "index": 1,
+          "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+          "plate": 1,
+          "quantity": 1,
+          "role": "plate",
+          "slot": 1,
+          "source": "3dpr"
+        }
+      ],
       "mode": "3dpr",
       "type": "p",
       "shape": "oobb_holes",
@@ -5386,11 +10174,11 @@
     }
   ],
   "components_string": [
-    "{'depth': 6, 'height': 3, 'oobb_name': 'circle', 'width': 3, 'mode': '3dpr', 'type': 'positive', 'shape': 'cylinder', 'r': 20.5, 'h': 6, 'pos': [0, 0, 0]}",
-    "{'depth': 6, 'height': 3, 'oobb_name': 'circle', 'width': 3, 'mode': '3dpr', 'type': 'positive', 'shape': 'cylinder', 'r': 22.0, 'h': 3.0, 'pos': [0, 0, 1.5]}",
-    "{'depth': 3.0, 'height': 3, 'oobb_name': 'circle', 'width': 3, 'mode': '3dpr', 'type': 'positive', 'shape': 'oring', 'id': 19.0, 'pos': [0, 0, 1.5]}",
-    "{'depth': 3.0, 'height': 3, 'oobb_name': 'circle', 'width': 3, 'mode': '3dpr', 'type': 'positive', 'shape': 'oring', 'id': 19.0, 'pos': [0, 0, 4.5]}",
-    "{'depth': 6, 'height': 3, 'oobb_name': 'circle', 'width': 3, 'mode': '3dpr', 'type': 'p', 'shape': 'oobb_holes', 'both_holes': True, 'holes': 'all', 'circle': True, 'diameter': 3, 'diameter_clearance': 1.5, 'pos': [0, 0, 0]}"
+    "{'depth': 6, 'filter': '', 'generate_dxf': True, 'generate_png': True, 'generate_stl': False, 'height': 3, 'modes': ['3dpr'], 'navigation': False, 'oobb_name': 'circle', 'oomp_mode': 'project', 'oomp_run': False, 'overwrite': True, 'run_action': False, 'run_oomp': True, 'run_oomp_populate': True, 'run_svg': True, 'slice_profiles': True, 'wait_for_completion': True, 'width': 3, 'printed_pieces': [{'index': 1, 'name': 'OOBB circle plate, 44 mm diameter, 6 mm thick', 'plate': 1, 'quantity': 1, 'role': 'plate', 'slot': 1, 'source': '3dpr'}], 'mode': '3dpr', 'type': 'positive', 'shape': 'cylinder', 'r': 20.5, 'h': 6, 'pos': [0, 0, 0]}",
+    "{'depth': 6, 'filter': '', 'generate_dxf': True, 'generate_png': True, 'generate_stl': False, 'height': 3, 'modes': ['3dpr'], 'navigation': False, 'oobb_name': 'circle', 'oomp_mode': 'project', 'oomp_run': False, 'overwrite': True, 'run_action': False, 'run_oomp': True, 'run_oomp_populate': True, 'run_svg': True, 'slice_profiles': True, 'wait_for_completion': True, 'width': 3, 'printed_pieces': [{'index': 1, 'name': 'OOBB circle plate, 44 mm diameter, 6 mm thick', 'plate': 1, 'quantity': 1, 'role': 'plate', 'slot': 1, 'source': '3dpr'}], 'mode': '3dpr', 'type': 'positive', 'shape': 'cylinder', 'r': 22.0, 'h': 3.0, 'pos': [0, 0, 1.5]}",
+    "{'depth': 3.0, 'filter': '', 'generate_dxf': True, 'generate_png': True, 'generate_stl': False, 'height': 3, 'modes': ['3dpr'], 'navigation': False, 'oobb_name': 'circle', 'oomp_mode': 'project', 'oomp_run': False, 'overwrite': True, 'run_action': False, 'run_oomp': True, 'run_oomp_populate': True, 'run_svg': True, 'slice_profiles': True, 'wait_for_completion': True, 'width': 3, 'printed_pieces': [{'index': 1, 'name': 'OOBB circle plate, 44 mm diameter, 6 mm thick', 'plate': 1, 'quantity': 1, 'role': 'plate', 'slot': 1, 'source': '3dpr'}], 'mode': '3dpr', 'type': 'positive', 'shape': 'oring', 'id': 19.0, 'pos': [0, 0, 1.5]}",
+    "{'depth': 3.0, 'filter': '', 'generate_dxf': True, 'generate_png': True, 'generate_stl': False, 'height': 3, 'modes': ['3dpr'], 'navigation': False, 'oobb_name': 'circle', 'oomp_mode': 'project', 'oomp_run': False, 'overwrite': True, 'run_action': False, 'run_oomp': True, 'run_oomp_populate': True, 'run_svg': True, 'slice_profiles': True, 'wait_for_completion': True, 'width': 3, 'printed_pieces': [{'index': 1, 'name': 'OOBB circle plate, 44 mm diameter, 6 mm thick', 'plate': 1, 'quantity': 1, 'role': 'plate', 'slot': 1, 'source': '3dpr'}], 'mode': '3dpr', 'type': 'positive', 'shape': 'oring', 'id': 19.0, 'pos': [0, 0, 4.5]}",
+    "{'depth': 6, 'filter': '', 'generate_dxf': True, 'generate_png': True, 'generate_stl': False, 'height': 3, 'modes': ['3dpr'], 'navigation': False, 'oobb_name': 'circle', 'oomp_mode': 'project', 'oomp_run': False, 'overwrite': True, 'run_action': False, 'run_oomp': True, 'run_oomp_populate': True, 'run_svg': True, 'slice_profiles': True, 'wait_for_completion': True, 'width': 3, 'printed_pieces': [{'index': 1, 'name': 'OOBB circle plate, 44 mm diameter, 6 mm thick', 'plate': 1, 'quantity': 1, 'role': 'plate', 'slot': 1, 'source': '3dpr'}], 'mode': '3dpr', 'type': 'p', 'shape': 'oobb_holes', 'both_holes': True, 'holes': 'all', 'circle': True, 'diameter': 3, 'diameter_clearance': 1.5, 'pos': [0, 0, 0]}"
   ],
   "bip_39_2_word_array": [
     "trouble",
@@ -5407,6 +10195,15 @@
   "bip_39_3_word_no_space": "troubleearlyweasel",
   "bip_39_3_word_space": "trouble early weasel",
   "bip_39_3_word_underscore": "trouble_early_weasel",
+  "bip_39_4_word_array": [
+    "trouble",
+    "early",
+    "weasel",
+    "lamp"
+  ],
+  "bip_39_4_word_no_space": "troubleearlyweasellamp",
+  "bip_39_4_word_space": "trouble early weasel lamp",
+  "bip_39_4_word_underscore": "trouble_early_weasel_lamp",
   "bip_39_full_array": [
     "trouble",
     "early",
@@ -5426,25 +10223,57 @@
   "bip_39_full_underscore": "trouble_early_weasel_lamp_fine_wall_turn_license_dentist_push_write_coconut",
   "depth": 6,
   "directory": "parts/oobb_part_plate_circle_3_width_3_height_6_depth",
-  "filter": "",
-  "generate_png": true,
-  "generate_stl": false,
+  "fabrication": {
+    "assembly": false,
+    "cut_stock": false,
+    "edge_allowance_mm": 1,
+    "evidence": "Published production files at 1cf0ad64",
+    "form": "circle",
+    "grid_mm": 15,
+    "open_checks": "Check the mating hole pattern and fit with the intended hardware.",
+    "rim_radius_mm": 1.5
+  },
   "height": 3,
   "id_no_class": "oobb_part_plate_circle_3_width_3_height_6_depth",
   "id_no_size": "oobb_part_plate_circle_3_width_3_height_6_depth",
   "id_no_type": "oobb_part_plate_circle_3_width_3_height_6_depth",
+  "id_oobb": "oobb_part_plate_circle_3_width_3_height_6_depth",
   "item_specific": "circle",
-  "link_github": "https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_circle_3_width_3_height_6_depth",
-  "link_main": "https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_circle_3_width_3_height_6_depth",
-  "link_redirect": "https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_circle_3_width_3_height_6_depth",
+  "kwargs": {
+    "depth": 6,
+    "filter": "",
+    "generate_dxf": true,
+    "generate_png": true,
+    "generate_stl": false,
+    "height": 3,
+    "modes": [
+      "3dpr"
+    ],
+    "navigation": false,
+    "oobb_name": "circle",
+    "oomp_mode": "project",
+    "oomp_run": false,
+    "overwrite": true,
+    "run_action": false,
+    "run_oomp": true,
+    "run_oomp_populate": true,
+    "run_svg": true,
+    "slice_profiles": true,
+    "wait_for_completion": true,
+    "width": 3
+  },
+  "link_github": "https://github.com/oomlout/oomlout_oobb_part_plate_circle_version_5/tree/main/parts/oobb_part_plate_circle_3_width_3_height_6_depth",
+  "link_main": "https://github.com/oomlout/oomlout_oobb_part_plate_circle_version_5/tree/main/parts/oobb_part_plate_circle_3_width_3_height_6_depth",
+  "link_redirect": "https://github.com/oomlout/oomlout_oobb_part_plate_circle_version_5/tree/main/parts/oobb_part_plate_circle_3_width_3_height_6_depth",
   "md5": "e908a7e23e656ded7ab4093a95d7fa16",
   "md5_10": "e908a7e23e",
   "md5_10_upper": "E908A7E23E",
   "md5_5": "e908a",
   "md5_5_upper": "E908A",
   "md5_6": "e908a7",
-  "md5_6_alpha": "93c13",
-  "md5_6_alpha_upper": "93C13",
+  "md5_6_alpha": "93c13q",
+  "md5_6_alpha_legacy": "93c13",
+  "md5_6_alpha_upper": "93C13Q",
   "md5_6_upper": "E908A7",
   "name": "Oobb Part Plate Circle 3 Width 3 Height 6 Depth",
   "name_no_class": "Oobb Part Plate Circle 3 Width 3 Height 6 Depth",
@@ -5458,11 +10287,25 @@
     "height": 3,
     "oobb_name": "circle",
     "oobb_type": "plate",
+    "printed_pieces": [
+      {
+        "index": 1,
+        "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+        "plate": 1,
+        "quantity": 1,
+        "role": "plate",
+        "slot": 1,
+        "source": "3dpr"
+      }
+    ],
     "run_scad": true,
     "run_solidcraft": true,
     "width": 3
   },
+  "oobb_name": "circle",
+  "oobb_type": "plate",
   "oomlout_ai_roboclick_1": {
+    "action_name": "step_0_jinja_template_label_oomp.svg",
     "actions": [
       {
         "command": "text_jinja_template",
@@ -5471,6 +10314,16 @@
         "dict_data": {
           "depth": 6,
           "directory": "parts\\oobb_part_plate_circle_3_width_3_height_6_depth",
+          "fabrication": {
+            "assembly": false,
+            "cut_stock": false,
+            "edge_allowance_mm": 1,
+            "evidence": "Published production files at 1cf0ad64",
+            "form": "circle",
+            "grid_mm": 15,
+            "open_checks": "Check the mating hole pattern and fit with the intended hardware.",
+            "rim_radius_mm": 1.5
+          },
           "height": 3,
           "item_specific": "circle",
           "name": "oobb_part_plate_circle_3_width_3_height_6_depth",
@@ -5482,10 +10335,24 @@
             "height": 3,
             "oobb_name": "circle",
             "oobb_type": "plate",
+            "printed_pieces": [
+              {
+                "index": 1,
+                "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+                "plate": 1,
+                "quantity": 1,
+                "role": "plate",
+                "slot": 1,
+                "source": "3dpr"
+              }
+            ],
             "run_scad": true,
             "run_solidcraft": true,
             "width": 3
           },
+          "oobb_type": "plate",
+          "run_scad": true,
+          "run_solidcraft": true,
           "taxonomy_1": "oobb",
           "taxonomy_10": "",
           "taxonomy_11": "",
@@ -5501,6 +10368,11 @@
           "taxonomy_7": "6_depth",
           "taxonomy_8": "",
           "taxonomy_9": "",
+          "units": {
+            "depth": "mm",
+            "height": "OOBB",
+            "width": "OOBB"
+          },
           "url_chat": "",
           "width": 3
         },
@@ -5515,12 +10387,9 @@
     "retries_until_complete": 0
   },
   "oomp_key": "oomp_oobb_part_plate_circle_3_width_3_height_6_depth",
-  "run_action": true,
-  "run_oomp": true,
-  "run_oomp_populate": true,
+  "project_name": "C:\\gh\\oomlout_oobb_part_plate_circle_version_5",
   "run_scad": true,
-  "run_svg": true,
-  "save_type": "none",
+  "run_solidcraft": true,
   "taxonomy_1": "oobb",
   "taxonomy_10": "",
   "taxonomy_11": "",
@@ -5634,6 +10503,11 @@
   "taxonomy_7_upper_length_5": "6_DEP",
   "taxonomy_8": "",
   "taxonomy_9": "",
+  "units": {
+    "depth": "mm",
+    "height": "OOBB",
+    "width": "OOBB"
+  },
   "url_chat": "",
   "width": 3,
   "part_metadata": {
@@ -5652,6 +10526,15 @@
     "bip_39_3_word_no_space": "troubleearlyweasel",
     "bip_39_3_word_space": "trouble early weasel",
     "bip_39_3_word_underscore": "trouble_early_weasel",
+    "bip_39_4_word_array": [
+      "trouble",
+      "early",
+      "weasel",
+      "lamp"
+    ],
+    "bip_39_4_word_no_space": "troubleearlyweasellamp",
+    "bip_39_4_word_space": "trouble early weasel lamp",
+    "bip_39_4_word_underscore": "trouble_early_weasel_lamp",
     "bip_39_full_array": [
       "trouble",
       "early",
@@ -5671,26 +10554,58 @@
     "bip_39_full_underscore": "trouble_early_weasel_lamp_fine_wall_turn_license_dentist_push_write_coconut",
     "depth": 6,
     "directory": "parts/oobb_part_plate_circle_3_width_3_height_6_depth",
-    "filter": "",
-    "generate_png": true,
-    "generate_stl": false,
+    "fabrication": {
+      "assembly": false,
+      "cut_stock": false,
+      "edge_allowance_mm": 1,
+      "evidence": "Published production files at 1cf0ad64",
+      "form": "circle",
+      "grid_mm": 15,
+      "open_checks": "Check the mating hole pattern and fit with the intended hardware.",
+      "rim_radius_mm": 1.5
+    },
     "height": 3,
     "id": "oobb_part_plate_circle_3_width_3_height_6_depth",
     "id_no_class": "oobb_part_plate_circle_3_width_3_height_6_depth",
     "id_no_size": "oobb_part_plate_circle_3_width_3_height_6_depth",
     "id_no_type": "oobb_part_plate_circle_3_width_3_height_6_depth",
+    "id_oobb": "oobb_part_plate_circle_3_width_3_height_6_depth",
     "item_specific": "circle",
-    "link_github": "https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_circle_3_width_3_height_6_depth",
-    "link_main": "https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_circle_3_width_3_height_6_depth",
-    "link_redirect": "https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_circle_3_width_3_height_6_depth",
+    "kwargs": {
+      "depth": 6,
+      "filter": "",
+      "generate_dxf": true,
+      "generate_png": true,
+      "generate_stl": false,
+      "height": 3,
+      "modes": [
+        "3dpr"
+      ],
+      "navigation": false,
+      "oobb_name": "circle",
+      "oomp_mode": "project",
+      "oomp_run": false,
+      "overwrite": true,
+      "run_action": false,
+      "run_oomp": true,
+      "run_oomp_populate": true,
+      "run_svg": true,
+      "slice_profiles": true,
+      "wait_for_completion": true,
+      "width": 3
+    },
+    "link_github": "https://github.com/oomlout/oomlout_oobb_part_plate_circle_version_5/tree/main/parts/oobb_part_plate_circle_3_width_3_height_6_depth",
+    "link_main": "https://github.com/oomlout/oomlout_oobb_part_plate_circle_version_5/tree/main/parts/oobb_part_plate_circle_3_width_3_height_6_depth",
+    "link_redirect": "https://github.com/oomlout/oomlout_oobb_part_plate_circle_version_5/tree/main/parts/oobb_part_plate_circle_3_width_3_height_6_depth",
     "md5": "e908a7e23e656ded7ab4093a95d7fa16",
     "md5_10": "e908a7e23e",
     "md5_10_upper": "E908A7E23E",
     "md5_5": "e908a",
     "md5_5_upper": "E908A",
     "md5_6": "e908a7",
-    "md5_6_alpha": "93c13",
-    "md5_6_alpha_upper": "93C13",
+    "md5_6_alpha": "93c13q",
+    "md5_6_alpha_legacy": "93c13",
+    "md5_6_alpha_upper": "93C13Q",
     "md5_6_upper": "E908A7",
     "name": "Oobb Part Plate Circle 3 Width 3 Height 6 Depth",
     "name_no_class": "Oobb Part Plate Circle 3 Width 3 Height 6 Depth",
@@ -5704,11 +10619,25 @@
       "height": 3,
       "oobb_name": "circle",
       "oobb_type": "plate",
+      "printed_pieces": [
+        {
+          "index": 1,
+          "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+          "plate": 1,
+          "quantity": 1,
+          "role": "plate",
+          "slot": 1,
+          "source": "3dpr"
+        }
+      ],
       "run_scad": true,
       "run_solidcraft": true,
       "width": 3
     },
+    "oobb_name": "circle",
+    "oobb_type": "plate",
     "oomlout_ai_roboclick_1": {
+      "action_name": "step_0_jinja_template_label_oomp.svg",
       "actions": [
         {
           "command": "text_jinja_template",
@@ -5717,6 +10646,16 @@
           "dict_data": {
             "depth": 6,
             "directory": "parts\\oobb_part_plate_circle_3_width_3_height_6_depth",
+            "fabrication": {
+              "assembly": false,
+              "cut_stock": false,
+              "edge_allowance_mm": 1,
+              "evidence": "Published production files at 1cf0ad64",
+              "form": "circle",
+              "grid_mm": 15,
+              "open_checks": "Check the mating hole pattern and fit with the intended hardware.",
+              "rim_radius_mm": 1.5
+            },
             "height": 3,
             "item_specific": "circle",
             "name": "oobb_part_plate_circle_3_width_3_height_6_depth",
@@ -5728,10 +10667,24 @@
               "height": 3,
               "oobb_name": "circle",
               "oobb_type": "plate",
+              "printed_pieces": [
+                {
+                  "index": 1,
+                  "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+                  "plate": 1,
+                  "quantity": 1,
+                  "role": "plate",
+                  "slot": 1,
+                  "source": "3dpr"
+                }
+              ],
               "run_scad": true,
               "run_solidcraft": true,
               "width": 3
             },
+            "oobb_type": "plate",
+            "run_scad": true,
+            "run_solidcraft": true,
             "taxonomy_1": "oobb",
             "taxonomy_10": "",
             "taxonomy_11": "",
@@ -5747,6 +10700,11 @@
             "taxonomy_7": "6_depth",
             "taxonomy_8": "",
             "taxonomy_9": "",
+            "units": {
+              "depth": "mm",
+              "height": "OOBB",
+              "width": "OOBB"
+            },
             "url_chat": "",
             "width": 3
           },
@@ -5761,12 +10719,9 @@
       "retries_until_complete": 0
     },
     "oomp_key": "oomp_oobb_part_plate_circle_3_width_3_height_6_depth",
-    "run_action": true,
-    "run_oomp": true,
-    "run_oomp_populate": true,
+    "project_name": "C:\\gh\\oomlout_oobb_part_plate_circle_version_5",
     "run_scad": true,
-    "run_svg": true,
-    "save_type": "none",
+    "run_solidcraft": true,
     "taxonomy_1": "oobb",
     "taxonomy_10": "",
     "taxonomy_11": "",
@@ -5880,17 +10835,50 @@
     "taxonomy_7_upper_length_5": "6_DEP",
     "taxonomy_8": "",
     "taxonomy_9": "",
+    "units": {
+      "depth": "mm",
+      "height": "OOBB",
+      "width": "OOBB"
+    },
     "url_chat": "",
     "width": 3
   },
-  "geometric_initializer_id": "default_circle",
+  "geometric_initializer_id": "C:\\gh\\oomlout_oobb_part_plate_circle_version_5_circle",
   "effective_parameters": {
     "depth": 6,
+    "filter": "",
+    "generate_dxf": true,
+    "generate_png": true,
+    "generate_stl": false,
     "height": 3,
+    "modes": [
+      "3dpr"
+    ],
+    "navigation": false,
     "oobb_name": "circle",
+    "oomp_mode": "project",
+    "oomp_run": false,
+    "overwrite": true,
+    "run_action": false,
+    "run_oomp": true,
+    "run_oomp_populate": true,
+    "run_svg": true,
+    "slice_profiles": true,
+    "wait_for_completion": true,
     "width": 3,
+    "printed_pieces": [
+      {
+        "index": 1,
+        "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+        "plate": 1,
+        "quantity": 1,
+        "role": "plate",
+        "slot": 1,
+        "source": "3dpr"
+      }
+    ],
     "mode": "3dpr",
-    "type": "default_circle"
+    "type": "C:\\gh\\oomlout_oobb_part_plate_circle_version_5_circle"
   },
   "mode": "3dpr",
   "trace": [
@@ -5899,9 +10887,37 @@
       "logical_id": "request_000",
       "request": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "positive",
         "shape": "cylinder",
@@ -5928,9 +10944,37 @@
       "logical_id": "request_001",
       "request": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "positive",
         "shape": "cylinder",
@@ -5957,9 +11001,37 @@
       "logical_id": "request_002",
       "request": {
         "depth": 3.0,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "positive",
         "shape": "oring",
@@ -5985,9 +11057,37 @@
       "logical_id": "request_003",
       "request": {
         "depth": 3.0,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "positive",
         "shape": "oring",
@@ -6018,9 +11118,37 @@
       "logical_id": "request_004",
       "request": {
         "depth": 6,
+        "filter": "",
+        "generate_dxf": true,
+        "generate_png": true,
+        "generate_stl": false,
         "height": 3,
+        "modes": [
+          "3dpr"
+        ],
+        "navigation": false,
         "oobb_name": "circle",
+        "oomp_mode": "project",
+        "oomp_run": false,
+        "overwrite": true,
+        "run_action": false,
+        "run_oomp": true,
+        "run_oomp_populate": true,
+        "run_svg": true,
+        "slice_profiles": true,
+        "wait_for_completion": true,
         "width": 3,
+        "printed_pieces": [
+          {
+            "index": 1,
+            "name": "OOBB circle plate, 44 mm diameter, 6 mm thick",
+            "plate": 1,
+            "quantity": 1,
+            "role": "plate",
+            "slot": 1,
+            "source": "3dpr"
+          }
+        ],
         "mode": "3dpr",
         "type": "p",
         "shape": "oobb_holes",
@@ -12876,7 +18004,7 @@
   },
   "builder": {
     "path": "C:\\gh\\oomlout_oobb_part_plate_circle_version_5\\working_solidcraft.py",
-    "sha256": "874b443dca38c6c5353ac36da04463bea078d1bc1b1a728b5b5aba5e3e2d4785",
+    "sha256": "7dcc53a537afa685fcc6d4233ec9bc0bce2bd177d92714d8412a07f07f961d75",
     "function": "get_plate",
     "api": "solidcraft"
   },

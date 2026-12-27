@@ -87,7 +87,29 @@ id: oobb_part_plate_circle_3_width_3_height_3_depth
 id_no_class: oobb_part_plate_circle_3_width_3_height_3_depth
 id_no_size: oobb_part_plate_circle_3_width_3_height_3_depth
 id_no_type: oobb_part_plate_circle_3_width_3_height_3_depth
+id_oobb: oobb_part_plate_circle_3_width_3_height_3_depth
 item_specific: circle
+kwargs:
+  depth: 3
+  filter: ''
+  generate_dxf: true
+  generate_png: true
+  generate_stl: false
+  height: 3
+  modes:
+  - 3dpr
+  navigation: false
+  oobb_name: circle
+  oomp_mode: project
+  oomp_run: false
+  overwrite: true
+  run_action: false
+  run_oomp: true
+  run_oomp_populate: true
+  run_svg: true
+  slice_profiles: true
+  wait_for_completion: true
+  width: 3
 link_github: https://github.com/oomlout/oomlout_oobb_part_plate_circle_version_5/tree/main/parts/oobb_part_plate_circle_3_width_3_height_3_depth
 link_main: https://github.com/oomlout/oomlout_oobb_part_plate_circle_version_5/tree/main/parts/oobb_part_plate_circle_3_width_3_height_3_depth
 link_redirect: https://github.com/oomlout/oomlout_oobb_part_plate_circle_version_5/tree/main/parts/oobb_part_plate_circle_3_width_3_height_3_depth
@@ -124,6 +146,7 @@ oobb_details:
   run_scad: true
   run_solidcraft: true
   width: 3
+oobb_name: circle
 oobb_type: plate
 oomlout_ai_roboclick_1:
   action_name: step_0_jinja_template_label_oomp.svg
@@ -197,7 +220,7 @@ oomlout_ai_roboclick_1:
   file_test: label_oomp.pdf
   retries_until_complete: 0
 oomp_key: oomp_oobb_part_plate_circle_3_width_3_height_3_depth
-project_name: oomlout_oobb_part_plate_circle_version_5
+project_name: C:\gh\oomlout_oobb_part_plate_circle_version_5
 run_scad: true
 run_solidcraft: true
 taxonomy_1: oobb

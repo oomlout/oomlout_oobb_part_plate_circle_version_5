@@ -11,6 +11,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: longcrushenforce
 bip_39_3_word_space: long crush enforce
 bip_39_3_word_underscore: long_crush_enforce
+bip_39_4_word_array:
+- long
+- crush
+- enforce
+- imitate
+bip_39_4_word_no_space: longcrushenforceimitate
+bip_39_4_word_space: long crush enforce imitate
+bip_39_4_word_underscore: long_crush_enforce_imitate
 bip_39_full_array:
 - long
 - crush
@@ -30,9 +38,15 @@ bip_39_full_space: long crush enforce imitate year true now pipe brand cigar wag
 bip_39_full_underscore: long_crush_enforce_imitate_year_true_now_pipe_brand_cigar_wagon_surface
 depth: 3
 directory: parts/oobb_part_plate_circle_13_width_13_height_3_depth
-filter: ''
-generate_png: true
-generate_stl: false
+fabrication:
+  assembly: false
+  cut_stock: false
+  edge_allowance_mm: 1
+  evidence: Published production files at 1cf0ad64
+  form: circle
+  grid_mm: 15
+  open_checks: Check the mating hole pattern and fit with the intended hardware.
+  rim_radius_mm: 1.5
 height: 13
 id: oobb_part_plate_circle_13_width_13_height_3_depth
 id_no_class: oobb_part_plate_circle_13_width_13_height_3_depth
@@ -49,28 +63,30 @@ kwargs:
   height: 13
   modes:
   - 3dpr
-  navigation: true
+  navigation: false
   oobb_name: circle
   oomp_mode: project
   oomp_run: false
   overwrite: true
-  run_action: true
+  run_action: false
   run_oomp: true
   run_oomp_populate: true
   run_svg: true
+  slice_profiles: true
   wait_for_completion: true
   width: 13
-link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_circle_13_width_13_height_3_depth
-link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_circle_13_width_13_height_3_depth
-link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_circle_13_width_13_height_3_depth
+link_github: https://github.com/oomlout/oomlout_oobb_part_plate_circle_version_5/tree/main/parts/oobb_part_plate_circle_13_width_13_height_3_depth
+link_main: https://github.com/oomlout/oomlout_oobb_part_plate_circle_version_5/tree/main/parts/oobb_part_plate_circle_13_width_13_height_3_depth
+link_redirect: https://github.com/oomlout/oomlout_oobb_part_plate_circle_version_5/tree/main/parts/oobb_part_plate_circle_13_width_13_height_3_depth
 md5: 83c6a128b8bfefd2a5cd2a1b051fd96d
 md5_10: 83c6a128b8
 md5_10_upper: 83C6A128B8
 md5_5: 83c6a
 md5_5_upper: 83C6A
 md5_6: 83c6a1
-md5_6_alpha: 553mp
-md5_6_alpha_upper: 553MP
+md5_6_alpha: 553mpp
+md5_6_alpha_legacy: 553mp
+md5_6_alpha_upper: 553MPP
 md5_6_upper: 83C6A1
 name: Oobb Part Plate Circle 13 Width 13 Height 3 Depth
 name_no_class: Oobb Part Plate Circle 13 Width 13 Height 3 Depth
@@ -84,11 +100,21 @@ oobb_details:
   height: 13
   oobb_name: circle
   oobb_type: plate
+  printed_pieces:
+  - index: 1
+    name: OOBB circle plate, 194 mm diameter, 3 mm thick
+    plate: 1
+    quantity: 1
+    role: plate
+    slot: 1
+    source: 3dpr
   run_scad: true
   run_solidcraft: true
   width: 13
 oobb_name: circle
+oobb_type: plate
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -96,6 +122,15 @@ oomlout_ai_roboclick_1:
     dict_data:
       depth: 3
       directory: parts\oobb_part_plate_circle_13_width_13_height_3_depth
+      fabrication:
+        assembly: false
+        cut_stock: false
+        edge_allowance_mm: 1
+        evidence: Published production files at 1cf0ad64
+        form: circle
+        grid_mm: 15
+        open_checks: Check the mating hole pattern and fit with the intended hardware.
+        rim_radius_mm: 1.5
       height: 13
       item_specific: circle
       name: oobb_part_plate_circle_13_width_13_height_3_depth
@@ -107,9 +142,20 @@ oomlout_ai_roboclick_1:
         height: 13
         oobb_name: circle
         oobb_type: plate
+        printed_pieces:
+        - index: 1
+          name: OOBB circle plate, 194 mm diameter, 3 mm thick
+          plate: 1
+          quantity: 1
+          role: plate
+          slot: 1
+          source: 3dpr
         run_scad: true
         run_solidcraft: true
         width: 13
+      oobb_type: plate
+      run_scad: true
+      run_solidcraft: true
       taxonomy_1: oobb
       taxonomy_10: ''
       taxonomy_11: ''
@@ -125,6 +171,10 @@ oomlout_ai_roboclick_1:
       taxonomy_7: 3_depth
       taxonomy_8: ''
       taxonomy_9: ''
+      units:
+        depth: mm
+        height: OOBB
+        width: OOBB
       url_chat: ''
       width: 13
     dict_data_files: {}
@@ -136,12 +186,8 @@ oomlout_ai_roboclick_1:
   retries_until_complete: 0
 oomp_key: oomp_oobb_part_plate_circle_13_width_13_height_3_depth
 project_name: C:\gh\oomlout_oobb_part_plate_circle_version_5
-run_action: true
-run_oomp: true
-run_oomp_populate: true
 run_scad: true
-run_svg: true
-save_type: none
+run_solidcraft: true
 taxonomy_1: oobb
 taxonomy_10: ''
 taxonomy_11: ''
@@ -269,6 +315,14 @@ thing:
   bip_39_3_word_no_space: longcrushenforce
   bip_39_3_word_space: long crush enforce
   bip_39_3_word_underscore: long_crush_enforce
+  bip_39_4_word_array:
+  - long
+  - crush
+  - enforce
+  - imitate
+  bip_39_4_word_no_space: longcrushenforceimitate
+  bip_39_4_word_space: long crush enforce imitate
+  bip_39_4_word_underscore: long_crush_enforce_imitate
   bip_39_full_array:
   - long
   - crush
@@ -53060,7 +53114,7 @@ thing:
     height: 13
     modes:
     - 3dpr
-    navigation: true
+    navigation: false
     oobb_name: circle
     oomp_mode: project
     oomp_run: false
@@ -53070,12 +53124,13 @@ thing:
     - 0
     - 0
     r: 95.5
-    run_action: true
+    run_action: false
     run_oomp: true
     run_oomp_populate: true
     run_svg: true
     save_type: none
     shape: cylinder
+    slice_profiles: true
     type: positive
     wait_for_completion: true
     width: 13
@@ -53088,7 +53143,7 @@ thing:
     id: 94.0
     modes:
     - 3dpr
-    navigation: true
+    navigation: false
     oobb_name: circle
     oomp_mode: project
     oomp_run: false
@@ -53097,12 +53152,13 @@ thing:
     - 0
     - 0
     - 1.5
-    run_action: true
+    run_action: false
     run_oomp: true
     run_oomp_populate: true
     run_svg: true
     save_type: none
     shape: oring
+    slice_profiles: true
     type: positive
     wait_for_completion: true
     width: 13
@@ -53119,7 +53175,7 @@ thing:
     holes: all
     modes:
     - 3dpr
-    navigation: true
+    navigation: false
     oobb_name: circle
     oomp_mode: project
     oomp_run: false
@@ -53128,27 +53184,34 @@ thing:
     - 0
     - 0
     - 0
-    run_action: true
+    run_action: false
     run_oomp: true
     run_oomp_populate: true
     run_svg: true
     save_type: none
     shape: oobb_holes
+    slice_profiles: true
     type: p
     wait_for_completion: true
     width: 13
   components_string:
-  - cylinder_shape_positive_type_3_depth_true_run_oomp_populate_true_run_oomp_true_run_action_true_run_svg_false_generate_stl_none_save_type_true_generate_png_true_wait_for_completion_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_13_height_circle_oobb_name_13_width_true_generate_dxf_95.5_r_3_h
-  - oring_shape_positive_type_3.0_depth_0_0_1.5_pos_true_run_oomp_populate_true_run_oomp_true_run_action_true_run_svg_false_generate_stl_none_save_type_true_generate_png_true_wait_for_completion_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_13_height_circle_oobb_name_13_width_true_generate_dxf_94.0_id
-  - oobb_holes_shape_p_type_3_depth_true_run_oomp_populate_true_run_oomp_true_run_action_true_run_svg_false_generate_stl_none_save_type_true_generate_png_true_wait_for_completion_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_13_height_circle_oobb_name_13_width_true_generate_dxf_true_both_holes_all_holes_true_circle_13_diameter_1.5_diameter_clearance
+  - cylinder_shape_positive_type_3_depth_false_run_action_true_slice_profiles_true_run_oomp_populate_true_run_oomp_true_run_svg_false_generate_stl_none_save_type_true_generate_png_true_wait_for_completion_false_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_13_height_circle_oobb_name_13_width_true_generate_dxf_95.5_r_3_h
+  - oring_shape_positive_type_3.0_depth_0_0_1.5_pos_false_run_action_true_slice_profiles_true_run_oomp_populate_true_run_oomp_true_run_svg_false_generate_stl_none_save_type_true_generate_png_true_wait_for_completion_false_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_13_height_circle_oobb_name_13_width_true_generate_dxf_94.0_id
+  - oobb_holes_shape_p_type_3_depth_false_run_action_true_slice_profiles_true_run_oomp_populate_true_run_oomp_true_run_svg_false_generate_stl_none_save_type_true_generate_png_true_wait_for_completion_false_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_13_height_circle_oobb_name_13_width_true_generate_dxf_true_both_holes_all_holes_true_circle_13_diameter_1.5_diameter_clearance
   depth: 3
-  description: default circle 13x13x0
+  description: oomlout oobb part plate circle version 5 circle 13x13x0
   description_extra: 3_depth
   description_main: 13_width_13_height
   directory: parts/oobb_part_plate_circle_13_width_13_height_3_depth
-  filter: ''
-  generate_png: true
-  generate_stl: false
+  fabrication:
+    assembly: false
+    cut_stock: false
+    edge_allowance_mm: 1
+    evidence: Published production files at 1cf0ad64
+    form: circle
+    grid_mm: 15
+    open_checks: Check the mating hole pattern and fit with the intended hardware.
+    rim_radius_mm: 1.5
   height: 13
   height_mm: 194
   id: oobb_part_plate_circle_13_width_13_height_3_depth
@@ -53165,21 +53228,22 @@ thing:
     height: 13
     modes:
     - 3dpr
-    navigation: true
+    navigation: false
     oobb_name: circle
     oomp_mode: project
     oomp_run: false
     overwrite: true
-    run_action: true
+    run_action: false
     run_oomp: true
     run_oomp_populate: true
     run_svg: true
     save_type: none
+    slice_profiles: true
     wait_for_completion: true
     width: 13
-  link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_circle_13_width_13_height_3_depth
-  link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_circle_13_width_13_height_3_depth
-  link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_circle_13_width_13_height_3_depth
+  link_github: https://github.com/oomlout/oomlout_oobb_part_plate_circle_version_5/tree/main/parts/oobb_part_plate_circle_13_width_13_height_3_depth
+  link_main: https://github.com/oomlout/oomlout_oobb_part_plate_circle_version_5/tree/main/parts/oobb_part_plate_circle_13_width_13_height_3_depth
+  link_redirect: https://github.com/oomlout/oomlout_oobb_part_plate_circle_version_5/tree/main/parts/oobb_part_plate_circle_13_width_13_height_3_depth
   manufacturer: ''
   md5: 83c6a128b8bfefd2a5cd2a1b051fd96d
   md5_10: 83c6a128b8
@@ -53187,28 +53251,40 @@ thing:
   md5_5: 83c6a
   md5_5_upper: 83C6A
   md5_6: 83c6a1
-  md5_6_alpha: 553mp
-  md5_6_alpha_upper: 553MP
+  md5_6_alpha: 553mpp
+  md5_6_alpha_legacy: 553mp
+  md5_6_alpha_upper: 553MPP
   md5_6_upper: 83C6A1
   name: Oobb Part Plate Circle 13 Width 13 Height 3 Depth
   name_no_class: Oobb Part Plate Circle 13 Width 13 Height 3 Depth
   name_no_size: Oobb Part Plate Circle 13 Width 13 Height 3 Depth
   name_no_type: Oobb Part Plate Circle 13 Width 13 Height 3 Depth
   name_proper: Oobb Part Plate Circle 13 Width 13 Height 3 Depth
-  name_short: Default Circle 13x13x3 Depth
+  name_short: Oomlout Plate Circle Version 5 Circle
   name_space: oobb part plate circle 13 width 13 height 3 depth
-  name_text: Oobb Part Default Circle 13 Width 13 Height 3 Depth
+  name_text: Oobb Part Oomlout Oobb Part Plate Circle Version 5 Circle 13 Width 13
+    Height 3 Depth
   name_upper: OOBB PART PLATE CIRCLE 13 WIDTH 13 HEIGHT 3 DEPTH
   oobb_details:
     depth: 3
     height: 13
     oobb_name: circle
     oobb_type: plate
+    printed_pieces:
+    - index: 1
+      name: OOBB circle plate, 194 mm diameter, 3 mm thick
+      plate: 1
+      quantity: 1
+      role: plate
+      slot: 1
+      source: 3dpr
     run_scad: true
     run_solidcraft: true
     width: 13
   oobb_name: circle
+  oobb_type: plate
   oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
     actions:
     - command: text_jinja_template
       convert_to_pdf: false
@@ -53216,6 +53292,15 @@ thing:
       dict_data:
         depth: 3
         directory: parts\oobb_part_plate_circle_13_width_13_height_3_depth
+        fabrication:
+          assembly: false
+          cut_stock: false
+          edge_allowance_mm: 1
+          evidence: Published production files at 1cf0ad64
+          form: circle
+          grid_mm: 15
+          open_checks: Check the mating hole pattern and fit with the intended hardware.
+          rim_radius_mm: 1.5
         height: 13
         item_specific: circle
         name: oobb_part_plate_circle_13_width_13_height_3_depth
@@ -53227,9 +53312,20 @@ thing:
           height: 13
           oobb_name: circle
           oobb_type: plate
+          printed_pieces:
+          - index: 1
+            name: OOBB circle plate, 194 mm diameter, 3 mm thick
+            plate: 1
+            quantity: 1
+            role: plate
+            slot: 1
+            source: 3dpr
           run_scad: true
           run_solidcraft: true
           width: 13
+        oobb_type: plate
+        run_scad: true
+        run_solidcraft: true
         taxonomy_1: oobb
         taxonomy_10: ''
         taxonomy_11: ''
@@ -53245,6 +53341,10 @@ thing:
         taxonomy_7: 3_depth
         taxonomy_8: ''
         taxonomy_9: ''
+        units:
+          depth: mm
+          height: OOBB
+          width: OOBB
         url_chat: ''
         width: 13
       dict_data_files: {}
@@ -53256,14 +53356,11 @@ thing:
     retries_until_complete: 0
   oomp_key: oomp_oobb_part_plate_circle_13_width_13_height_3_depth
   part_number: ''
-  run_action: true
-  run_oomp: true
-  run_oomp_populate: true
+  project_name: oomlout_oobb_part_plate_circle_version_5
   run_scad: true
-  run_svg: true
-  save_type: none
+  run_solidcraft: true
   short_name: ''
-  size: default_circle
+  size: oomlout_oobb_part_plate_circle_version_5_circle
   taxonomy_1: oobb
   taxonomy_10: ''
   taxonomy_11: ''
@@ -53378,8 +53475,16 @@ thing:
   taxonomy_8: ''
   taxonomy_9: ''
   type: part
+  units:
+    depth: mm
+    height: OOBB
+    width: OOBB
   url_chat: ''
   width: 13
   width_mm: 194
+units:
+  depth: mm
+  height: OOBB
+  width: OOBB
 url_chat: ''
 width: 13

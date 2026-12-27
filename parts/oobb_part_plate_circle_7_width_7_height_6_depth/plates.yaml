@@ -50,6 +50,6 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 8912744
+    gcode_bytes: 8913687
     warnings: ''
     pause_after_mm: []
